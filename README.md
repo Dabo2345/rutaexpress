@@ -12,7 +12,7 @@ El proyecto está en fase de diseño. Todavía no hay código.
 
 ## Usuarios
 
-Administrador de la empresa cliente, managers de nave, personal de nave, repartidores (asalariados o autónomos), vendedores (portal web o API) y destinatarios (página de seguimiento).
+Dentro de la empresa hay tres roles en la misma aplicación, cada uno con solo sus funciones: dirección de nave (manager o administrador), mozo de almacén y repartidor (asalariado o autónomo). Fuera de ella están los vendedores (portal web o API) y los destinatarios (página de seguimiento).
 
 ## Documentación
 
@@ -20,7 +20,7 @@ Administrador de la empresa cliente, managers de nave, personal de nave, reparti
 | --- | --- |
 | [Especificación funcional](docs/especificacion-funcional.md) | Aprobada el 21-12-2026 |
 
-Idiomas de la aplicación: español, catalán e inglés. Lanzamiento previsto: Cataluña, después España y más adelante Europa.
+Idiomas de la aplicación: español, catalán e inglés, con tema claro, oscuro o automático. Lanzamiento previsto: Cataluña, después España y más adelante Europa.
 
 ## Metodología
 

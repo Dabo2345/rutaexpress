@@ -26,14 +26,17 @@ Cada apartado distingue tres estados:
 | D-10 | Destinatario: seguimiento, franja de una hora y consultas con IA o agente | Aprobado | Nada |
 | D-11 | Se mantienen la optimización de rutas y la geocodificación | Aprobado | Nada |
 | D-12 | Restricciones de calles y mapa del repartidor en el MVP | Aprobado | Nada |
-| D-13 | Claude vacía el repositorio al final de la Etapa 2 | Aprobado | Conectar GitHub y confirmar el día |
+| D-13 | Claude vacía el repositorio al final de la Etapa 2 | Aprobado | Hecho el 21-12-2026 |
 | D-14 | App en español, catalán e inglés, con selector en Ajustes | Aprobado | Nada |
 | D-15 | El manager reparte, con sugerencias, ubicaciones con QR y tickets de faltas | Aprobado | Nada |
-| D-16 | Marcadores universales y de empresa, perfil del vehículo y etiquetas de aviso | Aprobado | Nada |
+| D-16 | Marcadores universales y de empresa y etiquetas de aviso; 5 confirmaciones | Aprobado | Nada |
 | D-17 | Horarios de PUDO de un servicio externo, corregidos por los repartidores | Aprobado | Proveedor de datos, en la arquitectura |
 | D-18 | Menú de reglas de prioridad en el área de manager | Aprobado | Nada |
-| D-19 | Sin jefe de tráfico; área de manager con un inicio de sesión por persona | Aprobado | Nada |
+| D-19 | Tres roles en la misma app (dirección de nave, mozo, repartidor), cada uno ve solo lo suyo | Aprobado | Nada |
 | D-20 | Datos para confirmar cada forma de entrega | Aprobado | Nada |
+| D-21 | Furgonetas con matrícula, asignadas por la dirección, con cambio diario y registro | Aprobado | Nada |
+| D-22 | La dirección no ve GPS en directo: estadísticas, fallos y horas de cada gestión | Aprobado | Nada |
+| D-23 | Tema claro, oscuro o automático en Ajustes | Aprobado | Nada |
 
 ## 1. Visión y alcance
 
@@ -53,14 +56,15 @@ Queda fuera: la importación de listados por copiar y pegar o archivo (eliminada
 
 Cada persona tiene una cuenta por empresa cliente: un repartidor que trabaje para dos empresas tiene dos cuentas, para que la vida de cada paquete quede ligada a una sola empresa. **Aprobado** (punto 8).
 
+Dentro de la empresa hay solo tres roles: dirección de nave, mozo de almacén y repartidor. Todos usan la misma aplicación, pero cada uno ve y gestiona solo lo que le corresponde; por ejemplo, un mozo no tiene la opción de entregar un paquete. Manager y administrador son el mismo rol, y un manager puede supervisar a otro. **Aprobado** (21-12-2026). En este documento, «personal de nave» equivale a mozo de almacén.
+
 | Actor | Qué hace en RutaExpress | Acceso | Estado |
 | --- | --- | --- | --- |
-| Empresa cliente (administrador) | Configura naves, usuarios, vehículos y formato de etiqueta | Panel web | Aprobado |
-| Manager de nave | Reparte paquetes y rutas entre repartidores, marca prioridades, configura plazos y reglas de su empresa | Panel web | Aprobado |
-| Personal de nave | Recibe palés y paquetes, los coloca en su ubicación, gestiona incidencias | App de escaneo | Aprobado |
-| Repartidor (asalariado o autónomo) | Recoge su carga, ve el mapa, enruta, entrega, registra incidencias y avisos de calle | App del repartidor | Aprobado |
-| Vendedor | Da de alta envíos, etiqueta y agrupa paquetes en palés | Portal web o API | Aprobado |
-| Destinatario | Consulta el estado del paquete y hace consultas | Página de seguimiento | Aprobado |
+| Dirección de nave (manager o administrador) | Configura naves, usuarios y furgonetas; reparte paquetes entre repartidores, marca prioridades, configura plazos y reglas, supervisa | App, en ordenador, tablet o móvil | Aprobado |
+| Mozo de almacén | Recibe palés y paquetes, los coloca en su ubicación, gestiona incidencias | App en móvil Android o iPhone, o en PDA (Zebra, Honeywell u otras) | Aprobado |
+| Repartidor (asalariado o autónomo) | Recoge su carga, ve el mapa, enruta, entrega, registra incidencias y avisos de calle | App en móvil propio o de empresa, Android o iPhone | Aprobado |
+| Vendedor (externo) | Da de alta envíos, etiqueta y agrupa paquetes en palés | Portal web o API | Aprobado |
+| Destinatario (externo) | Consulta el estado del paquete y hace consultas | Página de seguimiento | Aprobado |
 
 No hay rol de jefe de tráfico por ahora: sus tareas las hace el manager de nave. **Aprobado** (21-12-2026).
 
@@ -162,6 +166,22 @@ flowchart LR
   G -- otro intento --> C
   G -- plazo agotado --> H[Caducado] --> I[Devuelto al vendedor]
 ```
+
+Alta del envío\
+Agrupado en palé\
+Recibido en nave\
+Clasificado por ruta\
+En reparto\
+Incidencia\
+Caducado\
+Devuelto al vendedor\
+Entregado\
+paquete suelto\
+no entregado\
+otro intento\
+plazo agotado\
+devolución\
+Propuesta pendiente de aprobación
 
 Un paquete que no se entrega vuelve a la nave para otro intento; cuando agota el plazo, caduca y vuelve al vendedor.
 
@@ -286,6 +306,16 @@ Propuesta de funcionamiento:
 
 Propuesta de detalle para el paso 6: el ticket tiene tres cierres posibles, «Encontrado en nave» (el paquete vuelve a estar disponible), «No enviado por el vendedor» (incidencia al vendedor) y «Perdido». Mientras el ticket no tiene visto bueno, el repartidor sigue siendo responsable de los 100.
 
+### 8.5 Supervisión de los repartidores
+
+La dirección de nave no ve la posición GPS de los repartidores en directo. **Aprobado** (21-12-2026). Lo que sí ve:
+
+- Estadísticas de paquetes recogidos, entregados y restantes de cada repartidor.
+- Todos los fallos, paquete a paquete, con su motivo. Por ejemplo, un paquete marcado como «dirección incorrecta» junto a la dirección registrada, para comprobarlo.
+- La hora de recogida, de entrega y de cada gestión de cada paquete, para detectar casos improbables, como un «no se pudo entregar» nada más salir de la nave.
+
+Esta parte se podrá ampliar más adelante.
+
 ## 9. Mapa del repartidor y restricciones urbanas
 
 El mapa del repartidor es el plato fuerte del producto y entra en el MVP con las restricciones de calles. **Aprobado** (punto 11). Las zonas de carga y descarga se ven en el mapa y la IA de rutas las usa. **Aprobado** (punto 4).
@@ -319,7 +349,13 @@ Los repartidores marcan en el mapa lo que encuentran en la calle, de forma rápi
 | Universal | Todos los repartidores de todas las empresas | En una calle de Sant Feliu de Codines no pasa una furgoneta de 2,5 m de ancho |
 | De empresa | Solo los repartidores de esa empresa | En esta casa nunca hay nadie |
 
-**Perfil del vehículo. Aprobado:** al iniciar la app, el repartidor indica datos básicos de su furgoneta, sin matrícula: distintivo ambiental, altura y anchura.
+**Furgonetas. Aprobado** (21-12-2026):
+
+1. La dirección de nave registra las furgonetas de la flota con su matrícula, altura, anchura y distintivo ambiental. Si tiene varias iguales, puede registrarlas de una vez.
+2. La dirección asigna una furgoneta a cada repartidor.
+3. Si un día el repartidor lleva otra furgoneta, él o un mozo cambian la del día en la app.
+4. Queda un registro diario de qué persona llevó cada furgoneta, por ejemplo para identificar al conductor de una multa.
+5. La ruta y los avisos de calle usan las medidas y el distintivo de la furgoneta del día.
 
 | Etiqueta de aviso universal | Ejemplo | Cómo dura |
 | --- | --- | --- |
@@ -403,7 +439,11 @@ Toda la plataforma está en español, catalán e inglés, con un selector en Aju
 
 Propuesta: el idioma lo elige cada usuario, y la página del destinatario sigue el idioma de su navegador con opción de cambiarlo.
 
-## 13. Repositorio y decisiones pendientes
+## 13. Tema claro y oscuro
+
+En Ajustes, cada usuario elige tema claro, oscuro o automático. En automático, la app pasa a oscuro cuando detecta poca luz, como hace Google Maps, para trabajar bien de noche. **Aprobado** (21-12-2026).
+
+## 14. Repositorio y decisiones pendientes
 
 Claude vaciará el repositorio para que solo quede la versión nueva, sin código, documentación, ramas ni issues del proyecto antiguo. **Aprobado** (punto 12). Se hará al final de la Etapa 2, cuando apruebes este documento, porque es irreversible.
 
