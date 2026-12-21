@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle que propongo para que la idea funcione. No vale hasta que lo apruebes.
+- **Propuesta**: detalle redactado por Claude. Todas las propuestas quedaron aprobadas el 21-12-2026, así que ya no queda ninguna marcada en el documento.
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -26,7 +26,7 @@ Cada apartado distingue tres estados:
 | D-10 | Destinatario: seguimiento, franja de una hora y consultas con IA o agente | Aprobado | Nada |
 | D-11 | Se mantienen la optimización de rutas y la geocodificación | Aprobado | Nada |
 | D-12 | Restricciones de calles y mapa del repartidor en el MVP | Aprobado | Nada |
-| D-13 | Claude vacía el repositorio al final de la Etapa 2 | Aprobado | Hecho el 21-12-2026 |
+| D-13 | Repositorio vaciado | Aprobado | Hecho el 21-12-2026 |
 | D-14 | App en español, catalán e inglés, con selector en Ajustes | Aprobado | Nada |
 | D-15 | El manager reparte, con sugerencias, ubicaciones con QR y tickets de faltas | Aprobado | Nada |
 | D-16 | Marcadores universales y de empresa y etiquetas de aviso; 5 confirmaciones | Aprobado | Nada |
@@ -37,6 +37,12 @@ Cada apartado distingue tres estados:
 | D-21 | Furgonetas con matrícula, asignadas por la dirección, con cambio diario y registro | Aprobado | Nada |
 | D-22 | La dirección no ve GPS en directo: estadísticas, fallos y horas de cada gestión | Aprobado | Nada |
 | D-23 | Tema claro, oscuro o automático en Ajustes | Aprobado | Nada |
+| D-24 | Inicio de sesión para todos, registro de acciones y cambio entre cuentas guardadas | Aprobado | Detalles del inicio de sesión y las cuentas |
+| D-25 | Vendedor invitado por correo, con su interfaz de envíos y recepción aceptada por el distribuidor | Aprobado | Si un vendedor con dos empresas tiene dos cuentas |
+| D-26 | Códigos anidados: escanear la caja o el palé registra todo su contenido | Aprobado | Nada |
+| D-27 | «Comunicación con clientes» en el área de manager | Aprobado | Nada |
+| D-28 | Rutas por código postal, zona por ruta, antiguos primero y petición de carritos a los mozos | Aprobado | Cómo guiar el orden de los antiguos (más adelante) |
+| D-29 | El vendedor genera sus claves de la API en su portal | Aprobado | Nada |
 
 ## 1. Visión y alcance
 
@@ -68,7 +74,17 @@ Dentro de la empresa hay solo tres roles: dirección de nave, mozo de almacén y
 
 No hay rol de jefe de tráfico por ahora: sus tareas las hace el manager de nave. **Aprobado** (21-12-2026).
 
-El área de manager la usan todas las personas que gestionan la nave, que en una empresa pueden ser unas 20, cada una con su propio inicio de sesión. **Aprobado** (21-12-2026). Propuesta: en esta versión todas tienen los mismos permisos dentro de su nave; los permisos por persona quedan para más adelante.
+El área de manager la usan todas las personas que gestionan la nave, que en una empresa pueden ser unas 20, cada una con su propio inicio de sesión. **Aprobado** (21-12-2026). En esta versión todas tienen los mismos permisos dentro de su nave; los permisos por persona quedan para más adelante.
+
+### Cuentas y registro de acciones
+
+**Aprobado** (21-12-2026):
+
+1. Dirección de nave, mozos, repartidores y vendedores entran siempre con su propio inicio de sesión.
+2. Todo lo que hace cada cuenta queda registrado, para saber quién hizo cada gestión.
+3. Desde su cuenta, cualquier usuario puede cambiar a otra cuenta guardada en el mismo dispositivo sin volver a escribir la contraseña: toca su identificador, elige «Cambiar de cuenta» y ve la lista de cuentas registradas en ese dispositivo.
+
+Los detalles del inicio de sesión y de la gestión de cuentas se están definiendo en el hilo de diseño y se añadirán aquí.
 
 Los autónomos trabajan desde la nave de la empresa que los contrata y usan la misma app que un repartidor asalariado. **Aprobado** (17-12-2026).
 
@@ -76,7 +92,7 @@ Los autónomos trabajan desde la nave de la empresa que los contrata y usan la m
 
 Una empresa cliente puede tener una o varias naves, y la plataforma se configura para cada caso. **Aprobado** (punto 7).
 
-Propuesta de reglas:
+Reglas:
 
 1. Cada empresa cliente está aislada: no ve paquetes, usuarios ni rutas de otra empresa.
 2. Cada nave pertenece a una sola empresa y tiene nombre, dirección y horario.
@@ -89,7 +105,7 @@ Propuesta de reglas:
 
 El vendedor da de alta sus envíos en un portal web, y las tiendas online pueden enviarlos por API. **Aprobado** (punto 1).
 
-Propuesta de campos mínimos de un envío:
+Campos mínimos de un envío:
 
 | Campo | Obligatorio | Para qué sirve |
 | --- | --- | --- |
@@ -105,7 +121,17 @@ Propuesta de campos mínimos de un envío:
 
 El portal solo admite altas una a una; el volumen entra por la API de la tienda del vendedor. **Aprobado** (21-12-2026).
 
-Toda dirección se valida al darla de alta. **Aprobado**. Propuesta de detalle: el sistema geocodifica la dirección; si no la encuentra o la encuentra con dudas, el vendedor tiene que corregirla o confirmarla expresamente antes de guardar. Por API, el envío se acepta pero queda marcado «Dirección sin validar» y el vendedor lo ve en su portal.
+Toda dirección se valida al darla de alta. **Aprobado**. Detalle: el sistema geocodifica la dirección; si no la encuentra o la encuentra con dudas, el vendedor tiene que corregirla o confirmarla expresamente antes de guardar. Por API, el envío se acepta pero queda marcado «Dirección sin validar» y el vendedor lo ve en su portal.
+
+### Cuenta e interfaz del vendedor
+
+**Aprobado** (21-12-2026):
+
+1. La dirección de nave de la empresa de reparto invita al vendedor por correo electrónico. Al aceptar la invitación se crea su usuario de vendedor.
+2. El vendedor tiene su propia interfaz y solo puede hacer lo suyo: escanear los paquetes que va a enviar, agruparlos en cajas, en palés, en jaulas o directamente en un palé, y marcar el envío como enviado a su distribuidor.
+3. El distribuidor acepta la recepción, y los dos ven en todo momento cómo va cada envío. Por ejemplo, la tienda de zapatos Manolo envía X bultos a la distribuidora José Luis, José Luis los acepta y Manolo ve que se han aceptado.
+4. Cualquier reclamación entre los dos se basa en lo registrado. Si se envían 1.000 paquetes y se reciben 999, queda el rastro para averiguar qué ha pasado.
+5. El vendedor genera sus claves de la API en su portal. Aprobado por recomendación de Claude, porque lo dejaste a su elección.
 
 ### Prioridad
 
@@ -119,7 +145,7 @@ El área de manager tiene un menú con muchas reglas de prioridad automática, y
 | Por vendedor o tipo de cliente | Todo lo de empresas externas que pagan el transporte (por ejemplo, Amazon o Inditex) es prioritario |
 | Por código postal | Todos los paquetes de un código postal concreto son prioritarios |
 
-El paquete prioritario se ve con un distintivo en todas las pantallas. Propuesta: el distintivo indica el motivo, por ejemplo «5 días en nave» o «Cliente externo». Amazon y otros grandes operadores no publican sus reglas internas de prioridad, así que el menú se basa en tu experiencia en nave.
+El paquete prioritario se ve con un distintivo en todas las pantallas. El distintivo indica el motivo, por ejemplo «5 días en nave» o «Cliente externo». Amazon y otros grandes operadores no publican sus reglas internas de prioridad, así que el menú se basa en tu experiencia en nave.
 
 ## 5. Identificación y etiquetado de paquetes
 
@@ -127,7 +153,7 @@ RutaExpress da a cada empresa cliente su propio sistema de identificación (QR, 
 
 El vendedor imprime la etiqueta RutaExpress desde el portal y la pega en cada paquete antes de agruparlo en el palé. No se usa el código que trae el paquete de otro operador ni se reetiqueta en la nave como método normal. **Aprobado** (21-12-2026, modo A).
 
-Propuesta de reglas comunes:
+Reglas comunes:
 
 1. Cada bulto tiene un identificador RutaExpress único dentro de su empresa.
 2. La etiqueta RutaExpress muestra el QR, el identificador en texto, el código postal y la nave de destino.
@@ -137,9 +163,9 @@ Propuesta de reglas comunes:
 
 El vendedor agrupa sus paquetes en un palé con un QR exterior, y al escanear ese QR en la nave se registran todos los paquetes del palé como llegados. La «recogida» se registra en ese momento, al llegar a la empresa transportista, no en casa del vendedor. **Aprobado** (punto 5).
 
-Tu idea coincide con el estándar del sector: el código de palé GS1 SSCC, unido a un aviso de expedición que lista su contenido, permite recibir escaneando solo el palé ([GS1](https://www.gs1.org/standards/gs1-logistic-label-guideline), [ecosio](https://ecosio.com/en/blog/what-is-a-desadv-with-sscc/)). Que RutaExpress pueda leer también códigos SSCC es una **Propuesta** para más adelante.
+Tu idea coincide con el estándar del sector: el código de palé GS1 SSCC, unido a un aviso de expedición que lista su contenido, permite recibir escaneando solo el palé ([GS1](https://www.gs1.org/standards/gs1-logistic-label-guideline), [ecosio](https://ecosio.com/en/blog/what-is-a-desadv-with-sscc/)). Que RutaExpress pueda leer también códigos SSCC es una **mejora prevista** para más adelante.
 
-Propuesta de flujo:
+Flujo:
 
 1. En el portal, el vendedor crea un palé para una nave de destino.
 2. Escanea cada paquete con el móvil o los marca en la lista. El portal muestra el contador.
@@ -150,13 +176,15 @@ Propuesta de flujo:
 
 Dentro del palé los paquetes van en cajas apiladas, y el palé se cierra. Escanear el QR del palé confirma todos sus paquetes. Un paquete escaneado que no esté en su caja y su palé es un error de quien empaqueta: el vendedor tiene que encontrarlo. **Aprobado** (21-12-2026).
 
-Propuesta de detalle: si en la nave falta un paquete de un palé recibido, el personal registra la incidencia «Falta en palé». El vendedor la ve en su portal con la referencia del paquete y el palé, para buscarlo en su almacén.
+Detalle: si en la nave falta un paquete de un palé recibido, el personal registra la incidencia «Falta en palé». El vendedor la ve en su portal con la referencia del paquete y el palé, para buscarlo en su almacén.
 
 Cada caja lleva también su propio QR con la lista de paquetes que contiene, por seguridad. Si el QR del palé se lee, no hace falta leer las cajas; si el del palé se rompe o no se lee, se escanean las cajas. **Aprobado** (21-12-2026).
 
+Cada paquete, cada caja y cada palé tienen un código único, unos dentro de otros. Escanear una caja registra todos los paquetes que contiene, y escanear un palé registra todos los paquetes de todas sus cajas. Sirve tanto para enviar como para recibir. **Aprobado** (21-12-2026).
+
 ## 7. Ciclo de vida y estados del paquete
 
-El paquete avanza de estado con cada escaneo, desde el alta del vendedor hasta la entrega o la devolución. La idea es **Aprobada** (17-12-2026); los nombres y las transiciones son **Propuesta**.
+El paquete avanza de estado con cada escaneo, desde el alta del vendedor hasta la entrega o la devolución. La idea es **Aprobada** (17-12-2026); los nombres y las transiciones son **Aprobados**.
 
 ```mermaid
 flowchart LR
@@ -217,7 +245,7 @@ Cada forma de entrega pide unos datos para poder demostrarla si el cliente recla
 
 Si un envío exige firma, se pide además de estos datos.
 
-Propuesta de añadidos: la app guarda automáticamente la hora y la ubicación GPS de cada entrega, y el destinatario recibe un aviso de dónde se ha dejado el paquete (vecino, comercio o buzón).
+Además: la app guarda automáticamente la hora y la ubicación GPS de cada entrega, y el destinatario recibe un aviso de dónde se ha dejado el paquete (vecino, comercio o buzón).
 
 Aviso para la arquitectura: guardar números de DNI es un dato personal protegido por la normativa de protección de datos. En esa fase habrá que decidir cuánto tiempo se guarda y quién puede verlo.
 
@@ -227,7 +255,7 @@ Las rutas no se crean de forma automática: el repartidor elige cómo enrutar se
 
 ### 8.1 Mapa al escanear la carga
 
-**Aprobado** (punto 4): al escanear sus paquetes, el repartidor ve un mapa con cada paquete en su punto de entrega. Propuesta de detalle:
+**Aprobado** (punto 4): al escanear sus paquetes, el repartidor ve un mapa con cada paquete en su punto de entrega. Detalle:
 
 - Cada escaneo añade el punto al momento, con un contador de paquetes cargados.
 - Los prioritarios y los PUDO se distinguen con un icono propio.
@@ -242,15 +270,15 @@ El apartado de enrutado está separado del mapa de carga. **Aprobado** (punto 4)
 | Prioridades primero | Entregar todos los prioritarios posibles y añadir los no prioritarios que quepan | Aprobado |
 | PUDOs antes del cierre | Dejar los paquetes de punto de recogida antes de su hora de cierre | Aprobado |
 | Orden por códigos postales | El repartidor ordena los CP (por ejemplo, primero 08212 y después otro) y la ruta se optimiza dentro de cada uno | Aprobado |
-| Ruta más corta | Menor tiempo total, sin objetivo especial | Propuesta |
+| Ruta más corta | Menor tiempo total, sin objetivo especial | Aprobado |
 
-Propuesta de reglas:
+Reglas:
 
 1. El sistema calcula la ruta con el modo elegido y la muestra en el mapa, con el orden de paradas y la hora estimada de cada una.
 2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día.
 3. Cada empresa decide qué modos tienen disponibles sus repartidores y cuál sale por defecto.
 
-Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). Propuesta: el repartidor elige el orden de importancia de los modos combinados.
+Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados.
 
 **Horarios de PUDO y negocios. Aprobado** (21-12-2026):
 
@@ -267,7 +295,7 @@ El apartado de enrutado incluye un chat con una IA especializada en rutas. El re
 
 Ejemplo tuyo: «tengo que ir al 08212 porque tengo un prioritario, y luego quiero ir a otro CP que son todo urbanizaciones y es más fácil entregar más paquetes».
 
-Propuesta de reglas:
+Reglas:
 
 1. La IA propone una ruta y explica en pocas frases por qué; nunca la aplica sola. El repartidor la acepta, la modifica o pide otra.
 2. La IA solo usa datos de la app: los paquetes cargados, el mapa, las zonas de carga, las restricciones y los horarios de PUDO.
@@ -287,13 +315,18 @@ El manager de nave reparte los paquetes entre los repartidores, ayudado por un s
 
 Esto coincide con la clasificación por ruta habitual en el sector, donde cada paquete va directamente al carril o ubicación de su ruta ([Racklify](https://racklify.com/encyclopedia/query/route-based-sortation/)).
 
-Propuesta de funcionamiento:
+Funcionamiento:
 
-1. **Ubicaciones con QR.** Cada carrito, jaula o estantería de la nave tiene un QR. Al clasificar, el personal escanea el paquete y después la ubicación donde lo deja. Así el sistema sabe en todo momento qué hay en cada sitio.
-2. **Vista de planificación.** El manager ve los paquetes de la nave agrupados por código postal, con cantidad, días en nave del más antiguo, prioritarios y volumen.
-3. **Sugerencia de reparto.** El sistema propone qué códigos postales o ubicaciones lleva cada repartidor, según antigüedad, prioridad, volumen y capacidad de su furgoneta. El manager la acepta o la cambia; nunca se aplica sola.
-4. **Asignación.** El manager asigna ubicaciones o paquetes a cada repartidor.
-5. **Recogida.** El repartidor escanea el QR de su carrito y todos sus paquetes pasan a «En reparto» con él. El mapa del apartado 8.1 se llena igual que si los hubiera escaneado uno a uno.
+1. **Rutas por código postal.** Cada ruta es un código postal o un grupo de códigos postales cercanos, por ejemplo 08530 y 08520. Es la base para empezar.
+2. **Zonas de nave por ruta.** Cada ruta tiene su zona de almacenaje en la nave. Al escanear un paquete en la entrada, la app le dice al mozo en qué zona dejarlo.
+3. **Los antiguos primero.** Los paquetes que llevan días en la nave tienen que salir antes que los recién llegados de la misma ruta, y estar en un sitio más accesible. La app guiará ese orden; el detalle se definirá más adelante.
+4. **QR de carritos, jaulas y estanterías.** Los crean e imprimen la dirección de nave o los mozos.
+5. **Vista de planificación.** El manager ve los paquetes de la nave agrupados por código postal, con cantidad, días en nave del más antiguo, prioritarios y volumen.
+6. **Sugerencia de reparto.** El sistema propone qué rutas lleva cada repartidor, según antigüedad, prioridad, volumen y capacidad de su furgoneta. El manager la acepta o la cambia; nunca se aplica sola.
+7. **Petición de carritos.** Antes de que empiecen los repartidores, el manager pide preparar los carritos de cada ruta. La petición aparece en la interfaz de los mozos con los paquetes que debe llevar cada carrito, cuántos son y cuáles son prioritarios.
+8. **Preparación.** El mozo coge los paquetes de la zona, los escanea y los asigna a un carrito con su QR.
+9. **Asignación.** El manager elige entre los carritos que existen en ese momento y asigna cada uno a un repartidor, por ejemplo el carrito X a David.
+10. **Recogida.** El repartidor escanea el QR de su carrito y todos sus paquetes pasan a «En reparto» con él. El mapa del apartado 8.1 se llena igual que si los hubiera escaneado uno a uno.
 
 **Faltas al recoger el carrito. Aprobado** (21-12-2026), con supervisión del manager:
 
@@ -304,7 +337,7 @@ Propuesta de funcionamiento:
 5. Los 2 del ticket se le quitan al repartidor y vuelven a la nave como «No localizado», porque nunca los cogió.
 6. Desde el área de manager se resuelve después si estaban en la nave o si el vendedor nunca los envió.
 
-Propuesta de detalle para el paso 6: el ticket tiene tres cierres posibles, «Encontrado en nave» (el paquete vuelve a estar disponible), «No enviado por el vendedor» (incidencia al vendedor) y «Perdido». Mientras el ticket no tiene visto bueno, el repartidor sigue siendo responsable de los 100.
+Detalle del paso 6: el ticket tiene tres cierres posibles, «Encontrado en nave» (el paquete vuelve a estar disponible), «No enviado por el vendedor» (incidencia al vendedor) y «Perdido». Mientras el ticket no tiene visto bueno, el repartidor sigue siendo responsable de los 100.
 
 ### 8.5 Supervisión de los repartidores
 
@@ -320,7 +353,7 @@ Esta parte se podrá ampliar más adelante.
 
 El mapa del repartidor es el plato fuerte del producto y entra en el MVP con las restricciones de calles. **Aprobado** (punto 11). Las zonas de carga y descarga se ven en el mapa y la IA de rutas las usa. **Aprobado** (punto 4).
 
-Propuesta de capas del mapa:
+Capas del mapa:
 
 | Capa | Qué muestra |
 | --- | --- |
@@ -330,10 +363,10 @@ Propuesta de capas del mapa:
 | Restricciones | Zonas peatonales, horarios de acceso, límites de tonelaje y altura, zonas de bajas emisiones |
 | Paradas a pie | Grupos de paquetes que se pueden entregar andando desde una zona de carga |
 
-Propuesta de reglas:
+Reglas:
 
 1. La ruta evita las calles que el vehículo del repartidor no puede usar, según su perfil (apartado 9.1).
-2. Una parada a pie agrupa los paquetes que están a menos de X minutos andando de una zona de carga. Propongo X = 2 minutos por defecto, configurable por la empresa.
+2. Una parada a pie agrupa los paquetes que están a menos de X minutos andando de una zona de carga. X = 2 minutos por defecto, configurable por la empresa.
 3. La ruta respeta el tiempo máximo de la zona de carga. Por ejemplo, en Barcelona el máximo es de 30 minutos, de 8:00 a 20:00 en días laborables, y hay que validar el estacionamiento en la app municipal SPRO ([Ajuntament de Barcelona](https://barcelona.cat/mobilitat/ca/serveis/distribucio-urbana-de-mercaderies-dum/informacio-practica-de-la-dum)).
 
 **Fuentes de datos. Aprobado** (21-12-2026): las zonas de carga y descarga, sus horarios y las restricciones se toman de fuentes oficiales y fiables (ayuntamientos, comunidades autónomas…), y se completan con los avisos de los repartidores. Barcelona, por ejemplo, publica datos de sus zonas DUM con licencia CC BY 4.0 ([datos.gob.es](https://datos.gob.es/es/catalogo/l01080193-estacionamientos-del-area-de-distribucion-urbana-de-mercancias-dum-de-la-ciudad-de-barcelona1)).
@@ -377,13 +410,13 @@ Reglas aprobadas:
 4. Al llegar al límite de confirmaciones, la calle queda marcada definitivamente y el sistema nunca manda por ahí a un vehículo de esas medidas.
 5. Un aviso temporal se vuelve a preguntar a quien pasa por la zona, para saber si sigue.
 
-**Límite de confirmaciones. Aprobado** (21-12-2026): un aviso de calle queda definitivo con 5 confirmaciones. Si varios repartidores lo desmienten, por ejemplo un aviso de que no cabe una furgoneta de 2 m y 2 o 3 repartidores dicen que sí cabe, se borra definitivamente. El objetivo es que los avisos sean correctos y hagan ahorrar tiempo, sin bulos. Propuesta: el aviso se borra con 3 desmentidos.
+**Límite de confirmaciones. Aprobado** (21-12-2026): un aviso de calle queda definitivo con 5 confirmaciones. Si varios repartidores lo desmienten, por ejemplo un aviso de que no cabe una furgoneta de 2 m y 2 o 3 repartidores dicen que sí cabe, se borra definitivamente. El objetivo es que los avisos sean correctos y hagan ahorrar tiempo, sin bulos. El aviso se borra con 3 desmentidos.
 
 ## 10. Portal del destinatario
 
 El destinatario tiene una vista informativa con la vida del paquete, tiempos y entregas, y un canal para hacer consultas y saber dónde está el paquete en cada momento. **Aprobado** (punto 9).
 
-Propuesta de detalle:
+Detalle:
 
 1. El destinatario recibe un enlace de seguimiento por SMS o email cuando el paquete llega a la nave. No necesita crear cuenta.
 2. La página muestra el historial de estados, la hora estimada de entrega cuando el paquete está en reparto y, si va a un PUDO, su dirección y horario.
@@ -394,9 +427,11 @@ Propuesta de detalle:
 1. Cuando el paquete está en la ruta de un repartidor, el destinatario ve una franja de una hora centrada en la hora prevista. Por ejemplo, si la ruta pasa a las 12:00, ve «entre 11:30 y 12:30».
 2. Puede comunicar problemas o dudas del paquete hablando con la IA o con un agente de la empresa.
 
-Propuesta de detalle: la IA responde primero con los datos del paquete; si no puede resolverlo, pasa la conversación a un agente de la empresa cliente. Cambiar fecha, dirección o PUDO no entra en esta versión. Falta definir qué pasa si la hora prevista cambia durante el día; propongo actualizar la franja y avisar al destinatario si se mueve más de 30 minutos.
+Detalle: la IA responde primero con los datos del paquete; si no puede resolverlo, pasa la conversación a un agente de la empresa cliente. Cambiar fecha, dirección o PUDO no entra en esta versión. Si la hora prevista cambia durante el día, se actualiza la franja y se avisa al destinatario si se mueve más de 30 minutos.
 
-Propuesta sobre el vendedor: en su portal ve el estado de todos sus envíos y las incidencias, con el mismo historial que el destinatario.
+Las consultas que la IA no resuelve llegan a una sección del área de manager, «Comunicación con clientes», desde donde la dirección de nave las atiende y ve todo lo que está pasando. Un rol de administración aparte queda para más adelante. **Aprobado** (21-12-2026).
+
+Vendedor: en su portal ve el estado de todos sus envíos y las incidencias, con el mismo historial que el destinatario.
 
 ## 11. Caducidad, incidencias y devoluciones
 
@@ -420,13 +455,13 @@ Valores por defecto con los que empieza cada empresa (propuesta aprobada el 21-1
 | Días en un PUDO esperando recogida | 5 |
 | Destino al caducar | Devolución al vendedor |
 
-Propuesta del menú de configuración del manager: plazos de caducidad, reglas de prioridad (apartado 4), modos de enrutado disponibles y por defecto (apartado 8.2), minutos a pie de una parada agrupada (apartado 9) y si se exige firma en la entrega (apartado 7). Propongo que los valores sean de la empresa y se apliquen a todas sus naves.
+Menú de configuración del manager: plazos de caducidad, reglas de prioridad (apartado 4), modos de enrutado disponibles y por defecto (apartado 8.2), minutos a pie de una parada agrupada (apartado 9) y si se exige firma en la entrega (apartado 7). Los valores son de la empresa y se aplican a todas sus naves.
 
 ### Incidencias
 
-Propuesta de tipos de incidencia que registra el repartidor o la nave: destinatario ausente, dirección incorrecta o incompleta, rechazado por el destinatario, paquete dañado, falta en palé y PUDO cerrado o lleno.
+Tipos de incidencia que registra el repartidor o la nave: destinatario ausente, dirección incorrecta o incompleta, rechazado por el destinatario, paquete dañado, falta en palé y PUDO cerrado o lleno.
 
-Propuesta de reglas:
+Reglas:
 
 1. Toda incidencia necesita un tipo; la foto y el comentario son opcionales.
 2. Un paquete con incidencia vuelve a la nave y queda listo para otro intento, salvo que haya agotado los intentos.
@@ -437,7 +472,7 @@ Propuesta de reglas:
 
 Toda la plataforma está en español, catalán e inglés, con un selector en Ajustes que cambia la app entera. **Aprobado** (17-12-2026).
 
-Propuesta: el idioma lo elige cada usuario, y la página del destinatario sigue el idioma de su navegador con opción de cambiarlo.
+El idioma lo elige cada usuario, y la página del destinatario sigue el idioma de su navegador con opción de cambiarlo.
 
 ## 13. Tema claro y oscuro
 
@@ -445,14 +480,7 @@ En Ajustes, cada usuario elige tema claro, oscuro o automático. En automático,
 
 ## 14. Repositorio y decisiones pendientes
 
-Claude vaciará el repositorio para que solo quede la versión nueva, sin código, documentación, ramas ni issues del proyecto antiguo. **Aprobado** (punto 12). Se hará al final de la Etapa 2, cuando apruebes este documento, porque es irreversible.
-
-Antes de hacerlo hace falta:
-
-1. Conectar tu cuenta de GitHub a Claude.
-2. Tu confirmación explícita ese día.
-
-Puede que borrar las issues antiguas (#1 a #9) requiera permisos de administrador que Claude no tenga desde aquí. Si es así, te diré los pasos exactos para hacerlo tú desde GitHub.
+El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
 
 ### Pendiente para la arquitectura
 
