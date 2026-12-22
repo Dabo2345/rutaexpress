@@ -218,7 +218,7 @@ Para saber qué cabe en una furgoneta, la app usa las medidas reales; la talla s
 
 Mientras los mozos escanean, la app les recuerda que tienen que meter en la caja o el palé todo lo que escanean. Antes de enviar, el manager del vendedor da el OK a que cada paquete está en el sitio que indica la aplicación.
 
-**Propuesta** de funciones:
+Funciones de cada uno. **Aprobado** (22-12-2026). Un vendedor que trabaja solo hace los dos papeles.
 
 | Rol | Qué puede hacer |
 | --- | --- |
@@ -332,7 +332,7 @@ Un paquete que no se entrega vuelve a la nave para otro intento; cuando agota el
 | En PUDO | Escaneo al dejarlo en el punto de recogida | Repartidor |
 | Entregado | Confirmación de entrega con sus datos, o recogida en el PUDO | Repartidor o PUDO |
 | Incidencia | Registro del motivo de no entrega | Repartidor o nave |
-| Caducado | Fin de intentos o de días (apartado 11) | Sistema |
+| Caducado | Fin del plazo sin respuesta del cliente (apartado 11) | Sistema |
 | Devuelto al vendedor | Escaneo de entrega al vendedor | Personal de nave o repartidor |
 | Retenido por dirección | Dirección incorrecta, hasta que el vendedor la corrige (apartado 11) | Repartidor o nave |
 
@@ -629,7 +629,7 @@ Detalle:
 1. Cuando el paquete está en la ruta de un repartidor, el destinatario ve una franja de una hora centrada en la hora prevista. Por ejemplo, si la ruta pasa a las 12:00, ve «entre 11:30 y 12:30».
 2. Puede comunicar problemas o dudas del paquete hablando con la IA o con un agente de la empresa.
 
-Detalle: la IA responde primero con los datos del paquete; si no puede resolverlo, pasa la conversación a un agente de la empresa cliente. Tras un intento fallido, el destinatario puede cambiar la dirección (apartado 11). Cambiar de fecha o de PUDO no entra en esta versión. Si la hora prevista cambia durante el día, se actualiza la franja y se avisa al destinatario si se mueve más de 30 minutos.
+Detalle: la IA responde primero con los datos del paquete; si no puede resolverlo, pasa la conversación a un agente de la empresa cliente. Tras un intento fallido, el destinatario puede cambiar la dirección (apartado 11). Para acordar otro día habla con el repartidor o con el manager. Cambiar de PUDO no entra en esta versión. Si la hora prevista cambia durante el día, se actualiza la franja y se avisa al destinatario si se mueve más de 30 minutos.
 
 Las consultas que la IA no resuelve llegan a una sección del área de manager, «Comunicaciones», desde donde la dirección de nave las atiende y ve todo lo que está pasando. Un rol de administración aparte queda para más adelante. **Aprobado** (21-12-2026).
 
@@ -645,14 +645,7 @@ Las consultas que la IA no resuelve llegan a una sección del área de manager, 
 
 El repartidor también puede llamar al cliente desde cada paquete, con el teléfono que ha dado el vendedor. Lo que afecta a la entrega de ese día, como dejarlo en el bar de abajo, lo hablan el cliente y el repartidor sin pasar por la dirección. **Aprobado** (22-12-2026).
 
-**Número del repartidor. Aprobado** (22-12-2026): el cliente no debe verlo cuando le llama. Falta elegir cómo:
-
-| Opción | Coste | Inconveniente |
-| --- | --- | --- |
-| Llamar con número oculto (**Propuesta** para la primera versión) | No necesita ningún servicio de pago | El cliente ve «número oculto» y puede no contestar, y no puede devolver la llamada. En Android se puede marcar #31# delante del número ([Xataka](https://www.xataka.com/basics/como-hacer-llamadas-numero-oculto)). En iPhone una app no puede marcar ese código ([Apple](https://developer.apple.com/library/ios/featuredarticles/iphoneurlscheme_reference/phonelinks/phonelinks.html)), así que el repartidor lo activa una vez en los ajustes del teléfono |
-| Número intermedio de la empresa | Por minuto | Hay que contratar un servicio de telefonía |
-
-En los dos casos, el chat de la aplicación es gratuito y no enseña ningún número.
+**Número del repartidor. Aprobado** (22-12-2026). En la primera versión el repartidor llama desde su teléfono, con su propio número. Un número intermedio que lo oculte queda para el futuro. El chat de la aplicación no enseña ningún número.
 
 ### Avisos por correo
 
@@ -684,12 +677,12 @@ Cada empresa configura sus plazos de caducidad desde el panel del manager de nav
 | InPost, taquilla en España | 5 días | Se considera no recogido y vuelve al remitente ([InPost](https://www.inpost.es/realiza-un-envio/condiciones-generales-de-venta-a-clientes-profesionales/)) |
 | Correos, envíos con dos intentos | Segundo intento en 24 horas | Aviso para recoger en oficina ([Correos](https://www.correos.es/es/es/particulares/recibir)) |
 
-Valores por defecto con los que empieza cada empresa (aprobados el 21-12-2026; los intentos y los días en PUDO, cambiados el 22-12-2026):
+Valores por defecto con los que empieza cada empresa (aprobados el 21-12-2026; los intentos, los días sin respuesta y los días en PUDO, cambiados el 22-12-2026):
 
 | Parámetro | Valor por defecto |
 | --- | --- |
-| Intentos de entrega a domicilio | 5 |
-| Días en la nave tras el último intento | 7 |
+| Intentos de entrega sin ninguna respuesta del cliente | 5 |
+| Días sin ninguna respuesta del cliente antes del último aviso | 12 |
 | Días en un PUDO esperando recogida | 15 |
 | Destino al caducar | Devolución al vendedor |
 
@@ -711,10 +704,25 @@ Reglas:
 **Intentos fallidos. Aprobado** (22-12-2026):
 
 1. En cada intento fallido, el destinatario recibe un correo con el motivo. Desde el enlace puede cambiar la dirección o hablar con el manager.
-2. La app guarda los días que lleva cada paquete en la nave y sus intentos.
-3. Tras 5 intentos sin respuesta del cliente, la empresa hace un último intento de contactar con él. Si no contesta en el plazo de días en la nave, el paquete se devuelve al vendedor.
+2. La app guarda los días que lleva cada paquete en la nave, sus intentos y cada contacto con el cliente.
+3. Después, lo que pasa con el paquete depende de si el cliente responde:
 
-Un paquete no entregado por falta de tiempo no gasta intento. La avería del vehículo es un motivo propio de no entrega. **Aprobado** (22-12-2026).
+| Situación | Qué se hace | ¿Gasta intento? |
+| --- | --- | --- |
+| El cliente responde y quiere el paquete, pero no está o no puede | Se acuerda un día en que pueda o se cambia la dirección, y se entrega | No |
+| El cliente responde y no quiere el paquete o no puede recibirlo | Se devuelve al vendedor | No |
+| El cliente no responde por ningún medio | Se vuelve a intentar, hasta 5 veces | Sí |
+| 12 días sin ninguna respuesta | Último aviso: tiene que contestar o el paquete se devuelve al vendedor | No |
+| Falta de tiempo o avería del vehículo | El paquete vuelve a salir | No |
+
+«No responde» significa que no coge las llamadas, no contesta en el chat, no escribe por correo y no habla con el manager. Basta una respuesta por cualquiera de esos medios para que cuente como contacto.
+
+**Propuesta** para los detalles que faltan (preguntas Q-15 a Q-18 del apartado 16):
+
+1. Los 12 días se cuentan desde el primer intento fallido. Tras el quinto intento, el paquete espera en la nave hasta el día 12.
+2. Después del último aviso, el cliente tiene 3 días para contestar.
+3. Si el cliente contesta, los intentos y los días vuelven a cero. Si luego falta al día acordado sin avisar, ese es el primer intento de la nueva cuenta.
+4. El día acordado puede ser como máximo 15 días después. El manager puede ampliarlo.
 
 **Devoluciones al vendedor. Aprobado** (22-12-2026). Se agrupan en una caja o un palé con QR y el vendedor confirma que las ha recibido.
 
@@ -747,7 +755,7 @@ Hasta que el cliente lo recoge, el paquete está en estado «En PUDO», aunque p
 1. Un paquete está en el PUDO 15 días como máximo.
 2. Pasado ese plazo, el primer repartidor que vaya a ese PUDO lo recoge y lo escanea como «Devuelto del PUDO».
 3. La nave lo escanea al llegar y deja de constar en el PUDO.
-4. El cliente tiene que hablar con el manager para que vuelva a salir a reparto o se devuelva al vendedor. Si no dice nada, se aplica el plazo de días en la nave (apartado 11).
+4. El cliente tiene que hablar con el manager para que vuelva a salir a reparto o se devuelva al vendedor. Si no dice nada, se aplica el plazo sin respuesta (apartado 11).
 
 ## 15. Trabajo sin cobertura y escaneo
 
@@ -771,6 +779,7 @@ Todas están **pendientes de aprobación**. La recomendación es de Claude.
 
 | Id | Pregunta | Recomendación |
 | --- | --- | --- |
-| Q-12 | ¿Gasta intento un paquete no entregado por avería? | No, porque nadie ha llegado a la dirección |
-| Q-13 | ¿Cómo se oculta el número del repartidor en la primera versión? | Número oculto, sin servicio de pago; el número intermedio, más adelante (apartado 10) |
-| Q-14 | ¿Vale el reparto de funciones entre el manager y los mozos del vendedor? | La tabla del apartado 4. Un vendedor que trabaja solo hace los dos papeles |
+| Q-15 | ¿Desde cuándo se cuentan los 12 días sin respuesta? | Desde el primer intento fallido |
+| Q-16 | ¿Cuántos días tiene el cliente para contestar al último aviso? | 3 días; después se devuelve al vendedor |
+| Q-17 | Si el cliente contesta y luego deja de responder, ¿se empieza a contar de nuevo? | Sí, los intentos y los días vuelven a cero |
+| Q-18 | ¿Hasta cuándo puede aplazar la entrega un cliente que sí contesta? | 15 días como máximo; el manager puede ampliarlo |
