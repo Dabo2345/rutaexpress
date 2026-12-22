@@ -37,8 +37,8 @@ Cada apartado distingue tres estados:
 | D-21 | Furgonetas con matrícula, asignadas por la dirección, con cambio diario y registro | Aprobado | Nada |
 | D-22 | La dirección no ve GPS en directo: estadísticas, fallos y horas de cada gestión | Aprobado | Nada |
 | D-23 | Tema claro, oscuro o automático en Ajustes | Aprobado | Nada |
-| D-24 | Inicio de sesión para todos, registro de acciones y cambio entre cuentas guardadas | Aprobado | Detalles del inicio de sesión y las cuentas |
-| D-25 | Vendedor invitado por correo, con su interfaz de envíos y recepción aceptada por el distribuidor | Aprobado | Si un vendedor con dos empresas tiene dos cuentas |
+| D-24 | Inicio de sesión para todos, registro de acciones y cambio entre cuentas guardadas | Aprobado | Cómo entran mozos y repartidores (PIN o contraseña) |
+| D-25 | Vendedor invitado por correo, con su interfaz de envíos y recepción aceptada por el distribuidor | Aprobado | Nada: una sola cuenta con sus empresas separadas |
 | D-26 | Códigos anidados: escanear la caja o el palé registra todo su contenido | Aprobado | Nada |
 | D-27 | «Comunicación con clientes» en el área de manager | Aprobado | Nada |
 | D-28 | Rutas por código postal, zona por ruta, antiguos primero y petición de carritos a los mozos | Aprobado | Cómo guiar el orden de los antiguos (más adelante) |
@@ -82,9 +82,35 @@ El área de manager la usan todas las personas que gestionan la nave, que en una
 
 1. Dirección de nave, mozos, repartidores y vendedores entran siempre con su propio inicio de sesión.
 2. Todo lo que hace cada cuenta queda registrado, para saber quién hizo cada gestión.
-3. Desde su cuenta, cualquier usuario puede cambiar a otra cuenta guardada en el mismo dispositivo sin volver a escribir la contraseña: toca su identificador, elige «Cambiar de cuenta» y ve la lista de cuentas registradas en ese dispositivo.
+3. Desde su cuenta, cualquier usuario puede cambiar a otra cuenta guardada en el mismo dispositivo desde su foto o identificador de usuario: ve las cuentas abiertas en ese dispositivo y elige otra. En el dispositivo habitual de esa cuenta solo pide la contraseña; en un dispositivo nuevo pide además el código de verificación. Si el cambio se muestra como desplegable sobre la foto o como apartado propio se decide en el diseño.
 
-Los detalles del inicio de sesión y de la gestión de cuentas se están definiendo en el hilo de diseño y se añadirán aquí.
+### Alta y gestión de usuarios
+
+**Aprobado** (22-12-2026):
+
+1. Al contratar RutaExpress, la empresa da de alta a su primer usuario de dirección. Ese usuario invita al resto: otros usuarios de dirección, mozos y repartidores.
+2. La dirección crea cada cuenta con el correo electrónico del trabajador. Le llega un correo para poner su contraseña, y desde entonces su correo es su identificador de inicio de sesión.
+3. La dirección controla los usuarios: crea cuentas para trabajadores nuevos y desactiva las de quien deja la empresa.
+4. Una cuenta desactivada no puede entrar, pero su historial se conserva. Cuánto tiempo se guardan los registros (1 a 5 años, por ejemplo) se definirá más adelante.
+5. La dirección ve todos los registros de la nave y de todos sus trabajadores, incluido quién hizo qué con cada paquete.
+
+### Inicio de sesión
+
+**Aprobado** (22-12-2026):
+
+1. Dirección y vendedores entran con correo electrónico y contraseña.
+2. La contraseña tiene de 8 a 20 caracteres, con al menos una mayúscula, una minúscula, un número y un carácter especial.
+3. Al entrar desde un dispositivo donde esa cuenta nunca ha iniciado sesión, se envía un código de 6 cifras al correo de la cuenta y hay que escribirlo en la app. En el dispositivo habitual solo se pide la primera vez.
+4. La sesión no se cierra sola, tampoco en las PDA compartidas por turnos. Solo se cierra con «Cerrar sesión» en el apartado Yo o al cambiar a otra cuenta.
+
+**Recuperar la contraseña**, para todos los roles:
+
+1. Debajo del inicio de sesión hay un botón «Restablecer contraseña».
+2. El usuario escribe el correo asociado a su cuenta y recibe un código de verificación.
+3. Escribe el código en la app.
+4. Si es correcto, escribe la nueva contraseña dos veces y queda restablecida.
+
+**Decisión pendiente: cómo entran mozos y repartidores.** Elegiste usuario y PIN, pero también describiste para ellos correo y contraseña. Se está aclarando en el hilo de diseño.
 
 Los autónomos trabajan desde la nave de la empresa que los contrata y usan la misma app que un repartidor asalariado. **Aprobado** (17-12-2026).
 
@@ -132,6 +158,7 @@ Toda dirección se valida al darla de alta. **Aprobado**. Detalle: el sistema ge
 3. El distribuidor acepta la recepción, y los dos ven en todo momento cómo va cada envío. Por ejemplo, la tienda de zapatos Manolo envía X bultos a la distribuidora José Luis, José Luis los acepta y Manolo ve que se han aceptado.
 4. Cualquier reclamación entre los dos se basa en lo registrado. Si se envían 1.000 paquetes y se reciben 999, queda el rastro para averiguar qué ha pasado.
 5. El vendedor genera sus claves de la API en su portal. Aprobado por recomendación de Claude, porque lo dejaste a su elección.
+6. Un vendedor que trabaja con varias empresas de reparto tiene una sola cuenta. Dentro de ella ve la lista de empresas con las que trabaja, y cada una tiene su espacio separado, con su información y sus herramientas para gestionar paquetes y envíos. **Aprobado** (22-12-2026).
 
 ### Prioridad
 
