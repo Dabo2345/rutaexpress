@@ -677,12 +677,14 @@ Cada empresa configura sus plazos de caducidad desde el panel del manager de nav
 | InPost, taquilla en España | 5 días | Se considera no recogido y vuelve al remitente ([InPost](https://www.inpost.es/realiza-un-envio/condiciones-generales-de-venta-a-clientes-profesionales/)) |
 | Correos, envíos con dos intentos | Segundo intento en 24 horas | Aviso para recoger en oficina ([Correos](https://www.correos.es/es/es/particulares/recibir)) |
 
-Valores por defecto con los que empieza cada empresa (aprobados el 21-12-2026; los intentos, los días sin respuesta y los días en PUDO, cambiados el 22-12-2026):
+Valores por defecto con los que empieza cada empresa (aprobados el 21-12-2026 y ampliados el 22-12-2026):
 
 | Parámetro | Valor por defecto |
 | --- | --- |
 | Intentos de entrega sin ninguna respuesta del cliente | 5 |
 | Días sin ninguna respuesta del cliente antes del último aviso | 12 |
+| Días para contestar al último aviso | 3 |
+| Días máximos para aplazar una entrega acordada con el cliente | 15 |
 | Días en un PUDO esperando recogida | 15 |
 | Destino al caducar | Devolución al vendedor |
 
@@ -717,12 +719,12 @@ Reglas:
 
 «No responde» significa que no coge las llamadas, no contesta en el chat, no escribe por correo y no habla con el manager. Basta una respuesta por cualquiera de esos medios para que cuente como contacto.
 
-**Propuesta** para los detalles que faltan (preguntas Q-15 a Q-18 del apartado 16):
+**Plazos. Aprobado** (22-12-2026):
 
-1. Los 12 días se cuentan desde el primer intento fallido. Tras el quinto intento, el paquete espera en la nave hasta el día 12.
-2. Después del último aviso, el cliente tiene 3 días para contestar.
+1. Los 12 días se cuentan desde el primer intento fallido sin comunicación por parte del cliente. Tras el quinto intento, el paquete espera en la nave hasta el día 12.
+2. Después del último aviso, el cliente tiene 3 días para contestar. Si no contesta, el paquete se devuelve al vendedor.
 3. Si el cliente contesta, los intentos y los días vuelven a cero. Si luego falta al día acordado sin avisar, ese es el primer intento de la nueva cuenta.
-4. El día acordado puede ser como máximo 15 días después. El manager puede ampliarlo.
+4. El día acordado puede ser como máximo 15 días después. Cada empresa ajusta ese máximo según lo que pueda guardar su nave.
 
 **Devoluciones al vendedor. Aprobado** (22-12-2026). Se agrupan en una caja o un palé con QR y el vendedor confirma que las ha recibido.
 
@@ -775,11 +777,9 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Todas están **pendientes de aprobación**. La recomendación es de Claude.
+Las preguntas Q-01 a Q-18 están respondidas. Quedan dos propuestas de Claude **pendientes de aprobación**:
 
 | Id | Pregunta | Recomendación |
 | --- | --- | --- |
-| Q-15 | ¿Desde cuándo se cuentan los 12 días sin respuesta? | Desde el primer intento fallido |
-| Q-16 | ¿Cuántos días tiene el cliente para contestar al último aviso? | 3 días; después se devuelve al vendedor |
-| Q-17 | Si el cliente contesta y luego deja de responder, ¿se empieza a contar de nuevo? | Sí, los intentos y los días vuelven a cero |
-| Q-18 | ¿Hasta cuándo puede aplazar la entrega un cliente que sí contesta? | 15 días como máximo; el manager puede ampliarlo |
+| Q-19 | ¿Valen los límites de volumen de las tallas S, M, L y XL? | Los de la tabla de «Peso y tamaño» (apartado 4), ajustables con paquetes reales |
+| Q-20 | ¿Cómo ayuda la app a encontrar cada paquete en la furgoneta? | Número de parada en cada paquete y, si el repartidor quiere, la zona donde lo deja (apartado 8) |
