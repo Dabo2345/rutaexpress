@@ -12,13 +12,13 @@ El proyecto está en fase de diseño. Todavía no hay código.
 
 ## Usuarios
 
-Dentro de la empresa hay tres roles en la misma aplicación, cada uno con solo sus funciones: dirección de nave (manager o administrador), mozo de almacén y repartidor (asalariado o autónomo). Fuera de ella están los vendedores (portal web o API) y los destinatarios (página de seguimiento).
+Dentro de la empresa hay tres roles en la misma aplicación, cada uno con solo sus funciones: dirección de nave (manager o administrador), mozo de almacén y repartidor (asalariado o autónomo). Fuera de ella están los vendedores (manager y mozos, en portal web o API), los puntos de recogida y los destinatarios (página de seguimiento).
 
 ## Documentación
 
 | Documento | Estado |
 | --- | --- |
-| [Especificación funcional](docs/especificacion-funcional.md) | Aprobada el 21-12-2026 |
+| [Especificación funcional](docs/especificacion-funcional.md) | Aprobada el 21-12-2026; ampliada el 22-12-2026, con detalles pendientes en el apartado 16 |
 
 Idiomas de la aplicación: español, catalán e inglés, con tema claro, oscuro o automático. Lanzamiento previsto: Cataluña, después España y más adelante Europa.
 
