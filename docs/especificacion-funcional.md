@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las pocas del 22-12-2026 que siguen abiertas llevan la marca «Propuesta».
+- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas.
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -44,7 +44,7 @@ Cada apartado distingue tres estados:
 | D-28 | Rutas por código postal, zona por ruta, antiguos primero y petición de carritos a los mozos | Aprobado | Cómo guiar el orden de los antiguos (más adelante) |
 | D-29 | El vendedor genera sus claves de la API en su portal | Aprobado | Nada |
 
-Decisiones de la revisión de funciones, todas aprobadas el 22-12-2026. Lo poco que queda por confirmar está en el apartado 16.
+Decisiones de la revisión de funciones, todas aprobadas el 22-12-2026. No queda nada por confirmar.
 
 | Id | Decisión | Apartado |
 | --- | --- | --- |
@@ -190,14 +190,27 @@ Toda dirección se valida al darla de alta. **Aprobado**. Detalle: el sistema ge
 
 El vendedor da siempre la altura, la anchura y la largura, tanto en el portal como por API. Con ellas, la app clasifica el paquete sola en talla S, M, L o XL. **Aprobado** (22-12-2026).
 
-**Propuesta** de límites iniciales, que se podrán ajustar con paquetes reales:
+**Baremo de tallas. Aprobado** (22-12-2026). La talla sale solo de las medidas. El paquete recibe la talla más pequeña en la que cabe, en cualquier posición. Las cifras son las iniciales y se ajustarán con paquetes reales.
 
-| Talla | Volumen | Ejemplo |
-| --- | --- | --- |
-| S | Hasta 10 litros | Funda, libro, móvil |
-| M | De 10 a 40 litros | Caja de zapatos grande |
-| L | De 40 a 120 litros | Caja de microondas |
-| XL | Más de 120 litros, o algún lado de más de 120 cm | Televisor, mueble, bulto irregular |
+| Talla | Medidas máximas |
+| --- | --- |
+| S | 30 × 20 × 15 cm |
+| M | 40 × 30 × 30 cm |
+| L | 60 × 40 × 40 cm |
+| XL | Todo lo que no cabe en L |
+
+El peso va aparte y no cambia la talla. **Aprobado** (22-12-2026):
+
+| Peso | Etiqueta |
+| --- | --- |
+| Hasta 5 kg | Ligero |
+| De 5 a 15 kg | Medio |
+| Desde 15 kg | Pesado |
+| Desde 25 kg | Pesado, con el aviso «Dos personas» |
+
+El aviso «Dos personas» solo informa: no bloquea ni cambia nada.
+
+**Rutas con mucho peso. Aprobado** (22-12-2026). Al planificar, si una ruta lleva más de 10 paquetes de 25 kg o más, la app recomienda al manager que la hagan dos repartidores en vez de uno, o que el repartidor lleve una carretilla o algo parecido. Es una recomendación: decide el manager.
 
 Para saber qué cabe en una furgoneta, la app usa las medidas reales; la talla sirve para repartir y colocar los paquetes de un vistazo.
 
@@ -259,7 +272,7 @@ El vendedor imprime la etiqueta RutaExpress desde el portal y la pega en cada pa
 
 Reglas comunes:
 
-1. Cada bulto tiene un identificador RutaExpress único dentro de su empresa.
+1. Cada paquete tiene un código RutaExpress único dentro de su empresa, que no cambia nunca. Es lo que lleva su QR. Al escanearlo, la app muestra los datos del destinatario y todas las características del paquete. **Aprobado** (22-12-2026).
 2. La etiqueta RutaExpress lleva, de arriba abajo: un QR grande; el código postal en grande con la población y la provincia al lado (por ejemplo, 08130, Santa Perpètua de Mogoda, Barcelona); el nombre y la dirección del destinatario; y abajo a la izquierda el mismo QR en pequeño, con el código del paquete escrito al lado. El QR se repite en varias posiciones y tamaños estándar, para que siempre se pueda leer alguno. No lleva teléfono, DNI ni ningún otro dato personal. Aprobado el 22-12-2026.
 3. Si una etiqueta llega dañada o ilegible, el personal de nave reimprime la misma etiqueta buscando el paquete por la referencia del vendedor. Es una excepción, no un modo de trabajo.
 
@@ -431,7 +444,16 @@ Reglas:
 2. La IA solo usa datos de la app: los paquetes cargados, el mapa, las zonas de carga, las restricciones y los horarios de PUDO.
 3. La IA puede sugerir paradas agrupadas, por ejemplo: «aparca en la zona de carga de la calle X; tienes 5 paquetes a menos de 2 minutos a pie».
 4. Responde en el idioma elegido en Ajustes.
-5. Si no entiende el objetivo, pregunta en lugar de inventar una ruta.
+5. Si no entiende el objetivo o puede entenderse de dos maneras, pregunta en lugar de inventar una ruta.
+
+**Decirle qué paquetes entran en la ruta. Aprobado** (22-12-2026). El repartidor puede escanear una ruta y más tarde otra. Entonces le dice al asistente qué paquetes entran y cuáles no, y la IA calcula la ruta con eso. Tiene que entender lo que un repartidor pueda decirle sobre su ruta, por ejemplo:
+
+- «Los que he escaneado antes no los entrego; solo los de ahora».
+- «De los de antes, quita los que no son prioritarios y añade los prioritarios que acabo de escanear».
+
+Para eso la app guarda cuándo y en qué carga se escaneó cada paquete, además de su prioridad, su código postal y su tipo de entrega.
+
+**Paquetes que quedan fuera de la ruta. Aprobado** (22-12-2026). Cuentan como «falta de tiempo» y no gastan intento, porque el cliente no ha fallado. Siguen a cargo del repartidor hasta que los entrega o los devuelve a la nave. Antes de aplicar la ruta, la app muestra cuántos paquetes entran y cuántos quedan fuera.
 
 ### 8.4 Planificación del manager de nave
 
@@ -517,9 +539,17 @@ Esta parte se podrá ampliar más adelante.
 
 ### 8.9 Orden de la furgoneta
 
-**Aprobado** (22-12-2026). La app ayuda a colocar y encontrar los paquetes en la furgoneta, según el orden de la ruta y la talla de cada paquete.
+**Aprobado** (22-12-2026). La app dice en qué orden se carga la furgoneta, al revés que la ruta: lo último que se entrega va al fondo. Así todos los repartidores cargan igual y nadie pierde tiempo buscando un paquete.
 
-**Propuesta:** cada paquete recibe su número de parada al calcular la ruta. Al colocarlo, el repartidor puede marcar la zona (delante, detrás, estante o suelo), y al llegar a la parada la app le muestra el número, la talla y la zona.
+1. Primero se escanean todos los paquetes asignados a ese repartidor ese día, uno a uno o con el QR de su caja o carrito.
+2. Después se calcula la ruta, con el modo que elija ese día (apartado 8.2). Hasta entonces no se carga la furgoneta, porque el orden cambia cada día.
+3. La app muestra la lista de carga, de la última entrega a la primera. En una ruta de 80 paquetes se coloca primero el 80, luego el 79, el 78 y así hasta el 1, que queda más a mano.
+4. La lista empieza por el grupo de paquetes que van al fondo y sigue hacia la puerta.
+5. No hay zonas como «arriba a la derecha»: el único criterio es el orden de la ruta.
+
+**Ayuda al cargar. Aprobado** (22-12-2026). La lista se divide en grupos de 20 paquetes. Al escanear cualquier paquete, la app dice su número y si toca cargarlo ya.
+
+**Si la ruta cambia con la furgoneta ya cargada. Aprobado** (22-12-2026). Cada paquete conserva el número con el que se cargó, y la app lo muestra en cada parada. Así el repartidor sabe a qué altura de la furgoneta buscarlo. Ese número de carga se añade al código único del paquete (apartado 5), no lo sustituye: el número 60 se repite cada día y en cada furgoneta, y el código no se repite nunca.
 
 ### 8.10 Estadísticas
 
@@ -777,9 +807,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-18 están respondidas. Quedan dos propuestas de Claude **pendientes de aprobación**:
-
-| Id | Pregunta | Recomendación |
-| --- | --- | --- |
-| Q-19 | ¿Valen los límites de volumen de las tallas S, M, L y XL? | Los de la tabla de «Peso y tamaño» (apartado 4), ajustables con paquetes reales |
-| Q-20 | ¿Cómo ayuda la app a encontrar cada paquete en la furgoneta? | Número de parada en cada paquete y, si el repartidor quiere, la zona donde lo deja (apartado 8) |
+No queda ninguna. Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado.
