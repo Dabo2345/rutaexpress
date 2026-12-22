@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las pocas del 22-12-2026 que siguen abiertas llevan la marca «Propuesta».
+- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas.
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -44,7 +44,7 @@ Cada apartado distingue tres estados:
 | D-28 | Rutas por código postal, zona por ruta, antiguos primero y petición de carritos a los mozos | Aprobado | Cómo guiar el orden de los antiguos (más adelante) |
 | D-29 | El vendedor genera sus claves de la API en su portal | Aprobado | Nada |
 
-Decisiones de la revisión de funciones, todas aprobadas el 22-12-2026. Lo poco que queda por confirmar está en el apartado 16.
+Decisiones de la revisión de funciones, todas aprobadas el 22-12-2026. No queda nada por confirmar.
 
 | Id | Decisión | Apartado |
 | --- | --- | --- |
@@ -208,9 +208,9 @@ El peso va aparte y no cambia la talla. **Aprobado** (22-12-2026):
 | Desde 15 kg | Pesado |
 | Desde 25 kg | Pesado, con el aviso «Dos personas» |
 
-El aviso «Dos personas» solo informa: no bloquea ni cambia nada. Si una ruta lleva muchos paquetes de más de 25 kg, lo recomendable es que vayan dos repartidores.
+El aviso «Dos personas» solo informa: no bloquea ni cambia nada.
 
-**Propuesta** (pregunta Q-23 del apartado 16): al planificar, el manager ve cuántos paquetes de más de 25 kg lleva cada ruta y decide si manda a dos personas.
+**Rutas con mucho peso. Aprobado** (22-12-2026). Al planificar, si una ruta lleva más de 10 paquetes de 25 kg o más, la app recomienda al manager que la hagan dos repartidores en vez de uno, o que el repartidor lleve una carretilla o algo parecido. Es una recomendación: decide el manager.
 
 Para saber qué cabe en una furgoneta, la app usa las medidas reales; la talla sirve para repartir y colocar los paquetes de un vistazo.
 
@@ -807,8 +807,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-22 están respondidas. Queda una propuesta de Claude **pendiente de aprobación**:
-
-| Id | Pregunta | Recomendación |
-| --- | --- | --- |
-| Q-23 | Si una ruta lleva muchos paquetes de más de 25 kg, ¿quién decide que vayan dos repartidores? | El manager, que ve cuántos hay en cada ruta al planificar (apartado 4) |
+No queda ninguna. Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado.

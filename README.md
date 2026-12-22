@@ -18,7 +18,7 @@ Dentro de la empresa hay tres roles en la misma aplicación, cada uno con solo s
 
 | Documento | Estado |
 | --- | --- |
-| [Especificación funcional](docs/especificacion-funcional.md) | Aprobada el 21-12-2026; ampliada el 22-12-2026, con detalles pendientes en el apartado 16 |
+| [Especificación funcional](docs/especificacion-funcional.md) | Aprobada el 21-12-2026; ampliada el 22-12-2026 |
 
 Idiomas de la aplicación: español, catalán e inglés, con tema claro, oscuro o automático. Lanzamiento previsto: Cataluña, después España y más adelante Europa.
 
