@@ -199,7 +199,18 @@ El vendedor da siempre la altura, la anchura y la largura, tanto en el portal co
 | L | 60 × 40 × 40 cm |
 | XL | Todo lo que no cabe en L |
 
-El peso va aparte y no cambia la talla. Cada paquete es ligero, medio o pesado según lo que pese. **Aprobado** (22-12-2026). Pesado es desde 15 kg, y desde 25 kg lleva además el aviso «Dos personas». **Propuesta:** ligero hasta 5 kg y medio de 5 a 15 kg.
+El peso va aparte y no cambia la talla. **Aprobado** (22-12-2026):
+
+| Peso | Etiqueta |
+| --- | --- |
+| Hasta 5 kg | Ligero |
+| De 5 a 15 kg | Medio |
+| Desde 15 kg | Pesado |
+| Desde 25 kg | Pesado, con el aviso «Dos personas» |
+
+El aviso «Dos personas» solo informa: no bloquea ni cambia nada. Si una ruta lleva muchos paquetes de más de 25 kg, lo recomendable es que vayan dos repartidores.
+
+**Propuesta** (pregunta Q-23 del apartado 16): al planificar, el manager ve cuántos paquetes de más de 25 kg lleva cada ruta y decide si manda a dos personas.
 
 Para saber qué cabe en una furgoneta, la app usa las medidas reales; la talla sirve para repartir y colocar los paquetes de un vistazo.
 
@@ -261,7 +272,7 @@ El vendedor imprime la etiqueta RutaExpress desde el portal y la pega en cada pa
 
 Reglas comunes:
 
-1. Cada bulto tiene un identificador RutaExpress único dentro de su empresa.
+1. Cada paquete tiene un código RutaExpress único dentro de su empresa, que no cambia nunca. Es lo que lleva su QR. Al escanearlo, la app muestra los datos del destinatario y todas las características del paquete. **Aprobado** (22-12-2026).
 2. La etiqueta RutaExpress lleva, de arriba abajo: un QR grande; el código postal en grande con la población y la provincia al lado (por ejemplo, 08130, Santa Perpètua de Mogoda, Barcelona); el nombre y la dirección del destinatario; y abajo a la izquierda el mismo QR en pequeño, con el código del paquete escrito al lado. El QR se repite en varias posiciones y tamaños estándar, para que siempre se pueda leer alguno. No lleva teléfono, DNI ni ningún otro dato personal. Aprobado el 22-12-2026.
 3. Si una etiqueta llega dañada o ilegible, el personal de nave reimprime la misma etiqueta buscando el paquete por la referencia del vendedor. Es una excepción, no un modo de trabajo.
 
@@ -538,7 +549,7 @@ Esta parte se podrá ampliar más adelante.
 
 **Ayuda al cargar. Aprobado** (22-12-2026). La lista se divide en grupos de 20 paquetes. Al escanear cualquier paquete, la app dice su número y si toca cargarlo ya.
 
-**Propuesta** (pregunta Q-20 del apartado 16): si la ruta cambia con la furgoneta ya cargada, cada paquete conserva el número con el que se cargó, que dice a qué altura de la furgoneta está. En cada parada la app muestra ese número.
+**Si la ruta cambia con la furgoneta ya cargada. Aprobado** (22-12-2026). Cada paquete conserva el número con el que se cargó, y la app lo muestra en cada parada. Así el repartidor sabe a qué altura de la furgoneta buscarlo. Ese número de carga se añade al código único del paquete (apartado 5), no lo sustituye: el número 60 se repite cada día y en cada furgoneta, y el código no se repite nunca.
 
 ### 8.10 Estadísticas
 
@@ -796,9 +807,8 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las demás preguntas, de la Q-01 a la Q-21, están respondidas. Quedan dos propuestas de Claude **pendientes de aprobación**:
+Las preguntas Q-01 a Q-22 están respondidas. Queda una propuesta de Claude **pendiente de aprobación**:
 
 | Id | Pregunta | Recomendación |
 | --- | --- | --- |
-| Q-20 | Si la ruta cambia con la furgoneta ya cargada, ¿cómo se encuentra cada paquete? | Cada paquete conserva el número con el que se cargó, y la app lo muestra en cada parada (apartado 8.9) |
-| Q-22 | ¿Desde cuántos kilos es medio un paquete? | Ligero hasta 5 kg, medio de 5 a 15 kg y pesado desde 15 kg (apartado 4) |
+| Q-23 | Si una ruta lleva muchos paquetes de más de 25 kg, ¿quién decide que vayan dos repartidores? | El manager, que ve cuántos hay en cada ruta al planificar (apartado 4) |
