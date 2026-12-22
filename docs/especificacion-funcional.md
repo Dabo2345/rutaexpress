@@ -199,7 +199,7 @@ El vendedor da siempre la altura, la anchura y la largura, tanto en el portal co
 | L | 60 × 40 × 40 cm |
 | XL | Todo lo que no cabe en L |
 
-El peso va aparte y no cambia la talla: desde 15 kg el paquete lleva el aviso «Pesado» y desde 25 kg, «Dos personas». **Aprobado** (22-12-2026).
+El peso va aparte y no cambia la talla. Cada paquete es ligero, medio o pesado según lo que pese. **Aprobado** (22-12-2026). Pesado es desde 15 kg, y desde 25 kg lleva además el aviso «Dos personas». **Propuesta:** ligero hasta 5 kg y medio de 5 a 15 kg.
 
 Para saber qué cabe en una furgoneta, la app usa las medidas reales; la talla sirve para repartir y colocar los paquetes de un vistazo.
 
@@ -442,7 +442,7 @@ Reglas:
 
 Para eso la app guarda cuándo y en qué carga se escaneó cada paquete, además de su prioridad, su código postal y su tipo de entrega.
 
-**Propuesta** (pregunta Q-21 del apartado 16): antes de aplicar la ruta, la app muestra cuántos paquetes entran y cuántos quedan fuera. Los que quedan fuera siguen a cargo del repartidor y no gastan intento. Puede volver a incluirlos; si no, los devuelve a la nave al terminar.
+**Paquetes que quedan fuera de la ruta. Aprobado** (22-12-2026). Cuentan como «falta de tiempo» y no gastan intento, porque el cliente no ha fallado. Siguen a cargo del repartidor hasta que los entrega o los devuelve a la nave. Antes de aplicar la ruta, la app muestra cuántos paquetes entran y cuántos quedan fuera.
 
 ### 8.4 Planificación del manager de nave
 
@@ -538,7 +538,7 @@ Esta parte se podrá ampliar más adelante.
 
 **Ayuda al cargar. Aprobado** (22-12-2026). La lista se divide en grupos de 20 paquetes. Al escanear cualquier paquete, la app dice su número y si toca cargarlo ya.
 
-**Propuesta** (pregunta Q-20 del apartado 16): si la ruta cambia con la furgoneta ya cargada, la app avisa de que el orden de carga ya no coincidirá, y cada paquete conserva su número de carga.
+**Propuesta** (pregunta Q-20 del apartado 16): si la ruta cambia con la furgoneta ya cargada, cada paquete conserva el número con el que se cargó, que dice a qué altura de la furgoneta está. En cada parada la app muestra ese número.
 
 ### 8.10 Estadísticas
 
@@ -796,9 +796,9 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-19 están respondidas. Quedan dos propuestas de Claude **pendientes de aprobación**:
+Las demás preguntas, de la Q-01 a la Q-21, están respondidas. Quedan dos propuestas de Claude **pendientes de aprobación**:
 
 | Id | Pregunta | Recomendación |
 | --- | --- | --- |
-| Q-20 | ¿Qué pasa con el orden de carga si la ruta cambia con la furgoneta ya cargada? | La app avisa y cada paquete conserva su número de carga (apartado 8.9) |
-| Q-21 | ¿Qué pasa con los paquetes que el repartidor deja fuera de la ruta? | Siguen a su cargo, no gastan intento y vuelven a la nave si no los incluye después (apartado 8.3) |
+| Q-20 | Si la ruta cambia con la furgoneta ya cargada, ¿cómo se encuentra cada paquete? | Cada paquete conserva el número con el que se cargó, y la app lo muestra en cada parada (apartado 8.9) |
+| Q-22 | ¿Desde cuántos kilos es medio un paquete? | Ligero hasta 5 kg, medio de 5 a 15 kg y pesado desde 15 kg (apartado 4) |
