@@ -37,7 +37,7 @@ Cada apartado distingue tres estados:
 | D-21 | Furgonetas con matrícula, asignadas por la dirección, con cambio diario y registro | Aprobado | Nada |
 | D-22 | La dirección no ve GPS en directo: estadísticas, fallos y horas de cada gestión | Aprobado | Nada |
 | D-23 | Tema claro, oscuro o automático en Ajustes | Aprobado | Nada |
-| D-24 | Inicio de sesión para todos, registro de acciones y cambio entre cuentas guardadas | Aprobado | Cómo entran mozos y repartidores (PIN o contraseña) |
+| D-24 | Inicio de sesión para todos, registro de acciones y cambio entre cuentas guardadas | Aprobado | Nada |
 | D-25 | Vendedor invitado por correo, con su interfaz de envíos y recepción aceptada por el distribuidor | Aprobado | Nada: una sola cuenta con sus empresas separadas |
 | D-26 | Códigos anidados: escanear la caja o el palé registra todo su contenido | Aprobado | Nada |
 | D-27 | «Comunicación con clientes» en el área de manager | Aprobado | Nada |
@@ -98,7 +98,7 @@ El área de manager la usan todas las personas que gestionan la nave, que en una
 
 **Aprobado** (22-12-2026):
 
-1. Dirección y vendedores entran con correo electrónico y contraseña.
+1. Todos los usuarios (dirección, mozos, repartidores y vendedores) entran con correo electrónico y contraseña.
 2. La contraseña tiene de 8 a 20 caracteres, con al menos una mayúscula, una minúscula, un número y un carácter especial.
 3. Al entrar desde un dispositivo donde esa cuenta nunca ha iniciado sesión, se envía un código de 6 cifras al correo de la cuenta y hay que escribirlo en la app. En el dispositivo habitual solo se pide la primera vez.
 4. La sesión no se cierra sola, tampoco en las PDA compartidas por turnos. Solo se cierra con «Cerrar sesión» en el apartado Yo o al cambiar a otra cuenta.
@@ -110,7 +110,7 @@ El área de manager la usan todas las personas que gestionan la nave, que en una
 3. Escribe el código en la app.
 4. Si es correcto, escribe la nueva contraseña dos veces y queda restablecida.
 
-**Decisión pendiente: cómo entran mozos y repartidores.** Elegiste usuario y PIN, pero también describiste para ellos correo y contraseña. Se está aclarando en el hilo de diseño.
+Mozos y repartidores también entran con correo electrónico y contraseña, como todos los demás; no hay PIN. **Aprobado** (22-12-2026).
 
 Los autónomos trabajan desde la nave de la empresa que los contrata y usan la misma app que un repartidor asalariado. **Aprobado** (17-12-2026).
 
