@@ -23,7 +23,7 @@ Cada apartado distingue tres estados:
 | D-07 | Caducidad configurable por empresa desde el área de manager | Aprobado | Nada |
 | D-08 | Varias naves por empresa, configurable | Aprobado | Nada |
 | D-09 | Una cuenta por repartidor y por empresa | Aprobado | Nada |
-| D-10 | Destinatario: seguimiento, franja de una hora y consultas con IA o agente | Aprobado | Nada |
+| D-10 | Destinatario como invitado por enlace de correo: seguimiento, franja de una hora, consultas a la empresa y chat anónimo con el repartidor | Aprobado | Nada |
 | D-11 | Se mantienen la optimización de rutas y la geocodificación | Aprobado | Nada |
 | D-12 | Restricciones de calles y mapa del repartidor en el MVP | Aprobado | Nada |
 | D-13 | Repositorio vaciado | Aprobado | Hecho el 21-12-2026 |
@@ -138,7 +138,7 @@ Campos mínimos de un envío:
 | Referencia del pedido del vendedor | Sí | Que el vendedor y la empresa hablen del mismo envío |
 | Nombre del destinatario | Sí | Entrega y seguimiento |
 | Dirección completa y código postal | Sí | Geocodificación y mapa |
-| Teléfono o email del destinatario | Sí, al menos uno | Enviar el enlace de seguimiento |
+| Correo electrónico del destinatario | Sí | Enviar el enlace de seguimiento |
 | Tipo de entrega: domicilio o punto de recogida (PUDO) | Sí | Enrutado y modo «PUDOs antes del cierre» |
 | Número de bultos | Sí | Un código por bulto |
 | Peso y medidas | No | Carga de la furgoneta |
@@ -445,9 +445,10 @@ El destinatario tiene una vista informativa con la vida del paquete, tiempos y e
 
 Detalle:
 
-1. El destinatario recibe un enlace de seguimiento por SMS o email cuando el paquete llega a la nave. No necesita crear cuenta.
-2. La página muestra el historial de estados, la hora estimada de entrega cuando el paquete está en reparto y, si va a un PUDO, su dirección y horario.
-3. La página no muestra la posición exacta de la furgoneta ni datos del repartidor, por privacidad.
+1. El destinatario entra como invitado desde un enlace que le llega a su correo electrónico. No crea cuenta ni inicia sesión. **Aprobado** (22-12-2026). Una cuenta de cliente con consentimiento para correos comerciales es una idea para más adelante, no aprobada.
+2. Cuando el repartidor escanea el paquete y se calcula su ruta, el destinatario recibe un correo de que su paquete sale a reparto, con el enlace. **Aprobado** (22-12-2026).
+3. La página muestra el historial de estados (enviado por la tienda, recibido en nave, clasificado, en reparto), la franja de una hora cuando el paquete está en reparto, la dirección de entrega y, si va a un PUDO, su dirección y horario.
+4. La página no muestra la posición de la furgoneta ni el nombre o el teléfono del repartidor: solo aparece como «Repartidor».
 
 **Canal de consultas. Aprobado** (21-12-2026): su objetivo es quitar la incertidumbre al destinatario.
 
@@ -457,6 +458,16 @@ Detalle:
 Detalle: la IA responde primero con los datos del paquete; si no puede resolverlo, pasa la conversación a un agente de la empresa cliente. Cambiar fecha, dirección o PUDO no entra en esta versión. Si la hora prevista cambia durante el día, se actualiza la franja y se avisa al destinatario si se mueve más de 30 minutos.
 
 Las consultas que la IA no resuelve llegan a una sección del área de manager, «Comunicación con clientes», desde donde la dirección de nave las atiende y ve todo lo que está pasando. Un rol de administración aparte queda para más adelante. **Aprobado** (21-12-2026).
+
+### Chat con el repartidor
+
+**Aprobado** (22-12-2026):
+
+1. La página tiene dos opciones: «¿Tienes alguna duda? Escríbenos», que va a la empresa (Comunicación con clientes), y «Hablar con el repartidor», un chat directo con el repartidor que lleva ese paquete mientras está en reparto. Por ejemplo: «hoy no estaré, déjamelo en el supermercado de abajo».
+2. El destinatario solo ve «Repartidor», sin nombre ni teléfono, para que el repartidor no tenga que dar su número.
+3. La app del repartidor tiene un apartado de chats con clientes. Desde cada paquete puede escribir al cliente, por ejemplo para avisar de la hora.
+4. El repartidor recibe notificaciones de los mensajes y puede contestar con respuestas rápidas predefinidas desde la propia notificación, sin desbloquear el móvil, como en WhatsApp o Instagram.
+5. Todas las conversaciones se guardan aparte. Si hay un problema, la dirección puede consultar la conversación de un cliente con un repartidor en un día concreto.
 
 Vendedor: en su portal ve el estado de todos sus envíos y las incidencias, con el mismo historial que el destinatario.
 
