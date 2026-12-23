@@ -371,12 +371,12 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 
 **Aprobado** (22-12-2026). El repartidor puede empezar desde el mapa o desde la lista:
 
-- **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada cliente tiene un marcador en su dirección: azul si está por hacer, verde con ✓ si está entregado y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026).
+- **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada cliente tiene un marcador en su dirección: azul si está por hacer, verde con ✓ si está entregado y rojo si hay un fallo. Si en un domicilio se entregan dos o más paquetes, el marcador lleva encima un número pequeño de color llamativo con cuántos son. El de cada PUDO lleva siempre el número exacto de paquetes que quedan por dejar allí. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026).
 - **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. Se busca por dirección, código del paquete o nombre del cliente. **Aprobado** (23-12-2026).
 
 **Contadores y filtros del mapa. Aprobado** (23-12-2026):
 
-1. Arriba hay un recuadro dividido en tres: por hacer, entregados y fallidos, cada uno con su número. Si ha escaneado 100, empieza con 100 por hacer.
+1. Arriba hay un recuadro dividido en tres: por hacer, entregados y fallidos, cada uno con su número de paquetes, no de paradas. Si ha escaneado 100, empieza con 100 por hacer.
 2. Al tocar uno se abre su lista de paquetes, en el orden de la ruta y con el buscador.
 3. La lista tiene filtros de primer intento, segundo intento o más y entrega en PUDO.
 4. El mapa se filtra por código postal. Salen los códigos de los paquetes que lleva y puede marcar uno, varios o todos.
@@ -386,7 +386,7 @@ Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
 1. «Entregar» abre la cámara y el repartidor escanea el QR, para confirmar que es el paquete seleccionado.
-2. Si hay varios paquetes para el mismo cliente, aparecen agrupados como «Bulto de 5 paquetes». Hay que escanearlos todos; al llegar a «5 de 5 escaneados» se puede confirmar.
+2. Si el cliente tiene un solo paquete, basta con escanear ese. Si tiene dos o más, aparecen agrupados como «Bulto de 5 paquetes». Hay que escanearlos todos; al llegar a «5 de 5 escaneados» se puede confirmar.
 3. Después elige a quién lo entrega (en mano, conviviente, vecino, comercio o buzón) y registra los datos de la tabla anterior.
 4. «Fallo» abre la pantalla con los motivos de no entrega.
 5. «Hablar con el cliente» permite escribirle un mensaje dentro de la aplicación o llamarle directamente. Desde un paquete, el mensaje abre siempre el chat con el cliente de ese paquete, no la bandeja general.
