@@ -647,9 +647,13 @@ La lista de etiquetas se podrá ampliar.
 2. «Calle no apta por medidas» guarda las medidas del vehículo de quien avisa. Solo sale a los vehículos de medidas iguales o superiores: a un coche de 1,5 m de ancho no le sale el aviso de una furgoneta de 2 m. Los demás avisos salen a cualquier vehículo.
 3. «Evento recurrente» permite poner las fechas, si se saben.
 4. «Otros incidentes» obliga a explicar qué pasa.
-5. Hay una etiqueta nueva, «Camino de difícil acceso», para caminos por los que una furgoneta no pasa o pasa muy mal, como uno de tierra muy complicado. **Propuesta:** es definitiva al confirmarse, como «Camino en mal estado».
+5. Hay una etiqueta nueva, «Camino de difícil acceso», para caminos por los que una furgoneta no pasa o pasa muy mal, como uno de tierra muy complicado. Es definitiva al confirmarse, como «Camino en mal estado».
 
 **Marcar un tramo entero. Aprobado** (23-12-2026). El repartidor puede marcar todo un camino, por ejemplo una pista de montaña o un camino que acaba en un río y obliga a dar la vuelta. Lo hace en el mapa cuando está parado: toca el inicio y el final, y la app sigue la calle entre los dos. El navegador evita ese tramo para los vehículos a los que afecta.
+
+**Mapa de los avisos. Aprobado** (23-12-2026). Los puntos y los tramos se marcan sobre el mismo mapa con el que se hace la ruta, el del navegador propio (apartado 9.2), para acertar con la calle.
+
+**Avisos sin confirmar. Aprobado** (23-12-2026). La primera vez que alguien marca un problema, a los demás les sale solo como una posibilidad. Queda fijo cuando varios repartidores marcan el mismo, y lo ven todos o solo la empresa, según lo que hayan marcado ellos. Así no cuentan los avisos puestos por error o de mala fe. **Decisión pendiente:** si el límite sigue en 5 confirmaciones, como está aprobado abajo, o baja a 3 o 4.
 
 Reglas aprobadas:
 
@@ -886,4 +890,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15), si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11) y cuánto dura el aviso «Camino de difícil acceso» (apartado 9.1).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15), si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11) y si un aviso de calle sigue necesitando 5 confirmaciones o menos (apartado 9.1).
