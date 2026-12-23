@@ -108,6 +108,7 @@ El «dispatcher» es el mozo que ese día se encarga de recibir los paquetes que
 1. Dirección de nave, mozos, repartidores y vendedores entran siempre con su propio inicio de sesión.
 2. Todo lo que hace cada cuenta queda registrado, para saber quién hizo cada gestión.
 3. Desde su cuenta, cualquier usuario puede cambiar a otra cuenta guardada en el mismo dispositivo desde su foto o identificador de usuario: ve las cuentas abiertas en ese dispositivo y elige otra. En el dispositivo habitual de esa cuenta solo pide la contraseña; en un dispositivo nuevo pide además el código de verificación. Si el cambio se muestra como desplegable sobre la foto o como apartado propio se decide en el diseño.
+4. Al cambiar de cuenta, por ejemplo de una empresa a otra, cambian la cuenta y todos sus datos, sin mezclar nada de la anterior. Desde ahí también se puede añadir otra cuenta. Se puede pulsar toda la fila de cada cuenta, y la hoja de cuentas se cierra arrastrándola hacia abajo o con el botón de volver. **Aprobado** (23-12-2026).
 
 ### Alta y gestión de usuarios
 
@@ -400,7 +401,7 @@ Mientras gestiona una parada (**Aprobado**, 23-12-2026):
 
 **Estado de la ruta. Aprobado** (23-12-2026). Con la ruta empezada, la pestaña Ruta muestra cómo va: la siguiente parada, los paquetes ya gestionados y los que quedan por hacer. No vuelve a la pantalla de «Comenzar la ruta». Los filtros «entregado» y «fallido» se mantienen.
 
-**La lista siempre al día. Aprobado** (23-12-2026). Cada vez que el repartidor gestiona un paquete, el cambio sale al momento en la lista de Ruta, en la ficha del paquete, en los contadores y en la siguiente parada: entregado, fallido o por hacer. Al tocar un paquete de la lista se abre la información de ese paquete, igual que en el mapa. El prototipo usa datos de ejemplo; si en algo no funciona así, vale lo que dice este documento.
+**La lista siempre al día. Aprobado** (23-12-2026). Cada vez que el repartidor gestiona un paquete, el cambio sale al momento en la lista de Ruta, en la ficha del paquete, en los contadores y en la siguiente parada: entregado, fallido o por hacer. Al tocar un paquete de la lista se abre la información de ese paquete, igual que en el mapa, y el botón de volver lleva otra vez a Ruta. El prototipo usa datos de ejemplo; si en algo no funciona así, vale lo que dice este documento.
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -551,7 +552,7 @@ Esta parte se podrá ampliar más adelante.
 
 1. El repartidor puede terminar su jornada antes de acabar la ruta, con un botón en la pestaña Ruta, e indicar el motivo: avería o falta de tiempo.
 2. Al acabar la jornada puede marcar de una vez todos los paquetes que le quedan como «No entregado por falta de tiempo», sean para particulares o para tiendas.
-3. En una avería, otro repartidor escanea los paquetes de su compañero aparte de los de su ruta. Puede entregarlos, si tiene tiempo, o devolverlos a la nave.
+3. En una avería, el repartidor elige al compañero que recoge sus paquetes y le envía una solicitud. Al compañero le sale un aviso, por ejemplo «Marc te quiere enviar sus 23 paquetes», y si lo acepta quedan a su cargo. **Aprobado** (23-12-2026). El compañero escanea esos paquetes aparte de los de su ruta. **Decisión pendiente:** si pasan a su cargo al aceptar o al escanearlos. Puede entregarlos, si tiene tiempo, o devolverlos a la nave.
 4. Queda constancia de quién tenía cada paquete, quién lo recogió y quién lo entregó o lo devolvió.
 
 ### 8.8 Vuelta a la nave y cierre de jornada
@@ -721,6 +722,8 @@ Las consultas que la IA no resuelve llegan a una sección del área de manager, 
 4. El repartidor recibe notificaciones de los mensajes y puede contestar con respuestas rápidas predefinidas desde la propia notificación, sin desbloquear el móvil, como en WhatsApp o Instagram.
 5. Todas las conversaciones se guardan aparte. Si hay un problema, la dirección puede consultar la conversación de un cliente con un repartidor en un día concreto.
 
+**Mensajes por fecha. Aprobado** (23-12-2026). El repartidor puede abrir cualquier chat, de hoy o de días anteriores. «Ir a una fecha» abre el calendario del mes con el día de hoy marcado, y se puede pasar a los meses anteriores. Los días con mensajes salen en azul, los que tienen mensajes sin leer en naranja y los demás sin color.
+
 El repartidor también puede llamar al cliente desde cada paquete, con el teléfono que ha dado el vendedor. Lo que afecta a la entrega de ese día, como dejarlo en el bar de abajo, lo hablan el cliente y el repartidor sin pasar por la dirección. **Aprobado** (22-12-2026).
 
 **Número del repartidor. Aprobado** (22-12-2026). En la primera versión el repartidor llama desde su teléfono, con su propio número. Un número intermedio que lo oculte queda para el futuro. El chat de la aplicación no enseña ningún número.
@@ -826,7 +829,7 @@ El idioma lo elige cada usuario, y la página del destinatario sigue el idioma d
 
 ## 13. Tema claro y oscuro
 
-En Ajustes, cada usuario elige tema claro, oscuro o automático. En automático, la app pasa a oscuro cuando detecta poca luz, como hace Google Maps, para trabajar bien de noche. **Aprobado** (21-12-2026).
+En Ajustes, cada usuario elige tema claro, oscuro o automático. En automático, la app pasa a oscuro cuando el sistema del móvil detecta poca luz, como hace Google Maps, para trabajar bien de noche. **Aprobado** (21-12-2026).
 
 **Lectura en el tema oscuro. Aprobado** (23-12-2026). En el tema oscuro se tienen que leer bien todos los textos, fechas, filtros y botones, también cuando están seleccionados.
 
@@ -898,4 +901,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15) y si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15), si en una avería los paquetes cambian de repartidor al aceptar o al escanearlos (apartado 8.7) y si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11).
