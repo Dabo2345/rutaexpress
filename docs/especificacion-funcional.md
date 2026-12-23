@@ -427,7 +427,7 @@ El apartado de enrutado está separado del mapa de carga. **Aprobado** (punto 4)
 Reglas:
 
 1. El sistema calcula la ruta con el modo elegido y la muestra en el mapa, con el orden de paradas y la hora estimada de cada una.
-2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día. Con «Editar orden» ve la lista completa en su orden y mueve cada parada a la posición que quiera, por ejemplo la 1 a la posición 2: mantiene pulsada su asa y la arrastra, o usa unas flechas pequeñas de subir y bajar. **Aprobado** (23-12-2026).
+2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día. Con «Editar orden» ve la lista completa en su orden y mueve cada parada a la posición que quiera, por ejemplo la 1 a la posición 2: mantiene pulsada su asa y la arrastra. **Aprobado** (23-12-2026).
 3. Cada empresa decide qué modos tienen disponibles sus repartidores y cuál sale por defecto.
 
 Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. **Aprobado** (23-12-2026). **Propuesta:** tres modos más, «2º intento primero», «Pesados primero» (15 kg o más) y «Agrupar paradas a pie». Si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes.
