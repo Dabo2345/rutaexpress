@@ -389,7 +389,7 @@ En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cl
 2. Si hay varios paquetes para el mismo cliente, aparecen agrupados como «Bulto de 5 paquetes». Hay que escanearlos todos; al llegar a «5 de 5 escaneados» se puede confirmar.
 3. Después elige a quién lo entrega (en mano, conviviente, vecino, comercio o buzón) y registra los datos de la tabla anterior.
 4. «Fallo» abre la pantalla con los motivos de no entrega.
-5. «Hablar con el cliente» permite escribirle un mensaje dentro de la aplicación o llamarle directamente.
+5. «Hablar con el cliente» permite escribirle un mensaje dentro de la aplicación o llamarle directamente. Desde un paquete, el mensaje abre siempre el chat con el cliente de ese paquete, no la bandeja general.
 
 **Dejarlo a un vecino o en un comercio.** Al elegir esta opción sale un aviso de color de advertencia: «¿Seguro que has contactado con el cliente y acepta que se lo dejes a otra persona? Si no, contacta con él antes». Debajo están los botones de enviar mensaje y llamar. Sin el permiso del cliente no se puede dejar.
 
