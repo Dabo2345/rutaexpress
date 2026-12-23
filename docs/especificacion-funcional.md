@@ -409,7 +409,7 @@ Las rutas no se crean de forma automática: el repartidor elige cómo enrutar se
 
 **Aprobado** (punto 4): al escanear sus paquetes, el repartidor ve un mapa con cada paquete en su punto de entrega. Detalle:
 
-- Cada escaneo añade el punto al momento, con un contador de paquetes cargados. Al terminar salen todos los escaneados: si son 100, se ven 100, sin ningún fallo mientras no se haya marcado uno. El mapa se mueve libremente y cada paquete se puede tocar para ver su información. **Aprobado** (23-12-2026).
+- Cada escaneo añade el punto al momento, con un contador de paquetes cargados. Al terminar salen todos los escaneados: si son 100, se ven 100, sin ningún fallo mientras no se haya marcado uno. Es el mismo mapa en toda la aplicación, se entre por donde se entre, con los contadores, las listas y los filtros del apartado 7. **Aprobado** (23-12-2026).
 - Los prioritarios y los PUDO se distinguen con un icono propio.
 - Si una dirección no se ha podido geocodificar, el paquete aparece en una lista aparte «Sin ubicación» para que el repartidor la corrija.
 
@@ -791,7 +791,14 @@ Hasta que el cliente lo recoge, el paquete está en estado «En PUDO», aunque p
 
 **Entrega parcial en el PUDO. Aprobado** (23-12-2026). Si el PUDO no acepta algún paquete, el repartidor entrega los demás, por ejemplo 4 de 5, y continúa con el que falta sin escanear. Ese paquete queda «Pendiente de entrega» en ese PUDO, y después el repartidor puede marcarle un fallo: demasiado grande, PUDO saturado u otro motivo. No gasta intento, porque no depende del cliente, y vuelve a la nave como cualquier incidencia (apartado 11).
 
-**Propuesta:** el manager decide qué se hace con ese paquete en la nave: volver a llevarlo al mismo PUDO si estaba saturado, llevarlo a otro PUDO o, si es demasiado grande, acordar con el cliente la entrega a domicilio.
+**Redirigir a otro PUDO. Aprobado** (23-12-2026). Los paquetes que no se pueden dejar en un PUDO se pueden pasar a otro:
+
+1. Vale si el PUDO no los acepta por tamaño o está saturado, si su horario no es correcto, si está cerrado por vacaciones o similar, o si se ha dado de baja como punto de recogida.
+2. Los paquetes salen del primer PUDO y se suman a los que ya tenía el segundo. Por ejemplo, si había 6 en cada uno y el primero está cerrado, el primero se queda con 0 y el segundo con 12.
+
+**Decisión pendiente:** quién hace el cambio, el repartidor, el manager o los dos.
+
+**Propuesta:** el cliente recibe un correo con la dirección del nuevo PUDO, sin tener que aceptarlo antes. Si ningún PUDO acepta el paquete por su tamaño, el manager acuerda con el cliente la entrega a domicilio.
 
 **Alta del PUDO. Aprobado** (22-12-2026). La dirección de nave invita al PUDO por correo. Un PUDO que trabaja con varias empresas de reparto tiene una sola cuenta.
 
@@ -824,4 +831,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa (apartado 7), qué se hace con un paquete que el PUDO no acepta (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta» o «Decisión pendiente»: cómo se ven los entregados en el mapa (apartado 7), quién redirige los paquetes a otro PUDO y cómo se avisa al cliente (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
