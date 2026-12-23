@@ -398,7 +398,7 @@ Mientras gestiona una parada (**Aprobado**, 23-12-2026):
 - La entrega se adapta a la parada: si hay un paquete, es una entrega simple; si hay varios, es una entrega múltiple.
 - Desde la ruta puede añadir una incidencia en la calle, con todas las etiquetas del apartado 9.1.
 
-**Decisión pendiente:** si en la lista de Ruta se mantienen los filtros «entregado» y «fallido».
+**Estado de la ruta. Aprobado** (23-12-2026). Con la ruta empezada, la pestaña Ruta muestra cómo va: la siguiente parada, los paquetes ya gestionados y los que quedan por hacer. No vuelve a la pantalla de «Comenzar la ruta». Los filtros «entregado» y «fallido» se mantienen.
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -754,10 +754,22 @@ Tipos de incidencia que registra el repartidor o la nave: destinatario ausente, 
 
 Reglas:
 
-1. Toda incidencia necesita un tipo; la foto y el comentario son opcionales.
+1. Toda incidencia necesita un tipo. No hay foto ni comentario opcionales: cada tipo pide solo lo que necesita, según la tabla siguiente.
 2. Un paquete con incidencia vuelve a la nave y queda listo para otro intento, salvo que haya agotado los intentos.
 3. Al caducar, el paquete pasa a «Pendiente de devolución» y se avisa al vendedor y al destinatario.
 4. El vendedor ve el motivo de cada incidencia en su portal.
+
+**Qué pide cada fallo al repartidor. Aprobado** (23-12-2026). Sin el dato obligatorio no se puede guardar la incidencia.
+
+| Tipo | Qué pide |
+| --- | --- |
+| Destinatario ausente | Si la app no detecta una llamada o un mensaje al cliente, pregunta «¿Has llamado al cliente?» antes de guardar |
+| Dirección incorrecta o incompleta | Explicación escrita, obligatoria |
+| Rechazado por el destinatario | Explicación escrita, obligatoria |
+| Paquete dañado | Foto, obligatoria |
+| PUDO cerrado o lleno | Foto, obligatoria |
+
+**Decisión pendiente:** si se puede guardar «ausente» sin haber contactado con el cliente, por ejemplo cuando no hay teléfono.
 
 **Dirección incorrecta. Aprobado** (22-12-2026). El paquete se guarda en un sitio aparte de la nave y no vuelve a salir hasta que el vendedor corrige la dirección o da instrucciones para entregarlo. Vale igual para los que llegan del vendedor con la dirección mal.
 
@@ -864,4 +876,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15) y si la lista de Ruta mantiene los filtros «entregado» y «fallido» (apartado 7).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15) y si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11).
