@@ -372,7 +372,16 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 **Aprobado** (22-12-2026). El repartidor puede empezar desde el mapa o desde la lista:
 
 - **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada cliente tiene un marcador en su dirección: azul si está por hacer y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026). **Propuesta:** los entregados se ven con un marcador gris con ✓.
-- **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. **Aprobado** (23-12-2026). **Propuesta:** se busca por código, cliente, calle, código postal o número de carga.
+- **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. Se busca por dirección, código del paquete o nombre del cliente. **Aprobado** (23-12-2026).
+
+**Contadores y filtros del mapa. Aprobado** (23-12-2026):
+
+1. Arriba hay un recuadro dividido en tres: por hacer, entregados y fallidos, cada uno con su número. Si ha escaneado 100, empieza con 100 por hacer.
+2. Al tocar uno se abre su lista de paquetes, en el orden de la ruta y con el buscador.
+3. La lista tiene filtros de primer intento, segundo intento y entrega en PUDO.
+4. El mapa se filtra por código postal. Salen los códigos de los paquetes que lleva y puede marcar uno, varios o todos.
+
+**Propuesta:** con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos, el de segundo intento incluye también del tercero al quinto, y al tocar un paquete de la lista se abre en el mapa.
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -815,4 +824,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan cuatro detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa y por qué datos busca el buscador (apartado 7), qué se hace con un paquete que el PUDO no acepta (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan cuatro detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa y cómo funcionan los filtros de la lista (apartado 7), qué se hace con un paquete que el PUDO no acepta (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
