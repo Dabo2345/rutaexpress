@@ -389,7 +389,7 @@ Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. 
 
 1. Al principio pulsa «Comenzar la ruta».
 2. Al pulsar «Ir», el navegador propio (apartado 9.2) muestra el camino desde donde está, que al empezar es la nave, hasta la primera parada.
-3. Al llegar, gestiona el paquete: entregado o fallido.
+3. Al llegar, gestiona el paquete con los pasos completos: si lo entrega, lo escanea e indica a quién o dónde lo deja; si falla, indica el motivo. Desde ahí puede contactar con el cliente.
 4. Al gestionarlo, la app pasa sola a la siguiente parada, con su dirección y el camino en el mapa.
 
 **Decisión pendiente:** si en la lista de Ruta se mantienen los filtros «entregado» y «fallido».
