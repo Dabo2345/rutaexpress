@@ -641,6 +641,16 @@ Los repartidores marcan en el mapa lo que encuentran en la calle, de forma rápi
 
 La lista de etiquetas se podrá ampliar.
 
+**Cómo se marca un aviso. Aprobado** (23-12-2026):
+
+1. El aviso queda en el sitio donde está el móvil en el momento de pulsar el botón de incidencia.
+2. «Calle no apta por medidas» guarda las medidas del vehículo de quien avisa. Solo sale a los vehículos de medidas iguales o superiores: a un coche de 1,5 m de ancho no le sale el aviso de una furgoneta de 2 m. Los demás avisos salen a cualquier vehículo.
+3. «Evento recurrente» permite poner las fechas, si se saben.
+4. «Otros incidentes» obliga a explicar qué pasa.
+5. Hay una etiqueta nueva, «Camino de difícil acceso», para caminos por los que una furgoneta no pasa o pasa muy mal, como uno de tierra muy complicado. **Propuesta:** es definitiva al confirmarse, como «Camino en mal estado».
+
+**Marcar un tramo entero.** El repartidor puede marcar todo un camino para que el navegador no pase por él, por ejemplo una pista de montaña o un camino que acaba en un río y obliga a dar la vuelta. **Decisión pendiente:** cómo se marca ese tramo.
+
 Reglas aprobadas:
 
 1. Un repartidor que no puede pasar marca la calle; el aviso guarda las medidas de su vehículo.
@@ -876,4 +886,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15) y si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan cuatro detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15), si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11), y cómo se marca un tramo entero de camino y cuánto dura el aviso «Camino de difícil acceso» (apartado 9.1).
