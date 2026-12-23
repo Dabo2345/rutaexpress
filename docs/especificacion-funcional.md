@@ -455,6 +455,8 @@ Reglas:
 4. Responde en el idioma elegido en Ajustes.
 5. Si no entiende el objetivo o puede entenderse de dos maneras, pregunta en lugar de inventar una ruta.
 
+**Para qué sirve. Aprobado** (23-12-2026). El asistente es para cuando ningún modo del apartado 8.2 cubre lo que el repartidor quiere hacer. Conoce toda la aplicación al detalle y, según lo que le explique el repartidor, aplica otros filtros a la ruta que propone.
+
 **Decirle qué paquetes entran en la ruta. Aprobado** (22-12-2026). El repartidor puede escanear una ruta y más tarde otra. Entonces le dice al asistente qué paquetes entran y cuáles no, y la IA calcula la ruta con eso. Tiene que entender lo que un repartidor pueda decirle sobre su ruta, por ejemplo:
 
 - «Los que he escaneado antes no los entrego; solo los de ahora».
