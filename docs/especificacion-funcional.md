@@ -680,7 +680,7 @@ Las consultas que la IA no resuelve llegan a una sección del área de manager, 
 
 1. La página tiene dos opciones: «¿Tienes alguna duda? Escríbenos», que va a la empresa (Comunicaciones), y «Hablar con el repartidor», un chat directo con el repartidor que lleva ese paquete mientras está en reparto. Por ejemplo: «hoy no estaré, déjamelo en el supermercado de abajo».
 2. El destinatario solo ve «Repartidor», sin nombre ni teléfono, para que el repartidor no tenga que dar su número.
-3. La app del repartidor tiene un apartado de chats con clientes. Desde cada paquete puede escribir al cliente, por ejemplo para avisar de la hora.
+3. La app del repartidor tiene un apartado de chats con clientes. Desde cada paquete puede escribir al cliente, por ejemplo para avisar de la hora. También consulta el historial de sus mensajes de días anteriores, con su fecha. **Aprobado** (23-12-2026). **Propuesta:** los de días anteriores son solo de lectura.
 4. El repartidor recibe notificaciones de los mensajes y puede contestar con respuestas rápidas predefinidas desde la propia notificación, sin desbloquear el móvil, como en WhatsApp o Instagram.
 5. Todas las conversaciones se guardan aparte. Si hay un problema, la dirección puede consultar la conversación de un cliente con un repartidor en un día concreto.
 
@@ -829,14 +829,22 @@ El cliente recibe un correo con la dirección del nuevo PUDO y no tiene que acep
 
 Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantallas principales de cada menú ni el inicio de sesión. Al salir de un formulario a medias, la app pregunta «¿Salir sin guardar?». **Aprobado** (23-12-2026).
 
+**Pantalla de inicio y barra del repartidor. Aprobado** (23-12-2026):
+
+1. La pantalla de inicio del día solo se usa para escanear el carrito o los paquetes uno a uno. No lleva barra de abajo ni botón de escanear aparte.
+2. Después, la barra de abajo ya no incluye esa pantalla y sí los mensajes.
+3. El botón Escanear del centro de la barra lee un paquete y muestra su información.
+
+**Propuesta:** la barra lleva Mapa, Ruta, Escanear, Mensajes y Yo, y en la pantalla de inicio se llega a Yo desde el avatar. Si el paquete escaneado es del repartidor y aún no lo ha cargado, la app ofrece añadirlo; así puede cargar una segunda ruta (apartado 8.3) sin volver al inicio.
+
 ## 16. Repositorio y decisiones pendientes
 
 El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
 
 ### Pendiente para la arquitectura
 
-Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador propio (apartado 9.2), el proveedor de horarios (apartado 8.2) y cómo se guardan los datos de DNI (apartado 7).
+Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador propio (apartado 9.2), el proveedor de horarios (apartado 8.2), cómo se guardan los datos de DNI (apartado 7) y cuánto tiempo se guardan los mensajes con los clientes (apartado 10).
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Queda un detalle del 23-12-2026, marcado como «Propuesta» en el apartado 8.2: qué pasa con el orden editado a mano al cambiar de modo.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: qué pasa con el orden editado a mano al cambiar de modo (apartado 8.2), los mensajes de días anteriores solo de lectura (apartado 10) y el contenido de la barra del repartidor y la carga de una segunda ruta (apartado 15).
