@@ -789,13 +789,17 @@ Hasta que el cliente lo recoge, el paquete está en estado «En PUDO», aunque p
 3. La nave lo escanea al llegar y deja de constar en el PUDO.
 4. El cliente tiene que hablar con el manager para que vuelva a salir a reparto o se devuelva al vendedor. Si no dice nada, se aplica el plazo sin respuesta (apartado 11).
 
-## 15. Trabajo sin cobertura y escaneo
+## 15. Trabajo sin cobertura, escaneo y navegación
 
 **Aprobado** (22-12-2026):
 
 1. Repartidores y mozos pueden seguir trabajando sin conexión. Todo lo que hacen se guarda en el dispositivo y se sube solo al recuperarla, con su hora real.
 2. Al escanear hay un sonido y una vibración para «bien» y otros distintos para «error».
 3. Si se escanea un paquete o un carrito que no toca, la app lo bloquea y no lo registra.
+
+**Botón de volver. Aprobado** (23-12-2026). En toda la aplicación, cada vista a la que se entra desde otra lleva arriba a la izquierda un botón para volver atrás, por ejemplo al abrir los mensajes de un cliente o al enviar un paquete.
+
+**Propuesta:** las pantallas principales de cada menú y el inicio de sesión no lo llevan, porque no hay una pantalla anterior. Al salir de un formulario a medias, la app pregunta «¿Salir sin guardar?».
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -807,4 +811,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026, marcados como «Propuesta» en los pasos de la entrega (apartado 7): cómo se ven los entregados en el mapa y por qué datos busca el buscador.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa y por qué datos busca el buscador (apartado 7), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
