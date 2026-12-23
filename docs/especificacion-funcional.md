@@ -796,9 +796,15 @@ Hasta que el cliente lo recoge, el paquete está en estado «En PUDO», aunque p
 1. Vale si el PUDO no los acepta por tamaño o está saturado, si su horario no es correcto, si está cerrado por vacaciones o similar, o si se ha dado de baja como punto de recogida.
 2. Los paquetes salen del primer PUDO y se suman a los que ya tenía el segundo. Por ejemplo, si había 6 en cada uno y el primero está cerrado, el primero se queda con 0 y el segundo con 12.
 
-El cambio lo hace el repartidor en el momento en que cancela la entrega en un PUDO. Puede elegir los PUDO que estén a 1,5 km como máximo del que ha fallado, para no alejar el paquete del cliente ni llevarlo a otro código postal. Si no hay ninguno a esa distancia, la app propone el más cercano y el repartidor decide: lo lleva allí o, si está demasiado lejos, devuelve los paquetes a la nave. **Aprobado** (23-12-2026).
+El cambio lo hace el repartidor en el momento en que cancela la entrega en un PUDO. Puede elegir los PUDO que estén a 1,5 km como máximo del que ha fallado, para no alejar el paquete del cliente. Un PUDO a esa distancia vale aunque tenga otro código postal. Si no hay ninguno a esa distancia, la app propone el más cercano y el repartidor decide: lo lleva allí o, si está demasiado lejos, devuelve los paquetes a la nave. **Aprobado** (23-12-2026).
 
-**Propuesta:** el cliente recibe un correo con la dirección del nuevo PUDO, sin tener que aceptarlo antes. Si ningún PUDO acepta el paquete por su tamaño, el manager acuerda con el cliente la entrega a domicilio.
+El cliente recibe un correo con la dirección del nuevo PUDO y no tiene que aceptarlo antes. **Aprobado** (23-12-2026).
+
+**Paquete que no cabe en ningún PUDO. Aprobado** (23-12-2026):
+
+1. El repartidor avisa al manager desde la app de que ese paquete no puede ir a ningún PUDO.
+2. El paquete queda restringido, no se puede volver a asignar a un PUDO, y vuelve a la nave.
+3. Al día siguiente, el manager acuerda con el cliente cómo entregárselo.
 
 **Alta del PUDO. Aprobado** (22-12-2026). La dirección de nave invita al PUDO por correo. Un PUDO que trabaja con varias empresas de reparto tiene una sola cuenta.
 
@@ -831,4 +837,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa (apartado 7), cómo se avisa al cliente del cambio de PUDO y qué se hace si ninguno acepta un paquete por su tamaño (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa (apartado 7) y el botón de volver en pantallas principales y formularios a medias (apartado 15).
