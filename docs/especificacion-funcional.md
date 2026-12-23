@@ -400,7 +400,7 @@ Las rutas no se crean de forma automática: el repartidor elige cómo enrutar se
 
 **Aprobado** (punto 4): al escanear sus paquetes, el repartidor ve un mapa con cada paquete en su punto de entrega. Detalle:
 
-- Cada escaneo añade el punto al momento, con un contador de paquetes cargados.
+- Cada escaneo añade el punto al momento, con un contador de paquetes cargados. Al terminar salen todos los escaneados: si son 100, se ven 100, sin ningún fallo mientras no se haya marcado uno. El mapa se mueve libremente y cada paquete se puede tocar para ver su información. **Aprobado** (23-12-2026).
 - Los prioritarios y los PUDO se distinguen con un icono propio.
 - Si una dirección no se ha podido geocodificar, el paquete aparece en una lista aparte «Sin ubicación» para que el repartidor la corrija.
 
