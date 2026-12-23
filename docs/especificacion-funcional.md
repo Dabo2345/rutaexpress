@@ -378,10 +378,10 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 
 1. Arriba hay un recuadro dividido en tres: por hacer, entregados y fallidos, cada uno con su número. Si ha escaneado 100, empieza con 100 por hacer.
 2. Al tocar uno se abre su lista de paquetes, en el orden de la ruta y con el buscador.
-3. La lista tiene filtros de primer intento, segundo intento y entrega en PUDO.
+3. La lista tiene filtros de primer intento, segundo intento o más y entrega en PUDO.
 4. El mapa se filtra por código postal. Salen los códigos de los paquetes que lleva y puede marcar uno, varios o todos.
 
-**Propuesta:** con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos, el de segundo intento incluye también del tercero al quinto, y al tocar un paquete de la lista se abre en el mapa.
+Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. El filtro «2º intento o más» incluye del segundo al quinto. Al tocar un paquete de la lista, el mapa va a él con su ficha abierta. **Aprobado** (23-12-2026).
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -824,4 +824,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan cuatro detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa y cómo funcionan los filtros de la lista (apartado 7), qué se hace con un paquete que el PUDO no acepta (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa (apartado 7), qué se hace con un paquete que el PUDO no acepta (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
