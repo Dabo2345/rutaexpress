@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas. Las del 23-12-2026 llevan la marca «Propuesta».
+- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas. Las del 23-12-2026, también.
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -371,7 +371,7 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 
 **Aprobado** (22-12-2026). El repartidor puede empezar desde el mapa o desde la lista:
 
-- **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada cliente tiene un marcador en su dirección: azul si está por hacer y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026). **Propuesta:** los entregados se ven con un marcador gris con ✓.
+- **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada cliente tiene un marcador en su dirección: azul si está por hacer, verde con ✓ si está entregado y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026).
 - **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. Se busca por dirección, código del paquete o nombre del cliente. **Aprobado** (23-12-2026).
 
 **Contadores y filtros del mapa. Aprobado** (23-12-2026):
@@ -825,7 +825,7 @@ El cliente recibe un correo con la dirección del nuevo PUDO y no tiene que acep
 
 **Botón de volver. Aprobado** (23-12-2026). En toda la aplicación, cada vista a la que se entra desde otra lleva arriba a la izquierda un botón para volver atrás, por ejemplo al abrir los mensajes de un cliente o al enviar un paquete.
 
-**Propuesta:** las pantallas principales de cada menú y el inicio de sesión no lo llevan, porque no hay una pantalla anterior. Al salir de un formulario a medias, la app pregunta «¿Salir sin guardar?».
+Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantallas principales de cada menú ni el inicio de sesión. Al salir de un formulario a medias, la app pregunta «¿Salir sin guardar?». **Aprobado** (23-12-2026).
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -837,4 +837,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa (apartado 7) y el botón de volver en pantallas principales y formularios a medias (apartado 15).
+No queda ninguna. Las preguntas Q-01 a Q-23 y los detalles del 23-12-2026 están respondidos, y sus respuestas están en cada apartado.
