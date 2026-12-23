@@ -1,6 +1,6 @@
 # RutaExpress · Especificación funcional (Etapa 2)
 
-Versión aprobada el 21-12-2026, ampliada el 22-12-2026.
+Versión aprobada el 21-12-2026, ampliada el 23-12-2026.
 
 ## Estado del documento
 
@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas.
+- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas. Las del 23-12-2026 llevan la marca «Propuesta».
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -371,8 +371,8 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 
 **Aprobado** (22-12-2026). El repartidor puede empezar desde el mapa o desde la lista:
 
-- **Mapa:** cada parada tiene una viñeta encima de su dirección. Al tocarla se abre abajo un panel con la información del paquete.
-- **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente.
+- **Mapa:** se abre sin ninguna ficha y se mueve y amplía como Google Maps. Cada cliente tiene un marcador en su dirección: azul si está por hacer y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026). **Propuesta:** los entregados se ven con un marcador gris con ✓.
+- **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. **Aprobado** (23-12-2026). **Propuesta:** se busca por código, cliente, calle, código postal o número de carga.
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -807,4 +807,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-No queda ninguna. Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026, marcados como «Propuesta» en los pasos de la entrega (apartado 7): cómo se ven los entregados en el mapa y por qué datos busca el buscador.
