@@ -388,7 +388,7 @@ Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. 
 **Trabajar desde la pestaña Ruta. Aprobado** (23-12-2026). El mapa sirve para ver el recorrido; el repartidor trabaja desde Ruta:
 
 1. Al principio pulsa «Comenzar la ruta».
-2. El navegador propio (apartado 9.2) le lleva a la primera parada.
+2. Al pulsar «Ir», el navegador propio (apartado 9.2) muestra el camino desde donde está, que al empezar es la nave, hasta la primera parada.
 3. Al llegar, gestiona el paquete: entregado o fallido.
 4. Al gestionarlo, la app pasa sola a la siguiente parada, con su dirección y el camino en el mapa.
 
