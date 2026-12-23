@@ -451,6 +451,8 @@ Reglas:
 
 Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. Además de los de la tabla hay dos más, «1er intento primero» y «2º intento primero»; este último incluye del segundo al quinto. Si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes y le deja mantenerlo. **Aprobado** (23-12-2026).
 
+**Enrutar sin el asistente. Aprobado** (23-12-2026). Si los modos elegidos le sirven, el repartidor calcula la ruta con ellos directamente. El asistente IA (apartado 8.3) es opcional.
+
 **Horarios de PUDO y negocios. Aprobado** (21-12-2026):
 
 1. Se toman de Google Maps o de un servicio similar.
@@ -512,8 +514,8 @@ Funcionamiento:
 
 **Faltas al recoger el carrito. Aprobado** (21-12-2026), con supervisión del manager:
 
-1. El repartidor recoge el carrito de su ruta, por ejemplo con 100 paquetes, y al ordenarlos en la furgoneta los cuenta.
-2. Si hay 98, marca en la app que le faltan 2 y que lleva 98. Eso abre un ticket que llega al área de manager, y el repartidor avisa al manager con un mensaje.
+1. El repartidor recoge el carrito de su ruta, por ejemplo con 100 paquetes, y los cuenta antes de calcular la ruta.
+2. Si hay 98, marca en la app que le faltan 2 y que lleva 98. Eso abre un ticket que llega al área de manager, y el repartidor avisa al manager con un mensaje. Al enviar el ticket, la app le lleva directamente a enrutar.
 3. El manager da el visto bueno en su app: queda registrado que salió con 2 paquetes menos.
 4. Al volver, por ejemplo tras entregar 70, el repartidor trae 28. Esos 28 se escanean y vuelven a quedar dados de alta en la nave.
 5. Los 2 del ticket se le quitan al repartidor y vuelven a la nave como «No localizado», porque nunca los cogió.
@@ -547,7 +549,7 @@ Esta parte se podrá ampliar más adelante.
 
 **Aprobado** (22-12-2026):
 
-1. El repartidor puede cancelar su ruta e indicar el motivo: avería o falta de tiempo.
+1. El repartidor puede terminar su jornada antes de acabar la ruta, con un botón en la pestaña Ruta, e indicar el motivo: avería o falta de tiempo.
 2. Al acabar la jornada puede marcar de una vez todos los paquetes que le quedan como «No entregado por falta de tiempo», sean para particulares o para tiendas.
 3. En una avería, otro repartidor escanea los paquetes de su compañero aparte de los de su ruta. Puede entregarlos, si tiene tiempo, o devolverlos a la nave.
 4. Queda constancia de quién tenía cada paquete, quién lo recogió y quién lo entregó o lo devolvió.
@@ -577,7 +579,9 @@ Esta parte se podrá ampliar más adelante.
 4. La lista empieza por el grupo de paquetes que van al fondo y sigue hacia la puerta.
 5. No hay zonas como «arriba a la derecha»: el único criterio es el orden de la ruta.
 
-**Ayuda al cargar. Aprobado** (22-12-2026). La lista se divide en grupos de 20 paquetes. Al escanear cualquier paquete, la app dice su número y si toca cargarlo ya.
+**Ayuda al cargar. Aprobado** (22-12-2026 y 23-12-2026). La lista se divide en grupos de 20, 10 o 5 paquetes, según prefiera cada repartidor. La pantalla tiene el escáner arriba y, debajo, los paquetes del grupo que quedan por escanear. Al escanear cualquier paquete, la app dice su número y si toca cargarlo ya. Por ejemplo, con 100 paquetes y grupos de 20, el primer grupo va del 100 al 81 y se coloca al fondo de la furgoneta. Al completar un grupo sale el siguiente, hasta terminar.
+
+**Empezar la ruta. Aprobado** (23-12-2026). Al terminar de cargar, «Empezar la ruta» lleva a la pestaña Ruta, no al mapa, con la ruta ya empezada en la primera parada. Desde ahí el repartidor pulsa «Ir».
 
 **Si la ruta cambia con la furgoneta ya cargada. Aprobado** (22-12-2026). Cada paquete conserva el número con el que se cargó, y la app lo muestra en cada parada. Así el repartidor sabe a qué altura de la furgoneta buscarlo. Ese número de carga se añade al código único del paquete (apartado 5), no lo sustituye: el número 60 se repite cada día y en cada furgoneta, y el código no se repite nunca.
 
@@ -824,6 +828,8 @@ El idioma lo elige cada usuario, y la página del destinatario sigue el idioma d
 
 En Ajustes, cada usuario elige tema claro, oscuro o automático. En automático, la app pasa a oscuro cuando detecta poca luz, como hace Google Maps, para trabajar bien de noche. **Aprobado** (21-12-2026).
 
+**Lectura en el tema oscuro. Aprobado** (23-12-2026). En el tema oscuro se tienen que leer bien todos los textos, fechas, filtros y botones, también cuando están seleccionados.
+
 ## 14. Punto de recogida (PUDO)
 
 El PUDO tiene su propia interfaz para gestionar los paquetes que recibe y los que entrega. **Aprobado** (22-12-2026).
@@ -876,7 +882,7 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 
 **Pantalla de inicio y barra del repartidor. Aprobado** (23-12-2026):
 
-1. La pantalla de inicio del día solo se usa para escanear el carrito o los paquetes uno a uno. No lleva barra de abajo ni botón de escanear aparte.
+1. La pantalla de inicio del día solo se usa para escanear el carrito o los paquetes uno a uno. Si escanea el carrito, ya no se le ofrece escanear uno a uno; los paquetes de más se añaden después con el botón Escanear. No lleva barra de abajo ni botón de escanear aparte.
 2. Después, la barra de abajo ya no incluye esa pantalla y sí los mensajes.
 3. La barra lleva cuatro pestañas (Mapa, Ruta, Mensajes y Yo) y, a la derecha, el botón redondo Escanear. Con la ruta ya hecha, el botón Escanear da dos opciones: buscar un paquete de la ruta, que muestra su información, o añadir paquetes nuevos. Al terminar de añadirlos, la ruta se recalcula.
 
