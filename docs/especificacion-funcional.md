@@ -392,6 +392,12 @@ Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. 
 3. Al llegar, gestiona el paquete con los pasos completos: si lo entrega, lo escanea e indica a quién o dónde lo deja; si falla, indica el motivo. Desde ahí puede contactar con el cliente.
 4. Al gestionarlo, la app pasa sola a la siguiente parada, con su dirección y el camino en el mapa.
 
+Mientras gestiona una parada (**Aprobado**, 23-12-2026):
+
+- Si vuelve atrás, por ejemplo desde un fallo, sigue en esa parada dentro de Ruta, no en el mapa.
+- La entrega se adapta a la parada: si hay un paquete, es una entrega simple; si hay varios, es una entrega múltiple.
+- Desde la ruta puede añadir una incidencia en la calle, con todas las etiquetas del apartado 9.1.
+
 **Decisión pendiente:** si en la lista de Ruta se mantienen los filtros «entregado» y «fallido».
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
