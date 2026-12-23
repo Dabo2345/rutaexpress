@@ -430,7 +430,7 @@ Reglas:
 2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día. Con «Editar orden» ve la lista completa en su orden y mueve cada parada a la posición que quiera, por ejemplo la 1 a la posición 2: mantiene pulsada su asa y la arrastra. **Aprobado** (23-12-2026).
 3. Cada empresa decide qué modos tienen disponibles sus repartidores y cuál sale por defecto.
 
-Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. Además de los de la tabla hay dos más, «1er intento primero» y «2º intento primero»; este último incluye del segundo al quinto. **Aprobado** (23-12-2026). **Propuesta:** si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes.
+Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. Además de los de la tabla hay dos más, «1er intento primero» y «2º intento primero»; este último incluye del segundo al quinto. Si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes y le deja mantenerlo. **Aprobado** (23-12-2026).
 
 **Horarios de PUDO y negocios. Aprobado** (21-12-2026):
 
@@ -678,9 +678,9 @@ Las consultas que la IA no resuelve llegan a una sección del área de manager, 
 
 **Aprobado** (22-12-2026):
 
-1. La página tiene dos opciones: «¿Tienes alguna duda? Escríbenos», que va a la empresa (Comunicaciones), y «Hablar con el repartidor», un chat directo con el repartidor que lleva ese paquete mientras está en reparto. Por ejemplo: «hoy no estaré, déjamelo en el supermercado de abajo».
+1. La página tiene dos opciones: «¿Tienes alguna duda? Escríbenos», que va a la empresa (Comunicaciones), y «Hablar con el repartidor», un chat directo con el repartidor que lleva ese paquete, que se abre cuando sale a reparto y sigue abierto los días siguientes. Por ejemplo: «hoy no estaré, déjamelo en el supermercado de abajo».
 2. El destinatario solo ve «Repartidor», sin nombre ni teléfono, para que el repartidor no tenga que dar su número.
-3. La app del repartidor tiene un apartado de chats con clientes. Desde cada paquete puede escribir al cliente, por ejemplo para avisar de la hora. También consulta el historial de sus mensajes de días anteriores, con su fecha. **Aprobado** (23-12-2026). **Propuesta:** los de días anteriores son solo de lectura.
+3. La app del repartidor tiene un apartado de chats con clientes. Desde cada paquete puede escribir al cliente, por ejemplo para avisar de la hora. También consulta el historial de sus mensajes de días anteriores, con su fecha. En esos chats pueden seguir escribiendo los dos, el repartidor y el cliente. **Aprobado** (23-12-2026).
 4. El repartidor recibe notificaciones de los mensajes y puede contestar con respuestas rápidas predefinidas desde la propia notificación, sin desbloquear el móvil, como en WhatsApp o Instagram.
 5. Todas las conversaciones se guardan aparte. Si hay un problema, la dirección puede consultar la conversación de un cliente con un repartidor en un día concreto.
 
@@ -833,9 +833,9 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 
 1. La pantalla de inicio del día solo se usa para escanear el carrito o los paquetes uno a uno. No lleva barra de abajo ni botón de escanear aparte.
 2. Después, la barra de abajo ya no incluye esa pantalla y sí los mensajes.
-3. El botón Escanear del centro de la barra lee un paquete y muestra su información.
+3. La barra lleva Mapa, Ruta, Escanear, Mensajes y Yo. Con la ruta ya hecha, el botón Escanear da dos opciones: buscar un paquete de la ruta, que muestra su información, o añadir paquetes nuevos. Al terminar de añadirlos, la ruta se recalcula.
 
-**Propuesta:** la barra lleva Mapa, Ruta, Escanear, Mensajes y Yo, y en la pantalla de inicio se llega a Yo desde el avatar. Si el paquete escaneado es del repartidor y aún no lo ha cargado, la app ofrece añadirlo; así puede cargar una segunda ruta (apartado 8.3) sin volver al inicio.
+**Propuesta:** en la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra.
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -847,4 +847,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: qué pasa con el orden editado a mano al cambiar de modo (apartado 8.2), los mensajes de días anteriores solo de lectura (apartado 10) y el contenido de la barra del repartidor y la carga de una segunda ruta (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Queda un detalle del 23-12-2026, marcado como «Propuesta» en el apartado 15: cómo se llega a Yo desde la pantalla de inicio del repartidor.
