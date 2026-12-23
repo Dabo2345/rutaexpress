@@ -383,6 +383,8 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 
 Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. El filtro «2º intento o más» incluye del segundo al quinto. Al tocar un paquete de la lista, el mapa va a él con su ficha abierta. **Aprobado** (23-12-2026).
 
+**Copiar la dirección. Aprobado** (23-12-2026). En todos los sitios donde el repartidor ve la información de un paquete hay un botón que copia la dirección completa, para pegarla en Google Maps o en cualquier otra búsqueda.
+
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
 1. «Entregar» abre la cámara y el repartidor escanea el QR, para confirmar que es el paquete seleccionado.
