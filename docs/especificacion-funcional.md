@@ -430,7 +430,7 @@ Reglas:
 2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día. Con «Editar orden» ve la lista completa en su orden y mueve cada parada a la posición que quiera, por ejemplo la 1 a la posición 2: mantiene pulsada su asa y la arrastra. **Aprobado** (23-12-2026).
 3. Cada empresa decide qué modos tienen disponibles sus repartidores y cuál sale por defecto.
 
-Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. **Aprobado** (23-12-2026). **Propuesta:** tres modos más, «2º intento primero», «Pesados primero» (15 kg o más) y «Agrupar paradas a pie». Si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes.
+Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. Además de los de la tabla hay dos más, «1er intento primero» y «2º intento primero»; este último incluye del segundo al quinto. **Aprobado** (23-12-2026). **Propuesta:** si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes.
 
 **Horarios de PUDO y negocios. Aprobado** (21-12-2026):
 
@@ -837,4 +837,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026, marcados como «Propuesta» en el apartado 8.2: qué modos de enrutado nuevos se añaden y qué pasa con el orden editado a mano al cambiar de modo.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Queda un detalle del 23-12-2026, marcado como «Propuesta» en el apartado 8.2: qué pasa con el orden editado a mano al cambiar de modo.
