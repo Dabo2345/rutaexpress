@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas. Las del 23-12-2026, también.
+- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas. Las del 23-12-2026 que siguen abiertas llevan la marca «Propuesta».
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -427,10 +427,10 @@ El apartado de enrutado está separado del mapa de carga. **Aprobado** (punto 4)
 Reglas:
 
 1. El sistema calcula la ruta con el modo elegido y la muestra en el mapa, con el orden de paradas y la hora estimada de cada una.
-2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día.
+2. El repartidor puede mover o quitar paradas antes de empezar, y recalcular en cualquier momento del día. Con «Editar orden» ve la lista completa en su orden y mueve cada elemento a la posición que quiera, por ejemplo el 1 a la posición 2. **Aprobado** (23-12-2026).
 3. Cada empresa decide qué modos tienen disponibles sus repartidores y cuál sale por defecto.
 
-Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados.
+Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Aprobado** (21-12-2026). El repartidor elige el orden de importancia de los modos combinados: los activa y los quita al tocarlos, y la ruta se recalcula. **Aprobado** (23-12-2026). **Propuesta:** tres modos más, «2º intento primero», «Pesados primero» (15 kg o más) y «Agrupar paradas a pie». Si cambia un modo después de editar el orden a mano, la ruta se recalcula y se pierde ese orden; la app avisa antes.
 
 **Horarios de PUDO y negocios. Aprobado** (21-12-2026):
 
@@ -837,4 +837,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-No queda ninguna. Las preguntas Q-01 a Q-23 y los detalles del 23-12-2026 están respondidos, y sus respuestas están en cada apartado.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026, marcados como «Propuesta» en el apartado 8.2: qué modos de enrutado nuevos se añaden y qué pasa con el orden editado a mano al cambiar de modo.
