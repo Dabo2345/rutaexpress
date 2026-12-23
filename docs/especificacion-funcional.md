@@ -833,7 +833,7 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 
 1. La pantalla de inicio del día solo se usa para escanear el carrito o los paquetes uno a uno. No lleva barra de abajo ni botón de escanear aparte.
 2. Después, la barra de abajo ya no incluye esa pantalla y sí los mensajes.
-3. La barra lleva Mapa, Ruta, Escanear, Mensajes y Yo. Con la ruta ya hecha, el botón Escanear da dos opciones: buscar un paquete de la ruta, que muestra su información, o añadir paquetes nuevos. Al terminar de añadirlos, la ruta se recalcula.
+3. La barra lleva cuatro pestañas (Mapa, Ruta, Mensajes y Yo) y, a la derecha, el botón redondo Escanear. Con la ruta ya hecha, el botón Escanear da dos opciones: buscar un paquete de la ruta, que muestra su información, o añadir paquetes nuevos. Al terminar de añadirlos, la ruta se recalcula.
 
 **Propuesta:** en la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra.
 
