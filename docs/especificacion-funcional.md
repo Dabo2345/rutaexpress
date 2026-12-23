@@ -372,7 +372,7 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 **Aprobado** (22-12-2026). El repartidor puede empezar desde el mapa o desde la lista:
 
 - **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada parada tiene una chincheta con la punta en la dirección exacta y su número de parada dentro: azul si está por hacer, naranja si es prioritaria, violeta si es un PUDO, verde con ✓ si está entregado y rojo si hay un fallo. Si en un domicilio se entregan dos o más paquetes, el marcador lleva encima un número pequeño de color llamativo con cuántos son. El de cada PUDO lleva siempre el número exacto de paquetes que quedan por dejar allí. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026).
-- **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. Se busca por dirección, código del paquete o nombre del cliente. **Aprobado** (23-12-2026).
+- **Lista:** los paquetes de la ruta que quedan por hacer, del primero al último. Los entregados no salen de entrada. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. Se busca por dirección, código del paquete o nombre del cliente. **Aprobado** (23-12-2026).
 
 **Contadores y filtros del mapa. Aprobado** (23-12-2026):
 
@@ -384,6 +384,15 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 Con varios filtros marcados salen los paquetes que cumplen cualquiera de ellos. El filtro «2º intento o más» incluye del segundo al quinto. Al tocar un paquete de la lista, el mapa va a él con su ficha abierta. **Aprobado** (23-12-2026).
 
 **Copiar la dirección. Aprobado** (23-12-2026). En todos los sitios donde el repartidor ve la información de un paquete hay un botón que copia la dirección completa, para pegarla en Google Maps o en cualquier otra búsqueda.
+
+**Trabajar desde la pestaña Ruta. Aprobado** (23-12-2026). El mapa sirve para ver el recorrido; el repartidor trabaja desde Ruta:
+
+1. Al principio pulsa «Comenzar la ruta».
+2. El navegador propio (apartado 9.2) le lleva a la primera parada.
+3. Al llegar, gestiona el paquete: entregado o fallido.
+4. Al gestionarlo, la app pasa sola a la siguiente parada, con su dirección y el camino en el mapa.
+
+**Decisión pendiente:** si en la lista de Ruta se mantienen los filtros «entregado» y «fallido».
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -849,4 +858,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Queda un detalle del 23-12-2026, marcado como «Propuesta» en el apartado 15: cómo se llega a Yo desde la pantalla de inicio del repartidor.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15) y si la lista de Ruta mantiene los filtros «entregado» y «fallido» (apartado 7).
