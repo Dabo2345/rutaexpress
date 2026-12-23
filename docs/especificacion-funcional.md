@@ -371,7 +371,7 @@ Además: la app guarda automáticamente la hora y la ubicación GPS de cada entr
 
 **Aprobado** (22-12-2026). El repartidor puede empezar desde el mapa o desde la lista:
 
-- **Mapa:** se abre sin ninguna ficha y se mueve y amplía como Google Maps. Cada cliente tiene un marcador en su dirección: azul si está por hacer y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026). **Propuesta:** los entregados se ven con un marcador gris con ✓.
+- **Mapa:** se abre sin ninguna ficha y se mueve como Google Maps. El zoom se hace con dos dedos, sin botones + y −, y un botón redondo centra el mapa en la posición del repartidor. Cada cliente tiene un marcador en su dirección: azul si está por hacer y rojo si hay un fallo. Al tocarlo se abre una ficha con la información y los botones para gestionar el paquete, que se cierra con una X. Si no hay paquetes, se ve el mapa de Cataluña. **Aprobado** (23-12-2026). **Propuesta:** los entregados se ven con un marcador gris con ✓.
 - **Lista:** todos los paquetes de la ruta, del primero al último. Los entregados se van marcando y la lista pasa al siguiente. Al tocar uno se abre una pantalla con toda la información del paquete y del cliente. Salen todos con scroll vertical, y hay un buscador y tres filtros principales: por hacer, entregado y fallido. **Aprobado** (23-12-2026). **Propuesta:** se busca por código, cliente, calle, código postal o número de carga.
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
@@ -722,7 +722,7 @@ Menú de configuración del manager: plazos de caducidad, reglas de prioridad (a
 
 ### Incidencias
 
-Tipos de incidencia que registra el repartidor o la nave: destinatario ausente, dirección incorrecta o incompleta, rechazado por el destinatario, paquete dañado, falta en palé, PUDO cerrado o lleno, falta de tiempo y avería de la furgoneta.
+Tipos de incidencia que registra el repartidor o la nave: destinatario ausente, dirección incorrecta o incompleta, rechazado por el destinatario, paquete dañado, falta en palé, PUDO cerrado o lleno, paquete demasiado grande para el PUDO, falta de tiempo y avería de la furgoneta.
 
 Reglas:
 
@@ -772,13 +772,17 @@ En Ajustes, cada usuario elige tema claro, oscuro o automático. En automático,
 
 El PUDO tiene su propia interfaz para gestionar los paquetes que recibe y los que entrega. **Aprobado** (22-12-2026).
 
-1. El PUDO tiene un QR que identifica su tienda. El repartidor lo escanea al llegar, para registrar que está dejando los paquetes en ese sitio.
-2. El repartidor escanea todos los bultos que deja. Para él quedan como entregados.
+1. El PUDO tiene un QR que identifica su tienda. El repartidor lo escanea al llegar, para registrar que está dejando los paquetes en ese sitio. Hasta entonces no puede escanear paquetes.
+2. El repartidor escanea los paquetes asignados a ese PUDO que deja allí. Con todos escaneados pulsa «Completar escaneo». Para él quedan como entregados.
 3. La persona del PUDO pulsa «Recibir paquetes», escanea los mismos bultos y confirma que los ha recibido, por ejemplo 5 de 5.
 4. Cada cliente recibe un correo que dice en qué punto está su paquete, con la dirección, desde qué hora, hasta qué día puede recogerlo y que después volverá a la nave. Lleva un código o un QR para recogerlo.
 5. El cliente enseña el código o el QR y el PUDO lo valida antes de darle el paquete. Entonces el paquete pasa a «Entregado».
 
 Hasta que el cliente lo recoge, el paquete está en estado «En PUDO», aunque para el repartidor ya cuente como entregado.
+
+**Entrega parcial en el PUDO. Aprobado** (23-12-2026). Si el PUDO no acepta algún paquete, el repartidor entrega los demás, por ejemplo 4 de 5, y continúa con el que falta sin escanear. Ese paquete queda «Pendiente de entrega» en ese PUDO, y después el repartidor puede marcarle un fallo: demasiado grande, PUDO saturado u otro motivo. No gasta intento, porque no depende del cliente, y vuelve a la nave como cualquier incidencia (apartado 11).
+
+**Propuesta:** el manager decide qué se hace con ese paquete en la nave: volver a llevarlo al mismo PUDO si estaba saturado, llevarlo a otro PUDO o, si es demasiado grande, acordar con el cliente la entrega a domicilio.
 
 **Alta del PUDO. Aprobado** (22-12-2026). La dirección de nave invita al PUDO por correo. Un PUDO que trabaja con varias empresas de reparto tiene una sola cuenta.
 
@@ -811,4 +815,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa y por qué datos busca el buscador (apartado 7), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan cuatro detalles del 23-12-2026, marcados como «Propuesta»: cómo se ven los entregados en el mapa y por qué datos busca el buscador (apartado 7), qué se hace con un paquete que el PUDO no acepta (apartado 14), y el botón de volver en pantallas principales y formularios a medias (apartado 15).
