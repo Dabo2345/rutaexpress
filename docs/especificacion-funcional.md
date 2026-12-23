@@ -552,7 +552,7 @@ Esta parte se podrá ampliar más adelante.
 
 1. El repartidor puede terminar su jornada antes de acabar la ruta, con un botón en la pestaña Ruta, e indicar el motivo: avería o falta de tiempo.
 2. Al acabar la jornada puede marcar de una vez todos los paquetes que le quedan como «No entregado por falta de tiempo», sean para particulares o para tiendas.
-3. En una avería, el repartidor elige al compañero que recoge sus paquetes y le envía una solicitud. Al compañero le sale un aviso, por ejemplo «Marc te quiere enviar sus 23 paquetes», y si lo acepta quedan a su cargo. **Aprobado** (23-12-2026). El compañero escanea esos paquetes aparte de los de su ruta. **Decisión pendiente:** si pasan a su cargo al aceptar o al escanearlos. Puede entregarlos, si tiene tiempo, o devolverlos a la nave.
+3. En una avería, el repartidor elige al compañero que recoge sus paquetes y le envía una solicitud. Al compañero le sale un aviso, por ejemplo «Marc te quiere enviar sus 23 paquetes», y puede aceptarlo o no. Si acepta, escanea esos paquetes aparte de los de su ruta. Cada paquete pasa a su cargo al escanearlo y se resta de los que tenía el primero en ese momento. Los que no pueda recoger los marca como «no recogidos» y puede indicar la causa; el manager lo ve. **Aprobado** (23-12-2026). Puede entregarlos, si tiene tiempo, o devolverlos a la nave.
 4. Queda constancia de quién tenía cada paquete, quién lo recogió y quién lo entregó o lo devolvió.
 
 ### 8.8 Vuelta a la nave y cierre de jornada
@@ -792,7 +792,7 @@ Reglas:
 | Paquete dañado | Foto, obligatoria |
 | PUDO cerrado o lleno | Foto, obligatoria |
 
-**Decisión pendiente:** si se puede guardar «ausente» sin haber contactado con el cliente, por ejemplo cuando no hay teléfono.
+La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; no obliga. Se puede guardar sin haber contactado. **Aprobado** (23-12-2026).
 
 **Dirección incorrecta. Aprobado** (22-12-2026). El paquete se guarda en un sitio aparte de la nave y no vuelve a salir hasta que el vendedor corrige la dirección o da instrucciones para entregarlo. Vale igual para los que llegan del vendedor con la dirección mal.
 
@@ -901,4 +901,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15), si en una avería los paquetes cambian de repartidor al aceptar o al escanearlos (apartado 8.7) y si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Queda un detalle del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15).
