@@ -400,6 +400,8 @@ Mientras gestiona una parada (**Aprobado**, 23-12-2026):
 
 **Estado de la ruta. Aprobado** (23-12-2026). Con la ruta empezada, la pestaña Ruta muestra cómo va: la siguiente parada, los paquetes ya gestionados y los que quedan por hacer. No vuelve a la pantalla de «Comenzar la ruta». Los filtros «entregado» y «fallido» se mantienen.
 
+**La lista siempre al día. Aprobado** (23-12-2026). Cada vez que el repartidor gestiona un paquete, el cambio sale al momento en la lista de Ruta, en la ficha del paquete, en los contadores y en la siguiente parada: entregado, fallido o por hacer. Al tocar un paquete de la lista se abre la información de ese paquete, igual que en el mapa. El prototipo usa datos de ejemplo; si en algo no funciona así, vale lo que dice este documento.
+
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
 1. «Entregar» abre la cámara y el repartidor escanea el QR, para confirmar que es el paquete seleccionado.
@@ -653,7 +655,7 @@ La lista de etiquetas se podrá ampliar.
 
 **Mapa de los avisos. Aprobado** (23-12-2026). Los puntos y los tramos se marcan sobre el mismo mapa con el que se hace la ruta, el del navegador propio (apartado 9.2), para acertar con la calle.
 
-**Avisos sin confirmar. Aprobado** (23-12-2026). La primera vez que alguien marca un problema, a los demás les sale solo como una posibilidad. Queda fijo cuando varios repartidores marcan el mismo, y lo ven todos o solo la empresa, según lo que hayan marcado ellos. Así no cuentan los avisos puestos por error o de mala fe. **Decisión pendiente:** si el límite sigue en 5 confirmaciones, como está aprobado abajo, o baja a 3 o 4.
+**Avisos sin confirmar. Aprobado** (23-12-2026). La primera vez que alguien marca un problema, a los demás les sale solo como una posibilidad. Queda fijo cuando varios repartidores marcan el mismo, y lo ven todos o solo la empresa, según lo que hayan marcado ellos. Así no cuentan los avisos puestos por error o de mala fe. El límite es de 5 confirmaciones.
 
 Reglas aprobadas:
 
@@ -890,4 +892,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan tres detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15), si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11) y si un aviso de calle sigue necesitando 5 confirmaciones o menos (apartado 9.1).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Quedan dos detalles del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15) y si se puede guardar un «ausente» sin haber contactado con el cliente (apartado 11).
