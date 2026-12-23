@@ -9,7 +9,7 @@ Este documento está APROBADO en su conjunto desde el 21-12-2026. Recoge las dec
 Cada apartado distingue tres estados:
 
 - **Aprobado**: lo has decidido tú, con tus palabras. Solo cuenta como aprobada la idea que dijiste, no el detalle que he redactado alrededor.
-- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 también están respondidas. Las del 23-12-2026 que siguen abiertas llevan la marca «Propuesta».
+- **Propuesta**: detalle redactado por Claude. Las del 21-12-2026 están todas aprobadas. Las del 22-12-2026 y las del 23-12-2026 también están respondidas.
 - **Decisión pendiente**: falta información o hay varias opciones. Se indican las alternativas y una recomendación.
 
 | Id | Decisión | Estado | Qué falta |
@@ -552,8 +552,9 @@ Esta parte se podrá ampliar más adelante.
 
 1. El repartidor puede terminar su jornada antes de acabar la ruta, con un botón en la pestaña Ruta, e indicar el motivo: avería o falta de tiempo.
 2. Al acabar la jornada puede marcar de una vez todos los paquetes que le quedan como «No entregado por falta de tiempo», sean para particulares o para tiendas.
-3. En una avería, el repartidor elige al compañero que recoge sus paquetes y le envía una solicitud. Al compañero le sale un aviso, por ejemplo «Marc te quiere enviar sus 23 paquetes», y puede aceptarlo o no. Si acepta, escanea esos paquetes aparte de los de su ruta. Cada paquete pasa a su cargo al escanearlo y se resta de los que tenía el primero en ese momento. Los que no pueda recoger los marca como «no recogidos» y puede indicar la causa; el manager lo ve. **Aprobado** (23-12-2026). Puede entregarlos, si tiene tiempo, o devolverlos a la nave.
-4. Queda constancia de quién tenía cada paquete, quién lo recogió y quién lo entregó o lo devolvió.
+3. En una avería, el repartidor elige al compañero que recoge sus paquetes y le envía una solicitud. Al compañero le sale un aviso, por ejemplo «Marc te quiere enviar sus 23 paquetes», y puede aceptarlo o no. Si acepta, escanea esos paquetes aparte de los de su ruta. Cada paquete pasa a su cargo al escanearlo y se resta de los que tenía el primero en ese momento. Los que no pueda recoger los marca como «no recogidos» y puede indicar la causa; el manager lo ve. **Aprobado** (23-12-2026). Al recogerlos elige entre repartirlos, si tiene tiempo, o devolverlos a la nave.
+4. Si elige repartirlos, se añaden a los que tiene por hacer y calcula la ruta de nuevo con ellos. Si elige devolverlos, el manager lo ve, los paquetes cuentan en su contador «Recogidos para devolver» (apartado 8.8) y la app le dice al mozo qué paquetes son y qué hacer con ellos cuando llegan a la nave. **Aprobado** (23-12-2026).
+5. Queda constancia de quién tenía cada paquete, quién lo recogió y quién lo entregó o lo devolvió.
 
 ### 8.8 Vuelta a la nave y cierre de jornada
 
@@ -569,6 +570,8 @@ Esta parte se podrá ampliar más adelante.
 1. Al volver, el dispatcher escanea todos los paquetes que trae el repartidor. Cada paquete escaneado deja de estar a su cargo y vuelve a constar en la nave.
 2. La jornada queda cerrada cuando no le queda ninguno por entregar ni con fallo.
 3. Si falta alguno, la app dice cuál. Por ejemplo, si salió con 100, le sobraron 23 y devuelve 22, hay un paquete perdido y el manager lo ve.
+
+**Recogidos para devolver. Aprobado** (23-12-2026). Es un quinto contador, solo para quien recoge los paquetes de un compañero con avería para llevarlos a la nave. Cuando el mozo los escanea al llegar, junto con los fallos, los dos contadores quedan a cero. Hasta entonces la jornada no se cierra.
 
 ### 8.9 Orden de la furgoneta
 
@@ -889,7 +892,7 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 2. Después, la barra de abajo ya no incluye esa pantalla y sí los mensajes.
 3. La barra lleva cuatro pestañas (Mapa, Ruta, Mensajes y Yo) y, a la derecha, el botón redondo Escanear. Con la ruta ya hecha, el botón Escanear da dos opciones: buscar un paquete de la ruta, que muestra su información, o añadir paquetes nuevos. Al terminar de añadirlos, la ruta se recalcula.
 
-**Propuesta:** en la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra.
+En la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra. **Aprobado** (23-12-2026).
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -901,4 +904,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Queda un detalle del 23-12-2026: cómo se llega a Yo desde la pantalla de inicio del repartidor (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados y no queda ninguno por decidir.
