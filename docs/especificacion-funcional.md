@@ -550,6 +550,21 @@ Esta parte se podrá ampliar más adelante.
 
 **Días laborables y uso de la app. Aprobado** (24-12-2026). El manager gestiona los calendarios desde su interfaz y puede marcar cualquier día. Si alguien viene a trabajar un día que no tiene marcado como laborable, el manager lo da de alta ese día de forma sencilla para que pueda usar la app. El trabajador ve su calendario desde Yo, en «Mi horario».
 
+**«Mi horario» del repartidor. Aprobado** (24-12-2026):
+
+1. Puede tocar cualquier día y ver su horario. En los días ya trabajados ve también el trabajo que hizo.
+2. Puede moverse por semanas y meses, hacia delante y hacia atrás, por ejemplo para ver lo que trabajó hace dos años, el horario que tenía y los días libres que le dieron.
+3. Con «Pedir días libres» elige uno o varios días en el calendario; si tenía un día tocado, ya sale elegido. Después rellena un formulario con el motivo, por ejemplo asuntos personales o un evento familiar.
+4. Tiene un historial de los días libres que ha pedido, con los que le quedan pendientes y los que ya ha gastado.
+
+**Propuesta** para pedir días libres:
+
+- Motivos para elegir: asuntos personales, evento familiar, trámites, mudanza, estudios u «Otro», que obliga a escribir una explicación.
+- Solo se pueden pedir días laborables, a partir del día siguiente.
+- Cada empresa fija cuántos días libres tiene cada trabajador al año.
+
+**Decisión pendiente:** si se añade «Médico» como motivo. La recomendación es no añadirlo, porque es un dato de salud y las bajas ya se guardan sin la causa.
+
 **Bajas. Aprobado** (22-12-2026). El trabajador no las pide en la app. Solo el manager marca en el calendario que una persona está de baja, para tenerlo en cuenta al planificar. La app guarda solo la palabra «Baja», sin la causa, porque es un dato de salud.
 
 ### 8.7 Avería, falta de tiempo y traspaso de paquetes
@@ -943,4 +958,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados, salvo los motivos, los límites y el número de días libres (apartado 8.6). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
