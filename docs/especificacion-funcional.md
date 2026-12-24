@@ -557,9 +557,13 @@ Esta parte se podrá ampliar más adelante.
 3. Con «Pedir días libres» elige uno o varios días en el calendario; si tenía un día tocado, ya sale elegido. Después rellena un formulario con el motivo: asuntos personales, trámites u «Otro», que pide explicarlo.
 4. Tiene un historial de los días libres que ha pedido, con los que le quedan pendientes y los que ya ha gastado. Son 30 días libres al año. Un botón pequeño, arriba a la derecha, abre el historial de todos los años trabajados: cuántos días usó cada año y en qué semanas.
 
-**Propuesta:** solo se pueden pedir días laborables, a partir del día siguiente. Los 30 días son el valor inicial y cada empresa puede cambiarlo.
+**Cómo se cuentan y se piden los días libres. Aprobado** (24-12-2026):
 
-**Decisión pendiente:** si las vacaciones entran en los 30 días o van aparte, y si los 30 cuentan todos los días, fines de semana incluidos, o solo los laborables.
+1. Los 30 días de cada año incluyen las vacaciones y cualquier otro día libre. Los festivos van aparte.
+2. Solo cuentan los días de trabajo. Por ejemplo, dos semanas libres gastan 10 días, no 14.
+3. Solo se pueden pedir días laborables y con 7 días de antelación, contando también los no laborables. Con menos, sale un mensaje que lo explica y ese día no se puede pedir.
+4. El manager puede cambiar cuántos días al año tiene una persona, todos los repartidores o todos los mozos.
+5. El manager pone los festivos de cada año de forma sencilla, porque cambian según la localidad y la empresa.
 
 **Bajas. Aprobado** (22-12-2026). El trabajador no las pide en la app. Solo el manager marca en el calendario que una persona está de baja, para tenerlo en cuenta al planificar. La app guarda solo la palabra «Baja», sin la causa, porque es un dato de salud.
 
@@ -954,4 +958,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados, salvo cómo se cuentan y se piden los 30 días libres (apartado 8.6). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
