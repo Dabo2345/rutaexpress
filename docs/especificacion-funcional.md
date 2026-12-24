@@ -461,6 +461,10 @@ Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Apr
 3. La corrección se muestra a los demás repartidores para que la confirmen.
 4. Cuando 10 repartidores coinciden en el mismo horario, se cambia para todos.
 
+**Ficha del PUDO. Aprobado** (24-12-2026). Al tocar un PUDO, en el mapa o en la lista de Ruta, sale el nombre del local, la dirección con el botón de copiar y el número de paquetes. Un apartado «Horario» abre el horario de lunes a domingo que tiene la app, con un botón «Ajustar horario» para proponer otro. El horario nuevo no es oficial con la primera persona: cambia para todos cuando lo confirman varios repartidores. Si ya hay uno propuesto, se puede confirmar desde ahí.
+
+**Decisión pendiente:** si bastan 5 repartidores para cambiar un horario, como en los avisos de calle, o siguen siendo 10.
+
 Aviso para la Etapa de arquitectura: las condiciones de Google Maps Platform no permiten guardar los datos de Places, como los horarios, salvo el identificador del lugar, y exigen mostrarlos sobre un mapa de Google ([Google](https://developers.google.com/maps/documentation/places/web-service/policies)). Guardar correcciones propias encima puede chocar con eso. Habrá que elegir proveedor en la arquitectura; OpenStreetMap, por ejemplo, sí permite guardar y corregir datos.
 
 ### 8.3 Asistente IA de rutas
@@ -904,4 +908,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados y no queda ninguno por decidir.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados. Del 24-12-2026 queda uno por decidir: si bastan 5 repartidores para cambiar el horario de un PUDO (apartado 8.2).
