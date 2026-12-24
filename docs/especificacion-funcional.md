@@ -401,7 +401,7 @@ Mientras gestiona una parada (**Aprobado**, 23-12-2026):
 
 **Estado de la ruta. Aprobado** (23-12-2026). Con la ruta empezada, la pestaña Ruta muestra cómo va: la siguiente parada, los paquetes ya gestionados y los que quedan por hacer. No vuelve a la pantalla de «Comenzar la ruta». Los filtros «entregado» y «fallido» se mantienen.
 
-**La lista siempre al día. Aprobado** (23-12-2026). Cada vez que el repartidor gestiona un paquete, el cambio sale al momento en la lista de Ruta, en la ficha del paquete, en los contadores y en la siguiente parada: entregado, fallido o por hacer. Al tocar un paquete de la lista se abre la información de ese paquete, igual que en el mapa, y el botón de volver lleva otra vez a Ruta. El prototipo usa datos de ejemplo; si en algo no funciona así, vale lo que dice este documento.
+**La lista siempre al día. Aprobado** (23-12-2026). Cada vez que el repartidor gestiona un paquete, el cambio sale al momento en la lista de Ruta, en la ficha del paquete, en los contadores y en la siguiente parada: entregado, fallido o por hacer. Al tocar un paquete de la lista, esté por hacer, entregado o fallido, se abre la información de ese paquete y no la de otro, igual que en el mapa, y el botón de volver lleva otra vez a Ruta. El prototipo usa datos de ejemplo; si en algo no funciona así, vale lo que dice este documento.
 
 En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cliente».
 
@@ -461,7 +461,7 @@ Se pueden combinar varios modos a la vez, por ejemplo prioridades y PUDOs. **Apr
 3. La corrección se muestra a los demás repartidores para que la confirmen.
 4. Cuando 5 repartidores coinciden en el mismo horario, se cambia para todos. Antes eran 10. **Aprobado** (24-12-2026).
 
-**Ficha del PUDO. Aprobado** (24-12-2026). Al tocar un PUDO, en el mapa o en la lista de Ruta, sale el nombre del local, la dirección con el botón de copiar y el número de paquetes. Un apartado «Horario» abre el horario de lunes a domingo que tiene la app, con un botón «Ajustar horario» para proponer otro. El horario nuevo no es oficial con la primera persona: cambia para todos cuando lo confirman 5 repartidores. Si ya hay uno propuesto, se puede confirmar desde ahí.
+**Ficha del PUDO. Aprobado** (24-12-2026). Al tocar un PUDO, en el mapa o en la lista de Ruta, sale el nombre del local, la dirección con el botón de copiar y el número de paquetes. Un apartado «Horario» abre el horario de lunes a domingo que tiene la app, con un botón «Ajustar horario» para proponer otro. El horario nuevo no es oficial con la primera persona: cambia para todos cuando lo confirman 5 repartidores. Si ya hay uno propuesto, se puede confirmar desde ahí. La ficha tiene también un botón pequeño, pero visible, para recoger los paquetes caducados de ese PUDO (apartado 14), porque no es algo de todos los días.
 
 **Elegir las horas. Aprobado** (24-12-2026). Las horas no se escriben con el teclado: se eligen subiendo y bajando los números, como en la alarma del móvil, y solo salen horas válidas, de 30 en 30 minutos. Así todos los horarios se guardan igual. Cada día puede estar abierto, partido o cerrado, y el cierre siempre va después de la apertura.
 
