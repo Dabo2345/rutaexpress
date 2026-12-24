@@ -900,7 +900,7 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 
 En la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra. **Aprobado** (23-12-2026).
 
-**Notificaciones del repartidor. Aprobado** (24-12-2026). Recibe estas y ninguna más:
+**Notificaciones del repartidor. Aprobado** (24-12-2026). Recibe estas y la de cambio de ruta que se explica debajo, y ninguna más:
 
 1. Un compañero le quiere traspasar sus paquetes (apartado 8.7).
 2. El manager responde a su ticket de faltas (apartado 8.4).
@@ -910,7 +910,7 @@ En la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra. **A
 
 El cambio de horario de un PUDO no se notifica.
 
-**Decisión pendiente:** si también se notifican los cambios en su ruta, por ejemplo cuando el manager le añade o le quita paquetes o un cliente cambia el día o la dirección.
+**Cambios con la ruta empezada. Aprobado** (24-12-2026). Si un cliente pide la entrega para otro día, el paquete sale de la ruta de hoy, la ruta se recalcula y el repartidor recibe una notificación. El manager no puede añadir paquetes a un repartidor que ya está en ruta, porque no se los puede dar en mano. Para más adelante, sin aprobar: que el manager pueda pedirle que vuelva a la nave a recoger otros, justo antes o poco después de salir.
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -922,4 +922,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados. Del 24-12-2026 quedan por decidir, sobre el horario de los PUDO (apartado 8.2), si bastan 5 repartidores para cambiarlo y cómo se marca cada día; y si se notifican al repartidor los cambios en su ruta (apartado 15).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados. Del 24-12-2026 quedan por decidir, sobre el horario de los PUDO (apartado 8.2), si bastan 5 repartidores para cambiarlo y cómo se marca cada día.
