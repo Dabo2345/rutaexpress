@@ -900,6 +900,18 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 
 En la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra. **Aprobado** (23-12-2026).
 
+**Notificaciones del repartidor. Aprobado** (24-12-2026). Recibe estas y ninguna más:
+
+1. Un compañero le quiere traspasar sus paquetes (apartado 8.7).
+2. El manager responde a su ticket de faltas (apartado 8.4).
+3. El manager aprueba o rechaza sus días libres (apartado 8.6).
+4. Hay cerca un aviso de calle que afecta a su furgoneta, como obras, una calle sin salida o una calle estrecha (apartado 9.1). Con la app abierta sale en la parte de abajo como posible peligro delante, con dos botones: el peligro sigue ahí o ya no está. Su respuesta cuenta para confirmar o desmentir el aviso. Con el móvil bloqueado sale una notificación con el nombre de la app y qué hay delante.
+5. Un cliente le escribe: sale el nombre del cliente en grande y debajo el mensaje (apartado 10).
+
+El cambio de horario de un PUDO no se notifica.
+
+**Decisión pendiente:** si también se notifican los cambios en su ruta, por ejemplo cuando el manager le añade o le quita paquetes o un cliente cambia el día o la dirección.
+
 ## 16. Repositorio y decisiones pendientes
 
 El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
@@ -910,4 +922,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados. Del 24-12-2026 quedan por decidir, sobre el horario de los PUDO (apartado 8.2), si bastan 5 repartidores para cambiarlo y cómo se marca cada día.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 también están aprobados. Del 24-12-2026 quedan por decidir, sobre el horario de los PUDO (apartado 8.2), si bastan 5 repartidores para cambiarlo y cómo se marca cada día; y si se notifican al repartidor los cambios en su ruta (apartado 15).
