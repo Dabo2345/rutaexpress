@@ -896,6 +896,8 @@ Solo sale en las pantallas donde tiene sentido volver. No lo llevan las pantalla
 2. Después, la barra de abajo ya no incluye esa pantalla y sí los mensajes.
 3. La barra lleva cuatro pestañas (Mapa, Ruta, Mensajes y Yo) y, a la derecha, el botón redondo Escanear. Con la ruta ya hecha, el botón Escanear da dos opciones: buscar un paquete de la ruta, que muestra su información, o añadir paquetes nuevos. Al terminar de añadirlos, la ruta se recalcula.
 
+**Escanear un paquete de la ruta. Aprobado** (24-12-2026). Al escanearlo sale la información de ese paquete, con los botones «Entregar» y «Fallo» para gestionarlo desde ahí. «Ver en el mapa» abre el mapa centrado en ese paquete y con su ficha abierta en la parte de abajo, igual que al tocarlo en el mapa.
+
 En la pantalla de inicio se llega a Yo desde el avatar, porque no hay barra. **Aprobado** (23-12-2026).
 
 **Notificaciones del repartidor. Aprobado** (24-12-2026). Recibe estas y la de cambio de ruta que se explica debajo, y ninguna más:
