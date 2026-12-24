@@ -577,6 +577,18 @@ Esta parte se podrá ampliar más adelante.
 
 **Recogidos para devolver. Aprobado** (23-12-2026). Es un quinto contador, solo para quien recoge los paquetes de un compañero con avería para llevarlos a la nave. Cuando el mozo los escanea al llegar, junto con los fallos, los dos contadores quedan a cero. Hasta entonces la jornada no se cierra.
 
+**Pasos del cierre de jornada. Aprobado** (24-12-2026):
+
+1. Se llega al cierre en tres casos: el repartidor ha acabado toda la ruta, no tiene tiempo para más o tiene una avería. En los tres sale la misma pantalla, con los paquetes que tiene que dejar en la nave.
+2. El mozo escanea los paquetes. Cada uno deja de estar a cargo del repartidor y pasa a la nave.
+3. El repartidor confirma que los ha dejado todos. Si lo escaneado coincide con lo que tenía que devolver, la jornada se cierra y sale un mensaje que dice que ha entregado todos los paquetes y cuándo es su próxima jornada.
+4. La pantalla se queda así hasta que vuelve a la nave y le asignan otro carrito.
+5. Si falta algún paquete, el manager recibe un aviso al momento. El repartidor no puede empezar otra jornada hasta que el manager lo resuelva.
+
+**Propuesta:** la próxima jornada sale de su calendario (apartado 8.6), no siempre «mañana», por si al día siguiente libra.
+
+**Propuesta:** el manager resuelve el paquete que falta como «Encontrado» o «Perdido». Con cualquiera de los dos, el repartidor puede empezar otra jornada.
+
 ### 8.9 Orden de la furgoneta
 
 **Aprobado** (22-12-2026). La app dice en qué orden se carga la furgoneta, al revés que la ruta: lo último que se entrega va al fondo. Así todos los repartidores cargan igual y nadie pierde tiempo buscando un paquete.
@@ -601,6 +613,8 @@ Esta parte se podrá ampliar más adelante.
 2. Picos de pocas entregas y zonas donde se entrega más o menos.
 3. Códigos postales, que se pueden agrupar, con la comparación entre autónomos y contratados en cada zona.
 4. Paquetes sin ningún movimiento en varios días, con aviso, y recuento de una zona de la nave escaneándola.
+
+**Cierre del día de cada repartidor. Aprobado** (24-12-2026). El manager tiene una pestaña con cómo ha acabado el día cada repartidor: la hora a la que ha terminado, los paquetes que se llevó, los que ha entregado y el resto de sus métricas, para analizarlo día a día. Ahí ve también si a alguien le falta un paquete.
 
 ## 9. Mapa del repartidor y restricciones urbanas
 
@@ -922,4 +936,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados y no queda ninguno por decidir.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados, salvo dos detalles del cierre de jornada marcados como «Propuesta» (apartado 8.8): qué día se anuncia como próxima jornada y cómo resuelve el manager un paquete que falta.
