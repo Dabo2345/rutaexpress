@@ -548,6 +548,8 @@ Esta parte se podrá ampliar más adelante.
 4. El mozo y el repartidor pueden pedir días libres o similares. La petición queda registrada y necesita el visto bueno del manager. No sustituye a hablarlo con él.
 5. La planificación del apartado 8.4 usa este calendario para saber qué repartidores hay cada día.
 
+**Días laborables y uso de la app. Aprobado** (24-12-2026). El manager gestiona los calendarios desde su interfaz y puede marcar cualquier día. Si alguien viene a trabajar un día que no tiene marcado como laborable, el manager lo da de alta ese día de forma sencilla para que pueda usar la app. El trabajador ve su calendario desde Yo, en «Mi horario».
+
 **Bajas. Aprobado** (22-12-2026). El trabajador no las pide en la app. Solo el manager marca en el calendario que una persona está de baja, para tenerlo en cuenta al planificar. La app guarda solo la palabra «Baja», sin la causa, porque es un dato de salud.
 
 ### 8.7 Avería, falta de tiempo y traspaso de paquetes
@@ -585,9 +587,14 @@ Esta parte se podrá ampliar más adelante.
 4. La pantalla se queda así hasta que vuelve a la nave y le asignan otro carrito.
 5. Si falta algún paquete, el manager recibe un aviso al momento. El repartidor no puede empezar otra jornada hasta que el manager lo resuelva.
 
-**Propuesta:** la próxima jornada sale de su calendario (apartado 8.6), no siempre «mañana», por si al día siguiente libra.
+La próxima jornada es el siguiente día que el repartidor tiene marcado como laborable en su calendario (apartado 8.6). **Aprobado** (24-12-2026).
 
-**Propuesta:** el manager resuelve el paquete que falta como «Encontrado» o «Perdido». Con cualquiera de los dos, el repartidor puede empezar otra jornada.
+**Cómo se resuelve un paquete que falta. Aprobado** (24-12-2026). Primero se busca dónde está. En los dos casos se le quita al repartidor, para que pueda seguir trabajando:
+
+- **Aparece en la nave.** Se escanea y queda en la nave. No cuenta como fallo del repartidor.
+- **No aparece.** El manager lo marca como perdido y queda registrado a nombre del repartidor. Lo que pase después, como un posible coste, lo decide cada empresa.
+
+**Para concretar al revisar la parte del manager.** Si a un repartidor se le cae un paquete de camino a la furgoneta y alguien de la nave lo encuentra y lo escanea, el manager tiene que recibir un aviso de que está en la nave y no perdido, y poder encontrarlo con facilidad.
 
 ### 8.9 Orden de la furgoneta
 
@@ -936,4 +943,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados, salvo dos detalles del cierre de jornada marcados como «Propuesta» (apartado 8.8): qué día se anuncia como próxima jornada y cómo resuelve el manager un paquete que falta.
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
