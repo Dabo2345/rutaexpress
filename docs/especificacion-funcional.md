@@ -138,6 +138,8 @@ El «dispatcher» es el mozo que ese día se encarga de recibir los paquetes que
 
 Mozos y repartidores también entran con correo electrónico y contraseña, como todos los demás; no hay PIN. **Aprobado** (22-12-2026).
 
+**Pantalla al entrar. Aprobado** (25-12-2026). Manager, mozo y repartidor usan la misma pantalla de inicio de sesión, y la app abre la parte de cada uno según el rol de su cuenta. Al mozo le sale una pantalla para elegir qué acción va a hacer.
+
 Los autónomos trabajan desde la nave de la empresa que los contrata y usan la misma app que un repartidor asalariado. **Aprobado** (17-12-2026).
 
 ## 3. Organización: empresas cliente y naves
