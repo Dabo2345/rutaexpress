@@ -872,12 +872,16 @@ La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; n
 2. Casi todos los paquetes van sueltos, pero también puede devolver dos o más juntos.
 3. Puede meter cualquier número de paquetes en una caja y poner las cajas en palés, o poner todos los paquetes en una sola caja grande encima de un palé. Qué formas se usan se acuerda con cada empresa cliente.
 
+**Cajas sobre un palé. Aprobado** (25-12-2026). El mozo escanea los paquetes de una caja, por ejemplo 20, la cierra, imprime su QR y lo pega. Repite lo mismo con las demás, por ejemplo hasta 8 cajas. Después las apila en un palé, lo envuelve con film y le pega el QR del palé. El QR de cada caja muestra sus paquetes, y el del palé, sus cajas con los paquetes de cada una.
+
+**Quién lleva la devolución. Aprobado** (25-12-2026). Depende del vendedor: unos la recogen en la nave y a otros se la transporta la empresa de reparto. El manager indica el modo de cada vendedor.
+
 **Propuesta** (25-12-2026):
 
 1. El mozo elige la forma en cada devolución: sueltos, en cajas, en cajas sobre un palé o en una caja grande sobre un palé.
 2. Escanea todos los paquetes y envía la devolución al manager.
 3. El manager la aprueba o pide que se revise.
-4. El mozo la entrega y el vendedor confirma en su portal que la ha recibido.
+4. El mozo la entrega al vendedor o la carga en el camión, según el modo de ese vendedor, y el vendedor confirma en su portal que la ha recibido.
 5. El manager gestiona la lista de vendedores y acepta tanto las devoluciones como las entregas que llegan de ellos (apartado 4).
 
 ## 12. Idiomas
