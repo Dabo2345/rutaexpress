@@ -511,13 +511,23 @@ Funcionamiento:
 1. **Rutas por código postal.** Cada ruta es un código postal o un grupo de códigos postales cercanos, por ejemplo 08530 y 08520. Es la base para empezar.
 2. **Zonas de nave por ruta.** Cada ruta tiene su zona de almacenaje en la nave. Al escanear un paquete en la entrada, la app le dice al mozo en qué zona dejarlo.
 3. **Los antiguos primero.** Los paquetes que llevan días en la nave tienen que salir antes que los recién llegados de la misma ruta, y estar en un sitio más accesible. La app guiará ese orden; el detalle se definirá más adelante.
-4. **QR de carritos, jaulas y estanterías.** Los crean e imprimen la dirección de nave o los mozos.
+4. **QR de carritos, jaulas y estanterías.** Los crean e imprimen la dirección de nave o los mozos. El de cada carrito se genera al terminar de prepararlo.
 5. **Vista de planificación.** El manager ve los paquetes de la nave agrupados por código postal, con cantidad, días en nave del más antiguo, prioritarios y volumen.
 6. **Sugerencia de reparto.** El sistema propone qué rutas lleva cada repartidor, según antigüedad, prioridad, volumen y capacidad de su furgoneta. El manager la acepta o la cambia; nunca se aplica sola.
 7. **Petición de carritos.** Antes de que empiecen los repartidores, el manager pide preparar los carritos de cada ruta. La petición aparece en la interfaz de los mozos con los paquetes que debe llevar cada carrito, cuántos son y cuáles son prioritarios.
-8. **Preparación.** El mozo coge los paquetes de la zona, los escanea y los asigna a un carrito con su QR.
+8. **Preparación.** El mozo coge los paquetes de la zona, los escanea para meterlos en el carrito y, al terminar, imprime y pega su QR. Los pasos están debajo.
 9. **Asignación.** El manager elige entre los carritos que existen en ese momento y asigna cada uno a un repartidor, por ejemplo el carrito X a David.
 10. **Recogida.** El repartidor escanea el QR de su carrito y todos sus paquetes pasan a «En reparto» con él. El mapa del apartado 8.1 se llena igual que si los hubiera escaneado uno a uno.
+
+**Preparar un carrito. Aprobado** (25-12-2026):
+
+1. En la lista de carritos, el mozo solo puede tocar las rutas nuevas. Las que ya están listas o las que prepara otra persona se ven, pero no se pueden tocar. El botón de abajo dice la ruta que ha elegido, por ejemplo «Preparar ruta 08100».
+2. Dentro tiene su propio botón para escanear los paquetes de esa ruta, que se van sumando hasta el total, por ejemplo 100. El botón Escanear de la barra es otro: solo sirve para consultar un paquete.
+3. Puede ver en una lista todos los paquetes que faltan.
+4. Otro botón termina el carrito, estén todos los paquetes o no. Si falta alguno, el manager recibe un mensaje y el carrito sigue con los que tiene, por ejemplo 99 de 100.
+5. Al terminar se genera el QR del carrito y se manda a la impresora para pegarlo. El repartidor lo escanea y recoge todos los paquetes que lleva.
+
+Si el mozo escanea un paquete de otra ruta, la app avisa y no lo añade al carrito, como con cualquier paquete que no toca (apartado 15).
 
 **Faltas al recoger el carrito. Aprobado** (21-12-2026), con supervisión del manager:
 
