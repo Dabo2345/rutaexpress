@@ -864,7 +864,21 @@ La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; n
 3. Si el cliente contesta, los intentos y los días vuelven a cero. Si luego falta al día acordado sin avisar, ese es el primer intento de la nueva cuenta.
 4. El día acordado puede ser como máximo 15 días después. Cada empresa ajusta ese máximo según lo que pueda guardar su nave.
 
-**Devoluciones al vendedor. Aprobado** (22-12-2026). Se agrupan en una caja o un palé con QR y el vendedor confirma que las ha recibido.
+**Devoluciones al vendedor. Aprobado** (22-12-2026). El vendedor confirma que las ha recibido. Las cajas y los palés llevan su QR.
+
+**Cómo prepara el mozo las devoluciones. Aprobado** (25-12-2026):
+
+1. Tiene un apartado para devolver paquetes, que puede preparar devoluciones para varios vendedores.
+2. Casi todos los paquetes van sueltos, pero también puede devolver dos o más juntos.
+3. Puede meter cualquier número de paquetes en una caja y poner las cajas en palés, o poner todos los paquetes en una sola caja grande encima de un palé. Qué formas se usan se acuerda con cada empresa cliente.
+
+**Propuesta** (25-12-2026):
+
+1. El mozo elige la forma en cada devolución: sueltos, en cajas, en cajas sobre un palé o en una caja grande sobre un palé.
+2. Escanea todos los paquetes y envía la devolución al manager.
+3. El manager la aprueba o pide que se revise.
+4. El mozo la entrega y el vendedor confirma en su portal que la ha recibido.
+5. El manager gestiona la lista de vendedores y acepta tanto las devoluciones como las entregas que llegan de ellos (apartado 4).
 
 ## 12. Idiomas
 
@@ -960,4 +974,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
