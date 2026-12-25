@@ -1007,6 +1007,16 @@ El cambio de horario de un PUDO no se notifica.
 
 **Entregas del vendedor. Aprobado** (25-12-2026). Tienen dos partes. El mozo del vendedor empaqueta el envío igual que en las devoluciones: paquetes en cajas con su QR y cajas en un palé con su QR (apartado 4). El mozo de la nave lo recibe con el QR del palé, que confirma todos sus paquetes; solo escanea las cajas si ese QR no se lee (apartado 6).
 
+**Menú del manager. Aprobado** (25-12-2026). Las opciones van agrupadas en temas que se despliegan. El tema de la página en la que está sale abierto, y cada tema muestra cuántos pendientes tiene aunque esté cerrado.
+
+| Tema | Opciones |
+| --- | --- |
+| Reparto | Planificación, Repartidores, Flota, Ubicaciones y rutas |
+| Paquetes | Paquetes, Envíos en camino, Incidencias y caducidad, Tickets de faltas, Traslados |
+| Personal | Equipo, Calendario |
+| Clientes | Comunicaciones |
+| Empresa | Estadísticas, Configuración, Naves |
+
 ## 16. Repositorio y decisiones pendientes
 
 El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
