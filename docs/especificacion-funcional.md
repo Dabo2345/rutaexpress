@@ -283,8 +283,8 @@ Reglas comunes:
 
 **Imprimir en la nave. Aprobado** (25-12-2026):
 
-1. Cada apartado imprime sus propias etiquetas al momento, sin pedir permiso, para que lo haga un solo mozo. Al preparar un carrito se imprime su QR, y en las devoluciones, el de cada caja y el del palé.
-2. En Recibir y en Traslados no se imprime nada. En la vuelta de reparto, de momento, tampoco; se verá más adelante si hace falta.
+1. Cada apartado imprime sus propias etiquetas al momento, sin pedir permiso, para que lo haga un solo mozo. Al preparar un carrito se imprime su QR, y en las devoluciones y los traslados, el de cada caja y el del palé.
+2. En Recibir no se imprime nada. En la vuelta de reparto, de momento, tampoco; se verá más adelante si hace falta.
 3. En Yo, el mozo elige qué impresora usa entre las de su empresa. Todo lo que imprime sale por esa.
 
 La primera versión solo trabaja con etiquetas y códigos de RutaExpress. Leer las etiquetas de operadores como Amazon, Inditex o AliExpress se estudiará cuando se sepa qué clientes usarán la aplicación. **Aprobado** (22-12-2026).
@@ -1002,6 +1002,8 @@ El cambio de horario de un PUDO no se notifica.
 **Propuesta:** «Carritos» ocupa en la pantalla de inicio el sitio que deja «Clasificar».
 
 **Traslados entre naves.** El mozo tiene un apartado para enviar paquetes a otra nave, parecido al de devoluciones. **Aprobado** (25-12-2026); los dos escaneos, de salida y de llegada, ya estaban en el apartado 3. **Propuesta:** el manager pide cada traslado. El mozo escanea al cargar y confirma la salida. En la otra nave se escanea al descargar, la app lo compara con lo que salió y, si falta algo, avisa al manager.
+
+**Empaquetar un traslado. Aprobado** (25-12-2026). El mozo empaqueta en el propio apartado de Traslados, con la misma herramienta que en las devoluciones (apartado 11): mete los paquetes en cajas, las apila en un palé e imprime el QR de cada caja y el del palé. Pueden salir palés, cajas o paquetes sueltos. En la otra nave se reciben como cualquier entrega: el QR del palé confirma todos sus paquetes, y las cajas solo se escanean si ese QR no se lee (apartado 6).
 
 **Entregas del vendedor. Aprobado** (25-12-2026). Tienen dos partes. El mozo del vendedor empaqueta el envío igual que en las devoluciones: paquetes en cajas con su QR y cajas en un palé con su QR (apartado 4). El mozo de la nave lo recibe con el QR del palé, que confirma todos sus paquetes; solo escanea las cajas si ese QR no se lee (apartado 6).
 
