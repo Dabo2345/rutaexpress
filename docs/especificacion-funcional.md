@@ -985,7 +985,7 @@ El cambio de horario de un PUDO no se notifica.
 
 **Traslados entre naves.** El mozo tiene un apartado para enviar paquetes a otra nave, parecido al de devoluciones. **Aprobado** (25-12-2026); los dos escaneos, de salida y de llegada, ya estaban en el apartado 3. **Propuesta:** el manager pide cada traslado. El mozo escanea al cargar y confirma la salida. En la otra nave se escanea al descargar, la app lo compara con lo que salió y, si falta algo, avisa al manager.
 
-**Entregas del vendedor.** El usuario ha pedido un apartado parecido al de devoluciones para el mozo que hace las entregas por parte del vendedor. **Decisión pendiente:** si se refiere al mozo del vendedor, que prepara lo que envía (apartado 4), o al mozo de la nave, que lo recibe (apartado 6).
+**Entregas del vendedor. Aprobado** (25-12-2026). Tienen dos partes. El mozo del vendedor empaqueta el envío igual que en las devoluciones: paquetes en cajas con su QR y cajas en un palé con su QR (apartado 4). El mozo de la nave lo recibe con el QR del palé, que confirma todos sus paquetes; solo escanea las cajas si ese QR no se lee (apartado 6).
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -997,4 +997,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11), y los detalles del mozo marcados igual o como «Decisión pendiente»: reimprimir etiquetas (apartado 5), y su pantalla de inicio, los traslados y las entregas del vendedor (apartado 15). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11), y los detalles del mozo marcados igual: reimprimir etiquetas (apartado 5), y su pantalla de inicio y los traslados (apartado 15). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
