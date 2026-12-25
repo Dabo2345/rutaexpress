@@ -277,7 +277,7 @@ Reglas comunes:
 
 1. Cada paquete tiene un código RutaExpress único dentro de su empresa, que no cambia nunca. Es lo que lleva su QR. Al escanearlo, la app muestra los datos del destinatario y todas las características del paquete. **Aprobado** (22-12-2026).
 2. La etiqueta RutaExpress lleva, de arriba abajo: un QR grande; el código postal en grande con la población y la provincia al lado (por ejemplo, 08130, Santa Perpètua de Mogoda, Barcelona); el nombre y la dirección del destinatario; y abajo a la izquierda el mismo QR en pequeño, con el código del paquete escrito al lado. El QR se repite en varias posiciones y tamaños estándar, para que siempre se pueda leer alguno. No lleva teléfono, DNI ni ningún otro dato personal. Aprobado el 22-12-2026.
-3. Si una etiqueta llega dañada o ilegible, el personal de nave reimprime la misma etiqueta buscando el paquete por la referencia del vendedor. Es una excepción, no un modo de trabajo.
+3. Si una etiqueta llega dañada o ilegible, se vuelve a imprimir la misma. El manager decide qué etiquetas se imprimen y se las manda al mozo, que las imprime desde «Etiquetado». Es una excepción, no un modo de trabajo. **Aprobado** (25-12-2026). **Propuesta:** si el mozo encuentra una etiqueta que no se lee, busca el paquete por la referencia del vendedor y pide al manager que autorice la reimpresión.
 
 La primera versión solo trabaja con etiquetas y códigos de RutaExpress. Leer las etiquetas de operadores como Amazon, Inditex o AliExpress se estudiará cuando se sepa qué clientes usarán la aplicación. **Aprobado** (22-12-2026).
 
@@ -593,6 +593,13 @@ Esta parte se podrá ampliar más adelante.
 1. Al volver, el dispatcher escanea todos los paquetes que trae el repartidor. Cada paquete escaneado deja de estar a su cargo y vuelve a constar en la nave.
 2. La jornada queda cerrada cuando no le queda ninguno por entregar ni con fallo.
 3. Si falta alguno, la app dice cuál. Por ejemplo, si salió con 100, le sobraron 23 y devuelve 22, hay un paquete perdido y el manager lo ve.
+
+**Qué ve el mozo en la vuelta de reparto. Aprobado** (25-12-2026):
+
+1. Escanea todos los paquetes que trae el repartidor y la app compara los que llevaba, los que ha entregado y los que faltan.
+2. Si falta alguno, el mozo lo marca como fallo. El manager recibe el aviso y tiene un menú con este tipo de fallos.
+3. La app dice qué fallo ha tenido cada paquete. Si es una dirección incorrecta o un paquete dañado, el mozo lo separa de los demás.
+4. La app dice también la antigüedad del paquete, para saber si se prepara para salir mañana o se guarda.
 
 **Recogidos para devolver. Aprobado** (23-12-2026). Es un quinto contador, solo para quien recoge los paquetes de un compañero con avería para llevarlos a la nave. Cuando el mozo los escanea al llegar, junto con los fallos, los dos contadores quedan a cero. Hasta entonces la jornada no se cierra.
 
@@ -968,6 +975,18 @@ El cambio de horario de un PUDO no se notifica.
 
 **Cambios con la ruta empezada. Aprobado** (24-12-2026). Si un cliente pide la entrega para otro día, el paquete sale de la ruta de hoy, la ruta se recalcula y el repartidor recibe una notificación. El manager no puede añadir paquetes a un repartidor que ya está en ruta, porque no se los puede dar en mano. Para más adelante, sin aprobar: que el manager pueda pedirle que vuelva a la nave a recoger otros, justo antes o poco después de salir.
 
+**Menú y barra del mozo. Aprobado** (25-12-2026):
+
+1. La barra de abajo lleva solo Menú, Escanear y Yo. Menú abre la pantalla de inicio, con las seis cosas que puede hacer.
+2. No hay un apartado «Clasificar», porque hacía lo mismo que Escanear. Al escanear un paquete sale su información, con la ubicación donde está o donde hay que dejarlo.
+3. «Buscar» pasa a llamarse «Etiquetado» (apartado 5).
+
+**Propuesta:** «Carritos» ocupa en la pantalla de inicio el sitio que deja «Clasificar».
+
+**Traslados entre naves.** El mozo tiene un apartado para enviar paquetes a otra nave, parecido al de devoluciones. **Aprobado** (25-12-2026); los dos escaneos, de salida y de llegada, ya estaban en el apartado 3. **Propuesta:** el manager pide cada traslado. El mozo escanea al cargar y confirma la salida. En la otra nave se escanea al descargar, la app lo compara con lo que salió y, si falta algo, avisa al manager.
+
+**Entregas del vendedor.** El usuario ha pedido un apartado parecido al de devoluciones para el mozo que hace las entregas por parte del vendedor. **Decisión pendiente:** si se refiere al mozo del vendedor, que prepara lo que envía (apartado 4), o al mozo de la nave, que lo recibe (apartado 6).
+
 ## 16. Repositorio y decisiones pendientes
 
 El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
@@ -978,4 +997,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11), y los detalles del mozo marcados igual o como «Decisión pendiente»: reimprimir etiquetas (apartado 5), y su pantalla de inicio, los traslados y las entregas del vendedor (apartado 15). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
