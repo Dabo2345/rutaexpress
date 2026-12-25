@@ -140,6 +140,8 @@ Mozos y repartidores también entran con correo electrónico y contraseña, como
 
 **Pantalla al entrar. Aprobado** (25-12-2026). Manager, mozo y repartidor usan la misma pantalla de inicio de sesión, y la app abre la parte de cada uno según el rol de su cuenta. Al mozo le sale una pantalla para elegir qué acción va a hacer.
 
+**Un «Yo» para cada rol. Aprobado** (25-12-2026). Aunque se parezcan, el apartado Yo de cada uno de los tres roles es distinto y tiene sus propios permisos. Por ejemplo, el repartidor no ve las impresoras. Cada persona ve ahí su propio horario.
+
 Los autónomos trabajan desde la nave de la empresa que los contrata y usan la misma app que un repartidor asalariado. **Aprobado** (17-12-2026).
 
 ## 3. Organización: empresas cliente y naves
@@ -277,7 +279,13 @@ Reglas comunes:
 
 1. Cada paquete tiene un código RutaExpress único dentro de su empresa, que no cambia nunca. Es lo que lleva su QR. Al escanearlo, la app muestra los datos del destinatario y todas las características del paquete. **Aprobado** (22-12-2026).
 2. La etiqueta RutaExpress lleva, de arriba abajo: un QR grande; el código postal en grande con la población y la provincia al lado (por ejemplo, 08130, Santa Perpètua de Mogoda, Barcelona); el nombre y la dirección del destinatario; y abajo a la izquierda el mismo QR en pequeño, con el código del paquete escrito al lado. El QR se repite en varias posiciones y tamaños estándar, para que siempre se pueda leer alguno. No lleva teléfono, DNI ni ningún otro dato personal. Aprobado el 22-12-2026.
-3. Si una etiqueta llega dañada o ilegible, se vuelve a imprimir la misma. El manager decide qué etiquetas se imprimen y se las manda al mozo, que las imprime desde «Etiquetado». Es una excepción, no un modo de trabajo. **Aprobado** (25-12-2026). **Propuesta:** si el mozo encuentra una etiqueta que no se lee, busca el paquete por la referencia del vendedor y pide al manager que autorice la reimpresión.
+3. «Etiquetado» sirve solo para imprimir etiquetas: las que manda el manager o la de un paquete suelto que la tiene rota o ilegible. En ese caso, el mozo busca el paquete por la referencia del vendedor y vuelve a imprimir la misma etiqueta. Es una excepción, no un modo de trabajo. **Aprobado** (25-12-2026).
+
+**Imprimir en la nave. Aprobado** (25-12-2026):
+
+1. Cada apartado imprime sus propias etiquetas al momento, sin pedir permiso, para que lo haga un solo mozo. Al preparar un carrito se imprime su QR, y en las devoluciones, el de cada caja y el del palé.
+2. En Recibir y en Traslados no se imprime nada. En la vuelta de reparto, de momento, tampoco; se verá más adelante si hace falta.
+3. En Yo, el mozo elige qué impresora usa entre las de su empresa. Todo lo que imprime sale por esa.
 
 La primera versión solo trabaja con etiquetas y códigos de RutaExpress. Leer las etiquetas de operadores como Amazon, Inditex o AliExpress se estudiará cuando se sepa qué clientes usarán la aplicación. **Aprobado** (22-12-2026).
 
@@ -1007,4 +1015,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11), y los detalles del mozo marcados igual: reimprimir etiquetas (apartado 5), y su pantalla de inicio y los traslados (apartado 15). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11), y la pantalla de inicio del mozo y los traslados, marcados igual (apartado 15). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
