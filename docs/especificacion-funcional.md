@@ -901,11 +901,11 @@ La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; n
 
 **Quién lleva la devolución. Aprobado** (25-12-2026). Depende del vendedor: unos la recogen en la nave y a otros se la transporta la empresa de reparto. El manager indica el modo de cada vendedor.
 
-**Propuesta** (25-12-2026):
+**Pasos de una devolución. Aprobado** (25-12-2026). El mozo lo empaqueta todo desde su pantalla, sin que intervengan otros roles:
 
 1. El mozo elige la forma en cada devolución: sueltos, en cajas, en cajas sobre un palé o en una caja grande sobre un palé.
 2. Escanea todos los paquetes y envía la devolución al manager.
-3. El manager la aprueba o pide que se revise.
+3. El manager la aprueba antes de que salga, o pide que se revise.
 4. El mozo la entrega al vendedor o la carga en el camión, según el modo de ese vendedor, y el vendedor confirma en su portal que la ha recibido.
 5. El manager gestiona la lista de vendedores y acepta tanto las devoluciones como las entregas que llegan de ellos (apartado 4).
 
@@ -999,9 +999,9 @@ El cambio de horario de un PUDO no se notifica.
 2. No hay un apartado «Clasificar», porque hacía lo mismo que Escanear. Al escanear un paquete sale su información, con la ubicación donde está o donde hay que dejarlo.
 3. «Buscar» pasa a llamarse «Etiquetado» (apartado 5).
 
-**Propuesta:** «Carritos» ocupa en la pantalla de inicio el sitio que deja «Clasificar».
+«Carritos» ocupa en la pantalla de inicio el sitio que deja «Clasificar». **Aprobado** (25-12-2026).
 
-**Traslados entre naves.** El mozo tiene un apartado para enviar paquetes a otra nave, parecido al de devoluciones. **Aprobado** (25-12-2026); los dos escaneos, de salida y de llegada, ya estaban en el apartado 3. **Propuesta:** el manager pide cada traslado. El mozo escanea al cargar y confirma la salida. En la otra nave se escanea al descargar, la app lo compara con lo que salió y, si falta algo, avisa al manager.
+**Traslados entre naves. Aprobado** (25-12-2026). El mozo tiene un apartado para enviar paquetes a otra nave, parecido al de devoluciones. El manager pide cada traslado. El mozo escanea al cargar y confirma la salida, y en la otra nave se escanea al descargar (apartado 3). Si falta algo, se registra como en cualquier entrega (apartado 6).
 
 **Empaquetar un traslado. Aprobado** (25-12-2026). El mozo empaqueta en el propio apartado de Traslados, con la misma herramienta que en las devoluciones (apartado 11): mete los paquetes en cajas, las apila en un palé e imprime el QR de cada caja y el del palé. Pueden salir palés, cajas o paquetes sueltos. En la otra nave se reciben como cualquier entrega: el QR del palé confirma todos sus paquetes, y las cajas solo se escanean si ese QR no se lee (apartado 6).
 
@@ -1017,4 +1017,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 y del 24-12-2026 también están aprobados. Del 25-12-2026 queda por aprobar el proceso de las devoluciones a vendedores, marcado como «Propuesta» (apartado 11), y la pantalla de inicio del mozo y los traslados, marcados igual (apartado 15). Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026, del 24-12-2026 y del 25-12-2026 también están aprobados. Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
