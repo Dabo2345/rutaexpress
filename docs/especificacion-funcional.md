@@ -1035,7 +1035,7 @@ El cambio de horario de un PUDO no se notifica.
 | Tema | Opciones |
 | --- | --- |
 | Reparto | Planificación, Repartidores, Flota, Ubicaciones y rutas |
-| Paquetes | Paquetes, Envíos en camino, Incidencias y caducidad, Tickets de faltas, Traslados |
+| Paquetes | Paquetes, Entradas y salidas, Incidencias y caducidad, Tickets de faltas |
 | Personal | Equipo, Calendario |
 | Clientes | Comunicaciones |
 | Empresa | Estadísticas, Configuración, Naves |
@@ -1054,6 +1054,19 @@ El cambio de horario de un PUDO no se notifica.
 4. **Datos e historial.** Después van los datos del paquete y su historial, que se despliega.
 5. **Acciones.** Marcar o quitar la prioridad (apartado 4), corregir una entrega marcada por error (apartado 7) y corregir una dirección incorrecta (apartado 11).
 
+**Página «Entradas y salidas» del manager. Aprobado** (26-12-2026). Junta en una sola página los envíos en camino (apartado 4), las devoluciones a vendedores (apartado 11) y los traslados entre naves. Tiene tres pestañas: Llegadas, Salidas y Entre naves. Se puede consultar el historial de todo lo recibido y lo enviado, con el número de paquetes y las horas.
+
+**Propuesta** para esa página, pendiente de que la revises en el prototipo:
+
+1. **Buscador y filtros.** Se busca por número, vendedor, conductor, matrícula o albarán. Los filtros son Pendientes, Historial y Con diferencias.
+2. **Cada movimiento.** Muestra lo previsto y lo real, el contenido, los paquetes enviados y recibidos, y las diferencias.
+3. **Acciones.** El manager aprueba las devoluciones en Salidas y pide los traslados en Entre naves.
+4. **Albarán digital.** Se hace en cada llegada y cada salida. El conductor y el mozo firman en el móvil del mozo y queda un PDF con las diferencias.
+5. **Datos del conductor.** Nombre, empresa y matrícula, sin DNI.
+6. **DeCA.** La app no lo genera, solo guarda su número.
+
+**Qué es el DeCA (consultado el 26-12-2026).** Es el documento de control electrónico del transporte de mercancías por carretera, obligatorio desde el 5-10-2026 ([Interempresas](https://www.interempresas.net/Camiones-transporte-carretera/665200-Entra-en-vigor-el-DeCA-para-el-transporte-por-carretera.html)). Lo acuerdan quien contrata el transporte y quien lo hace. No lo necesitan los vehículos de menos de 2 toneladas de masa máxima autorizada ni el reparto de pocos bultos que maneja una sola persona ([trans.info](https://trans.info/es/deca-transportes-aclara-que-operaciones-estan-exentas-y-quien-debe-emitirlo-519791)). **Decisión pendiente:** un especialista tiene que confirmar si le toca hacerlo a la empresa de reparto cuando ella misma lleva una devolución o un traslado.
+
 ## 16. Repositorio y decisiones pendientes
 
 El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
@@ -1068,6 +1081,6 @@ Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apa
 
 **Cobro contra reembolso. Aprobado** (26-12-2026): queda fuera de la primera versión.
 
-No queda nada por decidir de lo revisado hasta ahora. Faltan por revisar las demás pantallas del manager y las del vendedor y el PUDO.
+Queda por decidir el detalle de la página «Entradas y salidas»: el albarán con firma, los datos del conductor y el DeCA (apartado 15). Faltan por revisar las demás pantallas del manager y las del vendedor y el PUDO.
 
 Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
