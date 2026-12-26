@@ -1040,6 +1040,18 @@ El cambio de horario de un PUDO no se notifica.
 | Clientes | Comunicaciones |
 | Empresa | Estadísticas, Configuración, Naves |
 
+**Página «Paquetes» del manager. Aprobado** (26-12-2026). Sirve para buscar un paquete concreto y ver su información, sobre todo dónde está guardado.
+
+**Propuesta** para esa página, pendiente de que la revises en el prototipo:
+
+1. **Buscador.** Uno grande, por código, referencia del pedido, destinatario, dirección o código postal. También funciona con un lector de códigos.
+2. **Filtros con contador.** Todos, En la nave, En reparto, Incidencias, Dirección incorrecta, No localizados y Prioritarios.
+3. **Dónde está.** Sale en grande, arriba de la ficha: la zona de la nave con su ruta, el repartidor y el carrito con su parada, la zona de incidencias o de direcciones incorrectas, el PUDO con los días que le quedan, las devoluciones o el traslado. Si no se sabe, muestra el último sitio donde se vio y su ticket.
+4. **Plano de la nave.** Debajo sale un plano con la zona del paquete marcada.
+5. **Datos e historial.** Después van los datos del paquete y su historial, que se despliega.
+6. **Acciones.** Marcar o quitar la prioridad (apartado 4), corregir una entrega marcada por error (apartado 7) y corregir una dirección incorrecta (apartado 11).
+7. **Paquete no localizado.** Si alguien lo escanea, al manager le llega un aviso. Resolvería lo pendiente del apartado 8.8.
+
 ## 16. Repositorio y decisiones pendientes
 
 El repositorio se vació el 21-12-2026: solo queda la versión nueva, con este documento en docs/especificacion-funcional.md y un README que lo resume. Las issues antiguas están cerradas. No hay nada más que hacer con el repositorio antiguo.
@@ -1056,6 +1068,6 @@ Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apa
 
 Queda por decidir:
 
-- Al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+- La propuesta de la página «Paquetes» del manager (apartado 15), que incluye el plano de la nave y el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
 
 Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
