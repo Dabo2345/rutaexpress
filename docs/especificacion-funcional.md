@@ -1046,7 +1046,7 @@ El cambio de horario de un PUDO no se notifica.
 
 **Paquete no localizado que aparece. Aprobado** (26-12-2026). Cuando alguien escanea en la nave un paquete no localizado, el manager recibe un aviso al momento y el paquete pasa a «En la nave» con su zona.
 
-**Propuesta** para esa página, pendiente de que la revises en el prototipo:
+**Qué lleva la página. Aprobado** (26-12-2026). En el prototipo se llama «Buscar un paquete».
 
 1. **Buscador.** Uno grande, por código, referencia del pedido, destinatario, dirección o código postal. También funciona con un lector de códigos.
 2. **Filtros con contador.** Todos, En la nave, En reparto, Incidencias, Dirección incorrecta, No localizados y Prioritarios.
@@ -1068,8 +1068,6 @@ Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apa
 
 **Cobro contra reembolso. Aprobado** (26-12-2026): queda fuera de la primera versión.
 
-Queda por decidir:
-
-- La propuesta de la página «Paquetes» del manager (apartado 15).
+No queda nada por decidir de lo revisado hasta ahora. Faltan por revisar las demás pantallas del manager y las del vendedor y el PUDO.
 
 Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
