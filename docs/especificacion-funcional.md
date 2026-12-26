@@ -642,7 +642,7 @@ La próxima jornada es el siguiente día que el repartidor tiene marcado como la
 - **Aparece en la nave.** Se escanea y queda en la nave. No cuenta como fallo del repartidor.
 - **No aparece.** El manager lo marca como perdido y queda registrado a nombre del repartidor. Lo que pase después, como un posible coste, lo decide cada empresa.
 
-**Para concretar al revisar la parte del manager.** Si a un repartidor se le cae un paquete de camino a la furgoneta y alguien de la nave lo encuentra y lo escanea, el manager tiene que recibir un aviso de que está en la nave y no perdido, y poder encontrarlo con facilidad.
+**Aviso al manager. Aprobado** (26-12-2026). Si a un repartidor se le cae un paquete de camino a la furgoneta y alguien de la nave lo encuentra y lo escanea, el manager recibe un aviso al momento de que está en la nave y no perdido, con la zona donde está (apartado 15).
 
 ### 8.9 Orden de la furgoneta
 
@@ -1042,15 +1042,17 @@ El cambio de horario de un PUDO no se notifica.
 
 **Página «Paquetes» del manager. Aprobado** (26-12-2026). Sirve para buscar un paquete concreto y ver su información, sobre todo dónde está guardado.
 
+**Plano de la nave. Aprobado** (26-12-2026). La primera versión muestra solo la zona escrita en grande, por ejemplo «Zona A2». El plano de la nave queda para una versión posterior.
+
+**Paquete no localizado que aparece. Aprobado** (26-12-2026). Cuando alguien escanea en la nave un paquete no localizado, el manager recibe un aviso al momento y el paquete pasa a «En la nave» con su zona.
+
 **Propuesta** para esa página, pendiente de que la revises en el prototipo:
 
 1. **Buscador.** Uno grande, por código, referencia del pedido, destinatario, dirección o código postal. También funciona con un lector de códigos.
 2. **Filtros con contador.** Todos, En la nave, En reparto, Incidencias, Dirección incorrecta, No localizados y Prioritarios.
 3. **Dónde está.** Sale en grande, arriba de la ficha: la zona de la nave con su ruta, el repartidor y el carrito con su parada, la zona de incidencias o de direcciones incorrectas, el PUDO con los días que le quedan, las devoluciones o el traslado. Si no se sabe, muestra el último sitio donde se vio y su ticket.
-4. **Plano de la nave.** Debajo sale un plano con la zona del paquete marcada.
-5. **Datos e historial.** Después van los datos del paquete y su historial, que se despliega.
-6. **Acciones.** Marcar o quitar la prioridad (apartado 4), corregir una entrega marcada por error (apartado 7) y corregir una dirección incorrecta (apartado 11).
-7. **Paquete no localizado.** Si alguien lo escanea, al manager le llega un aviso. Resolvería lo pendiente del apartado 8.8.
+4. **Datos e historial.** Después van los datos del paquete y su historial, que se despliega.
+5. **Acciones.** Marcar o quitar la prioridad (apartado 4), corregir una entrega marcada por error (apartado 7) y corregir una dirección incorrecta (apartado 11).
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -1068,6 +1070,6 @@ Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apa
 
 Queda por decidir:
 
-- La propuesta de la página «Paquetes» del manager (apartado 15), que incluye el plano de la nave y el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+- La propuesta de la página «Paquetes» del manager (apartado 15).
 
 Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
