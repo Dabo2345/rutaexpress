@@ -358,7 +358,7 @@ Un paquete que no se entrega vuelve a la nave para otro intento; cuando agota el
 | Incidencia | Registro del motivo de no entrega | Repartidor o nave |
 | Caducado | Fin del plazo sin respuesta del cliente (apartado 11) | Sistema |
 | Devuelto al vendedor | Escaneo de entrega al vendedor | Personal de nave o repartidor |
-| Retenido por dirección | Dirección incorrecta, hasta que el vendedor la corrige (apartado 11) | Repartidor o nave |
+| Retenido por dirección | Dirección incorrecta, hasta que la corrigen el vendedor o el manager (apartado 11) | Repartidor o nave |
 
 La prioridad no es un estado: es una marca del paquete que se ve en todos ellos.
 
@@ -428,6 +428,10 @@ En los dos sitios hay tres botones: «Entregar», «Fallo» y «Hablar con el cl
 **Entrega marcada por error. Aprobado** (22-12-2026). Solo el manager puede corregirla, después de aclarar por qué ha pasado. El motivo queda registrado. El repartidor no puede cambiar un paquete ya entregado.
 
 La entrega en un PUDO tiene sus propios pasos (apartado 14).
+
+**DNI en la entrega en mano. Aprobado** (26-12-2026). Se pide siempre, al destinatario y al conviviente, para poder identificar a quien recibió el paquete si hay un problema, por ejemplo para denunciar un robo. Hay que revisar la legislación para tratar ese dato de la forma más segura posible.
+
+**Lo que dice la AEPD (consultado el 26-12-2026).** Multó con 100.000 euros a Orange porque el transportista fotografiaba el DNI al entregar ([finReg360](https://finreg360.com/alerta/la-aepd-sanciona-por-fotografiar-el-dni-en-la-entrega-de-paquetes/)). En un informe sobre mensajería considera excesiva, en principio, la copia del DNI, y recomienda no usarlo si hay otra forma menos invasiva de identificar ([AEPD, informe 48/2023](https://www.aepd.es/documento/2023-0048.pdf)). **Propuesta:** la app nunca hace ni guarda fotos del DNI, solo se escribe el número. **Decisión pendiente:** un especialista en protección de datos tiene que confirmar si se puede pedir el número en todas las entregas en mano.
 
 Aviso para la arquitectura: guardar números de DNI es un dato personal protegido por la normativa de protección de datos. En esa fase habrá que decidir cuánto tiempo se guarda y quién puede verlo.
 
@@ -627,7 +631,7 @@ Esta parte se podrá ampliar más adelante.
 2. El mozo escanea los paquetes. Cada uno deja de estar a cargo del repartidor y pasa a la nave.
 3. El repartidor confirma que los ha dejado todos. Si lo escaneado coincide con lo que tenía que devolver, la jornada se cierra y sale un mensaje que dice que ha entregado todos los paquetes y cuándo es su próxima jornada.
 4. La pantalla se queda así hasta que vuelve a la nave y le asignan otro carrito.
-5. Si falta algún paquete, el manager recibe un aviso al momento. El repartidor no puede empezar otra jornada hasta que el manager lo resuelva.
+5. Si falta algún paquete, el manager recibe un aviso al momento. El repartidor puede trabajar al día siguiente aunque no esté resuelto, pero el aviso sigue abierto y el manager tiene que resolverlo igualmente. **Aprobado** (26-12-2026); antes no podía empezar otra jornada.
 
 La próxima jornada es el siguiente día que el repartidor tiene marcado como laborable en su calendario (apartado 8.6). **Aprobado** (24-12-2026).
 
@@ -813,6 +817,10 @@ La dirección lo ve en un apartado grande, «Comunicaciones», con cuatro partes
 3. **Confirmaciones de recepción**, con sus objeciones.
 4. **Reclamaciones.**
 
+**Tickets de clientes. Aprobado** (26-12-2026). Los clientes pueden mandar correos o mensajes, que llegan al manager en un apartado de tickets. El manager los resuelve hablando con el cliente. Más adelante se valorará un rol de administrador; de momento todo lo lleva el manager.
+
+**Propuesta:** los tickets van dentro de «Comunicaciones» y reúnen las consultas a la empresa, las reclamaciones y las devoluciones que pide el cliente. Cada uno está abierto o resuelto, y al cerrarlo el manager escribe cómo se ha resuelto.
+
 Vendedor: en su portal ve el estado de todos sus envíos y las incidencias, con el mismo historial que el destinatario.
 
 ## 11. Caducidad, incidencias y devoluciones
@@ -843,7 +851,7 @@ Menú de configuración del manager: plazos de caducidad, reglas de prioridad (a
 
 ### Incidencias
 
-Tipos de incidencia que registra el repartidor o la nave: destinatario ausente, dirección incorrecta o incompleta, rechazado por el destinatario, paquete dañado, falta en palé, PUDO cerrado o lleno, paquete demasiado grande para el PUDO, falta de tiempo y avería de la furgoneta.
+Tipos de incidencia que registra el repartidor o la nave: destinatario ausente, dirección incorrecta o incompleta, rechazado por el destinatario, paquete dañado, falta en palé, PUDO cerrado o lleno, paquete demasiado grande para el PUDO, falta de tiempo, avería de la furgoneta, accidente y robo.
 
 Reglas:
 
@@ -851,6 +859,8 @@ Reglas:
 2. Un paquete con incidencia vuelve a la nave y queda listo para otro intento, salvo que haya agotado los intentos.
 3. Al caducar, el paquete pasa a «Pendiente de devolución» y se avisa al vendedor y al destinatario.
 4. El vendedor ve el motivo de cada incidencia en su portal.
+
+**Accidente y robo. Aprobado** (26-12-2026). Son dos incidencias aparte de la avería. En las dos, el repartidor contacta directamente con el manager para resolverlo. **Propuesta:** al marcarlas, el manager recibe un aviso al momento y al repartidor le sale un botón para llamarle; en un accidente puede traspasar sus paquetes como en una avería (apartado 8.7), y en un robo marca qué paquetes le faltan.
 
 **Qué pide cada fallo al repartidor. Aprobado** (23-12-2026). Sin el dato obligatorio no se puede guardar la incidencia.
 
@@ -864,7 +874,16 @@ Reglas:
 
 La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; no obliga. Se puede guardar sin haber contactado. **Aprobado** (23-12-2026).
 
-**Dirección incorrecta. Aprobado** (22-12-2026). El paquete se guarda en un sitio aparte de la nave y no vuelve a salir hasta que el vendedor corrige la dirección o da instrucciones para entregarlo. Vale igual para los que llegan del vendedor con la dirección mal.
+**Dirección incorrecta. Aprobado** (22-12-2026). El paquete se guarda en un sitio aparte de la nave y no vuelve a salir hasta que se corrige la dirección. La corrige el vendedor, que también puede dar instrucciones para entregarlo, o el manager cuando habla con el cliente. Vale igual para los que llegan del vendedor con la dirección mal.
+
+**Corregir la dirección en la nave. Aprobado** (26-12-2026):
+
+1. La nave tiene una zona para los paquetes con la dirección incorrecta.
+2. Cuando el manager habla con el cliente, lo llame uno o el otro, escribe en la app la dirección nueva.
+3. Al paquete se le pone una etiqueta nueva, con su QR y la dirección nueva.
+4. Se clasifica en la ruta que le toca: la misma de antes o, si la dirección es de otra zona, la nueva.
+
+**Propuesta:** el código del paquete sigue siendo el mismo en la etiqueta nueva, para no perder su historial (apartado 5), y la dirección anterior queda guardada. **Decisión pendiente:** qué pasa si el cliente cambia la dirección cuando el paquete ya va en la furgoneta. Se propone que ese día no se entregue, vuelva a la nave y siga estos mismos pasos.
 
 **Intentos fallidos. Aprobado** (22-12-2026):
 
@@ -1027,4 +1046,4 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026, del 24-12-2026 y del 25-12-2026 también están aprobados. Queda por concretar, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026, del 24-12-2026 y del 25-12-2026 también están aprobados. Del 26-12-2026 está aprobado lo que se marca así en cada apartado. Queda por decidir: si habrá cobro contra reembolso (se propone dejarlo fuera de la primera versión), el DNI en las entregas en mano según la normativa (apartado 7), el cambio de dirección con el paquete ya en la furgoneta (apartado 11), los detalles propuestos de accidente y robo (apartado 11) y de los tickets de clientes (apartado 10), y, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
