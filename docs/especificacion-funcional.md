@@ -431,7 +431,9 @@ La entrega en un PUDO tiene sus propios pasos (apartado 14).
 
 **DNI en la entrega en mano. Aprobado** (26-12-2026). Se pide siempre, al destinatario y al conviviente, para poder identificar a quien recibió el paquete si hay un problema, por ejemplo para denunciar un robo. Hay que revisar la legislación para tratar ese dato de la forma más segura posible.
 
-**Lo que dice la AEPD (consultado el 26-12-2026).** Multó con 100.000 euros a Orange porque el transportista fotografiaba el DNI al entregar ([finReg360](https://finreg360.com/alerta/la-aepd-sanciona-por-fotografiar-el-dni-en-la-entrega-de-paquetes/)). En un informe sobre mensajería considera excesiva, en principio, la copia del DNI, y recomienda no usarlo si hay otra forma menos invasiva de identificar ([AEPD, informe 48/2023](https://www.aepd.es/documento/2023-0048.pdf)). **Propuesta:** la app nunca hace ni guarda fotos del DNI, solo se escribe el número. **Decisión pendiente:** un especialista en protección de datos tiene que confirmar si se puede pedir el número en todas las entregas en mano.
+**Sin fotos del DNI. Aprobado** (26-12-2026). La app nunca hace ni guarda fotos del DNI de nadie. Solo se escribe el número, para poder identificar a la persona si hay algún fallo.
+
+**Lo que dice la AEPD (consultado el 26-12-2026).** Multó con 100.000 euros a Orange porque el transportista fotografiaba el DNI al entregar ([finReg360](https://finreg360.com/alerta/la-aepd-sanciona-por-fotografiar-el-dni-en-la-entrega-de-paquetes/)). En un informe sobre mensajería considera excesiva, en principio, la copia del DNI, y recomienda no usarlo si hay otra forma menos invasiva de identificar ([AEPD, informe 48/2023](https://www.aepd.es/documento/2023-0048.pdf)). Antes de programar, un especialista en protección de datos tiene que confirmar si se puede pedir el número en todas las entregas en mano.
 
 Aviso para la arquitectura: guardar números de DNI es un dato personal protegido por la normativa de protección de datos. En esa fase habrá que decidir cuánto tiempo se guarda y quién puede verlo.
 
@@ -819,7 +821,7 @@ La dirección lo ve en un apartado grande, «Comunicaciones», con cuatro partes
 
 **Tickets de clientes. Aprobado** (26-12-2026). Los clientes pueden mandar correos o mensajes, que llegan al manager en un apartado de tickets. El manager los resuelve hablando con el cliente. Más adelante se valorará un rol de administrador; de momento todo lo lleva el manager.
 
-**Propuesta:** los tickets van dentro de «Comunicaciones» y reúnen las consultas a la empresa, las reclamaciones y las devoluciones que pide el cliente. Cada uno está abierto o resuelto, y al cerrarlo el manager escribe cómo se ha resuelto.
+Los tickets van dentro de «Comunicaciones» y reúnen las consultas a la empresa, las reclamaciones y las devoluciones que pide el cliente. Cada uno está abierto o resuelto, y al cerrarlo el manager escribe cómo se ha resuelto. **Aprobado** (26-12-2026).
 
 Vendedor: en su portal ve el estado de todos sus envíos y las incidencias, con el mismo historial que el destinatario.
 
@@ -860,7 +862,7 @@ Reglas:
 3. Al caducar, el paquete pasa a «Pendiente de devolución» y se avisa al vendedor y al destinatario.
 4. El vendedor ve el motivo de cada incidencia en su portal.
 
-**Accidente y robo. Aprobado** (26-12-2026). Son dos incidencias aparte de la avería. En las dos, el repartidor contacta directamente con el manager para resolverlo. **Propuesta:** al marcarlas, el manager recibe un aviso al momento y al repartidor le sale un botón para llamarle; en un accidente puede traspasar sus paquetes como en una avería (apartado 8.7), y en un robo marca qué paquetes le faltan.
+**Accidente y robo. Aprobado** (26-12-2026). Son dos incidencias aparte de la avería. En las dos, el manager recibe un aviso al momento y al repartidor le sale un botón para llamarle y resolverlo. En un accidente puede traspasar sus paquetes a un compañero, como en una avería (apartado 8.7), y en un robo marca qué paquetes le faltan. **Propuesta:** la pantalla dice «si hay heridos, llama primero al 112».
 
 **Qué pide cada fallo al repartidor. Aprobado** (23-12-2026). Sin el dato obligatorio no se puede guardar la incidencia.
 
@@ -883,7 +885,9 @@ La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; n
 3. Al paquete se le pone una etiqueta nueva, con su QR y la dirección nueva.
 4. Se clasifica en la ruta que le toca: la misma de antes o, si la dirección es de otra zona, la nueva.
 
-**Propuesta:** el código del paquete sigue siendo el mismo en la etiqueta nueva, para no perder su historial (apartado 5), y la dirección anterior queda guardada. **Decisión pendiente:** qué pasa si el cliente cambia la dirección cuando el paquete ya va en la furgoneta. Se propone que ese día no se entregue, vuelva a la nave y siga estos mismos pasos.
+El código del paquete no cambia con la etiqueta nueva, para no perder su historial (apartado 5). Lo que cambia es la dirección. **Aprobado** (26-12-2026).
+
+**Decisión pendiente:** qué pasa si el cliente cambia la dirección cuando el paquete ya va en la furgoneta. Se propone que ese día no se entregue, vuelva a la nave y siga estos mismos pasos.
 
 **Intentos fallidos. Aprobado** (22-12-2026):
 
@@ -1046,4 +1050,14 @@ Quedan para la Etapa de arquitectura: probar juntas las piezas del navegador pro
 
 ### Decisiones pendientes de la revisión del 22-12-2026
 
-Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026, del 24-12-2026 y del 25-12-2026 también están aprobados. Del 26-12-2026 está aprobado lo que se marca así en cada apartado. Queda por decidir: si habrá cobro contra reembolso (se propone dejarlo fuera de la primera versión), el DNI en las entregas en mano según la normativa (apartado 7), el cambio de dirección con el paquete ya en la furgoneta (apartado 11), los detalles propuestos de accidente y robo (apartado 11) y de los tickets de clientes (apartado 10), y, al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apartado. Los cambios del 23-12-2026 al 26-12-2026 también están aprobados, salvo lo que se marca como propuesta o decisión pendiente.
+
+**Cobro contra reembolso. Aprobado** (26-12-2026): queda fuera de la primera versión.
+
+Queda por decidir:
+
+- El cambio de dirección con el paquete ya en la furgoneta (apartado 11).
+- La frase del 112 en la pantalla de accidente y robo (apartado 11).
+- Al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+
+Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
