@@ -642,7 +642,7 @@ La próxima jornada es el siguiente día que el repartidor tiene marcado como la
 - **Aparece en la nave.** Se escanea y queda en la nave. No cuenta como fallo del repartidor.
 - **No aparece.** El manager lo marca como perdido y queda registrado a nombre del repartidor. Lo que pase después, como un posible coste, lo decide cada empresa.
 
-**Para concretar al revisar la parte del manager.** Si a un repartidor se le cae un paquete de camino a la furgoneta y alguien de la nave lo encuentra y lo escanea, el manager tiene que recibir un aviso de que está en la nave y no perdido, y poder encontrarlo con facilidad.
+**Aviso al manager. Aprobado** (26-12-2026). Si a un repartidor se le cae un paquete de camino a la furgoneta y alguien de la nave lo encuentra y lo escanea, el manager recibe un aviso al momento de que está en la nave y no perdido, con la zona donde está (apartado 15).
 
 ### 8.9 Orden de la furgoneta
 
@@ -1035,10 +1035,37 @@ El cambio de horario de un PUDO no se notifica.
 | Tema | Opciones |
 | --- | --- |
 | Reparto | Planificación, Repartidores, Flota, Ubicaciones y rutas |
-| Paquetes | Paquetes, Envíos en camino, Incidencias y caducidad, Tickets de faltas, Traslados |
+| Paquetes | Paquetes, Entradas y salidas, Incidencias y caducidad, Tickets de faltas |
 | Personal | Equipo, Calendario |
 | Clientes | Comunicaciones |
 | Empresa | Estadísticas, Configuración, Naves |
+
+**Página «Paquetes» del manager. Aprobado** (26-12-2026). Sirve para buscar un paquete concreto y ver su información, sobre todo dónde está guardado.
+
+**Plano de la nave. Aprobado** (26-12-2026). La primera versión muestra solo la zona escrita en grande, por ejemplo «Zona A2». El plano de la nave queda para una versión posterior.
+
+**Paquete no localizado que aparece. Aprobado** (26-12-2026). Cuando alguien escanea en la nave un paquete no localizado, el manager recibe un aviso al momento y el paquete pasa a «En la nave» con su zona.
+
+**Qué lleva la página. Aprobado** (26-12-2026). En el prototipo se llama «Buscar un paquete».
+
+1. **Buscador.** Uno grande, por código, referencia del pedido, destinatario, dirección o código postal. También funciona con un lector de códigos.
+2. **Filtros con contador.** Todos, En la nave, En reparto, Incidencias, Dirección incorrecta, No localizados y Prioritarios.
+3. **Dónde está.** Sale en grande, arriba de la ficha: la zona de la nave con su ruta, el repartidor y el carrito con su parada, la zona de incidencias o de direcciones incorrectas, el PUDO con los días que le quedan, las devoluciones o el traslado. Si no se sabe, muestra el último sitio donde se vio y su ticket.
+4. **Datos e historial.** Después van los datos del paquete y su historial, que se despliega.
+5. **Acciones.** Marcar o quitar la prioridad (apartado 4), corregir una entrega marcada por error (apartado 7) y corregir una dirección incorrecta (apartado 11).
+
+**Página «Entradas y salidas» del manager. Aprobado** (26-12-2026). Junta en una sola página los envíos en camino (apartado 4), las devoluciones a vendedores (apartado 11) y los traslados entre naves. Tiene tres pestañas: Llegadas, Salidas y Entre naves. Se puede consultar el historial de todo lo recibido y lo enviado, con el número de paquetes y las horas.
+
+**Propuesta** para esa página, pendiente de que la revises en el prototipo:
+
+1. **Buscador y filtros.** Se busca por número, vendedor, conductor, matrícula o albarán. Los filtros son Pendientes, Historial y Con diferencias.
+2. **Cada movimiento.** Muestra lo previsto y lo real, el contenido, los paquetes enviados y recibidos, y las diferencias.
+3. **Acciones.** El manager aprueba las devoluciones en Salidas y pide los traslados en Entre naves.
+4. **Albarán digital.** Se hace en cada llegada y cada salida. El conductor y el mozo firman en el móvil del mozo y queda un PDF con las diferencias.
+5. **Datos del conductor.** Nombre, empresa y matrícula, sin DNI.
+6. **DeCA.** La app no lo genera, solo guarda su número.
+
+**Qué es el DeCA (consultado el 26-12-2026).** Es el documento de control electrónico del transporte de mercancías por carretera, obligatorio desde el 5-10-2026 ([Interempresas](https://www.interempresas.net/Camiones-transporte-carretera/665200-Entra-en-vigor-el-DeCA-para-el-transporte-por-carretera.html)). Lo acuerdan quien contrata el transporte y quien lo hace. No lo necesitan los vehículos de menos de 2 toneladas de masa máxima autorizada ni el reparto de pocos bultos que maneja una sola persona ([trans.info](https://trans.info/es/deca-transportes-aclara-que-operaciones-estan-exentas-y-quien-debe-emitirlo-519791)). **Decisión pendiente:** un especialista tiene que confirmar si le toca hacerlo a la empresa de reparto cuando ella misma lleva una devolución o un traslado.
 
 ## 16. Repositorio y decisiones pendientes
 
@@ -1054,8 +1081,6 @@ Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apa
 
 **Cobro contra reembolso. Aprobado** (26-12-2026): queda fuera de la primera versión.
 
-Queda por decidir:
-
-- Al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
+Queda por decidir el detalle de la página «Entradas y salidas»: el albarán con firma, los datos del conductor y el DeCA (apartado 15). Faltan por revisar las demás pantallas del manager y las del vendedor y el PUDO.
 
 Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
