@@ -862,7 +862,7 @@ Reglas:
 3. Al caducar, el paquete pasa a «Pendiente de devolución» y se avisa al vendedor y al destinatario.
 4. El vendedor ve el motivo de cada incidencia en su portal.
 
-**Accidente y robo. Aprobado** (26-12-2026). Son dos incidencias aparte de la avería. En las dos, el manager recibe un aviso al momento y al repartidor le sale un botón para llamarle y resolverlo. En un accidente puede traspasar sus paquetes a un compañero, como en una avería (apartado 8.7), y en un robo marca qué paquetes le faltan. **Propuesta:** la pantalla dice «si hay heridos, llama primero al 112».
+**Accidente y robo. Aprobado** (26-12-2026). Son dos incidencias aparte de la avería. En las dos, el manager recibe un aviso al momento y al repartidor le sale un botón para llamarle y resolverlo. En un accidente puede traspasar sus paquetes a un compañero, como en una avería (apartado 8.7), y en un robo marca qué paquetes le faltan. La pantalla de accidente dice «si hay heridos, llama primero al 112».
 
 **Qué pide cada fallo al repartidor. Aprobado** (23-12-2026). Sin el dato obligatorio no se puede guardar la incidencia.
 
@@ -887,7 +887,7 @@ La pregunta de «ausente» solo recuerda que hay que contactar con el cliente; n
 
 El código del paquete no cambia con la etiqueta nueva, para no perder su historial (apartado 5). Lo que cambia es la dirección. **Aprobado** (26-12-2026).
 
-**Decisión pendiente:** qué pasa si el cliente cambia la dirección cuando el paquete ya va en la furgoneta. Se propone que ese día no se entregue, vuelva a la nave y siga estos mismos pasos.
+**Si el paquete ya va en la furgoneta. Aprobado** (26-12-2026). Si el cliente cambia la dirección con el repartidor en ruta, ese día no se entrega: vuelve a la nave y sigue estos mismos pasos.
 
 **Intentos fallidos. Aprobado** (22-12-2026):
 
@@ -1056,8 +1056,6 @@ Las preguntas Q-01 a Q-23 están respondidas y sus respuestas están en cada apa
 
 Queda por decidir:
 
-- El cambio de dirección con el paquete ya en la furgoneta (apartado 11).
-- La frase del 112 en la pantalla de accidente y robo (apartado 11).
 - Al revisar la parte del manager, el aviso de un paquete que faltaba y aparece en la nave (apartado 8.8).
 
 Antes de programar, un especialista tiene que confirmar el uso del número de DNI (apartado 7).
